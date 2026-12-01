@@ -43,3 +43,5 @@
   header .mc-ic svg { width:16px; height:16px; fill:white; }
 }
 @media(prefers-reduced-motion:reduce) { .pcc-menu,.pcc-menu::backdrop { transition:none; } }
+
+.vaultio-footer a{transition:color .15s ease}.vaultio-footer a:hover,.vaultio-footer a:focus-visible,.vaultio-footer a:active{color:#E94545!important}@media print{.vaultio-footer{display:none!important}}
