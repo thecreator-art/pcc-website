@@ -118,29 +118,93 @@
         sqBtn.style.right = isOpen ? "340px" : "0px";
       });
     }
-    // 3. Lead forms -> GHL webhook
-    document.querySelectorAll("form").forEach(function(form){
+    // 3. Lead forms -> Web3Forms (with lead attribution)
+    var W3F_KEY = "218f2ccc-9105-4387-8647-606c3af13b97";
+    var ss = function(k, v){ try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (_) { return null; } };
+    var qs = new URLSearchParams(location.search);
+    if (!ss("pcc_landing")) {
+      ss("pcc_landing", location.href);
+      ss("pcc_referrer", document.referrer || "(direct)");
+    }
+    ["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid","fbclid","msclkid"].forEach(function(k){
+      if (qs.get(k)) ss("pcc_" + k, qs.get(k));
+    });
+    var pages = []; try { pages = JSON.parse(ss("pcc_pages") || "[]"); } catch (_) {}
+    if (pages[pages.length - 1] !== location.pathname) { pages.push(location.pathname); ss("pcc_pages", JSON.stringify(pages.slice(-30))); }
+    function leadSource(){
+      var src = ss("pcc_utm_source"), med = ss("pcc_utm_medium");
+      if (ss("pcc_gclid") || ss("pcc_gbraid") || ss("pcc_wbraid")) return "Google Ads";
+      if (ss("pcc_fbclid") && !src) return "Facebook / Instagram";
+      if (src) return src + (med ? " / " + med : "");
+      var ref = ss("pcc_referrer") || "";
+      if (ref === "(direct)") return "Direct";
+      if (/google\./.test(ref)) return "Google organic";
+      if (/bing\.|duckduckgo|yahoo\./.test(ref)) return "Search organic";
+      if (/chatgpt|openai|perplexity|gemini|copilot|claude/.test(ref)) return "AI search";
+      if (/facebook|instagram|yelp|nextdoor/.test(ref)) return "Social / directory";
+      return "Referral";
+    }
+    function device(){
+      var w = window.innerWidth || 0;
+      return (w < 768 ? "Mobile" : w < 1100 ? "Tablet" : "Desktop") + " (" + w + "px) " + navigator.userAgent;
+    }
+    document.querySelectorAll("form").forEach(function(form, idx){
       if (form.dataset.bound) return;
       form.dataset.bound = "1";
+      var hp = document.createElement("input");
+      hp.type = "checkbox"; hp.name = "botcheck"; hp.tabIndex = -1; hp.autocomplete = "off";
+      hp.setAttribute("aria-hidden", "true"); hp.style.display = "none";
+      form.appendChild(hp);
       form.addEventListener("submit", function(e){
         e.preventDefault();
+        if (hp.checked) return;
         var btn = form.querySelector("button[type='submit']");
+        var btnText = btn ? btn.textContent : "";
         if (btn) { btn.disabled = true; btn.textContent = "Sending..."; }
         var fd = new FormData(form);
+        var name = ((fd.get("firstName") || "") + " " + (fd.get("lastName") || "")).trim();
+        var src = leadSource();
+        var formUsed = form.closest(".sticky-quote-panel") ? "Sticky quote panel" : (form.getAttribute("style") ? "Hero quote form" : "Page quote form #" + (idx + 1));
+        var clickId = ["gclid","gbraid","wbraid","fbclid","msclkid"].map(function(k){ var v = ss("pcc_" + k); return v ? k + "=" + v : ""; }).filter(Boolean).join(", ");
         var payload = {
-          firstName: fd.get("firstName") || "",
-          lastName: fd.get("lastName") || "",
+          access_key: W3F_KEY,
+          subject: "New Lead: Post Construction Cleaners (" + src + ")",
+          from_name: "Vaultio",
+          name: name,
+          first_name: fd.get("firstName") || "",
+          last_name: fd.get("lastName") || "",
           phone: fd.get("phone") || "",
           email: fd.get("email") || "",
           address: fd.get("address") || "",
-          service: fd.get("service") || ""
+          service: fd.get("service") || "",
+          lead_source: src,
+          landing_page: ss("pcc_landing") || location.href,
+          submitted_from: location.href,
+          referrer: ss("pcc_referrer") || document.referrer || "(direct)",
+          utm_source: ss("pcc_utm_source") || "",
+          utm_medium: ss("pcc_utm_medium") || "",
+          utm_campaign: ss("pcc_utm_campaign") || "",
+          utm_term: ss("pcc_utm_term") || "",
+          utm_content: ss("pcc_utm_content") || "",
+          ad_click_id: clickId,
+          pages_viewed: (function(){ try { return JSON.parse(ss("pcc_pages") || "[]").join(" > "); } catch (_) { return location.pathname; } })(),
+          form_used: formUsed,
+          device: device()
         };
-        fetch("https://services.leadconnectorhq.com/hooks/d28hmFslBr6UCesUM8Mw/webhook-trigger/0a13bd9d-7586-4742-809f-189288d27fbc", {
+        if (payload.email) payload.replyto = payload.email;
+        fetch("https://api.web3forms.com/submit", {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
           body: JSON.stringify(payload)
-        }).catch(function(){}).finally(function(){
+        }).then(function(r){ return r.json(); }).then(function(res){
+          if (!res || !res.success) throw new Error((res && res.message) || "send failed");
+          if (typeof window.gtag === "function") window.gtag("event", "generate_lead", { form_used: formUsed, lead_source: src });
           form.innerHTML = "<div style='padding:28px 16px;text-align:center'><h3 style='font-size:20px;font-weight:900;margin-bottom:8px'>Quote Request Received!</h3><p style='font-size:14px;opacity:0.85'>Thank you! Hanniel and the Post Construction Cleaners dispatch team will contact you within 2 hours, or call us now at (213) 310-3848.</p></div>";
+        }).catch(function(){
+          if (btn) { btn.disabled = false; btn.textContent = btnText; }
+          var msg = form.querySelector(".pcc-form-error");
+          if (!msg) { msg = document.createElement("p"); msg.className = "pcc-form-error"; msg.setAttribute("role", "alert"); msg.style.cssText = "font-size:14px;font-weight:700;color:#b00020;margin:6px 0 0"; form.appendChild(msg); }
+          msg.innerHTML = "Sorry, that didn't send. Please call <a href='tel:2133103848'>(213) 310-3848</a> or try again.";
         });
       });
     });
