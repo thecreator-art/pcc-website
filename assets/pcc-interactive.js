@@ -1,4 +1,23 @@
 (function(){
+  // 0. Google Analytics 4, loaded after page load or first interaction so it never slows the page
+  var GA_ID = "G-EYFGRZJ6CP";
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+  window.gtag("js", new Date());
+  window.gtag("config", GA_ID);
+  var gaLoaded = false;
+  function loadGA(){
+    if (gaLoaded) return; gaLoaded = true;
+    var s = document.createElement("script"); s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+    document.head.appendChild(s);
+  }
+  ["pointerdown","keydown","scroll","touchstart"].forEach(function(ev){ window.addEventListener(ev, loadGA, { once: true, passive: true }); });
+  window.addEventListener("load", function(){ setTimeout(loadGA, 3500); });
+  document.addEventListener("click", function(e){
+    var a = e.target.closest && e.target.closest("a[href^='tel:']");
+    if (a) window.gtag("event", "phone_call_click", { link_url: a.getAttribute("href"), page_path: location.pathname, transport_type: "beacon" });
+  }, true);
   function ensurePricingLinks(){
     var nav = document.querySelector(".nav-links");
     if (nav && !nav.querySelector('a[href="/pricing"]')) {
