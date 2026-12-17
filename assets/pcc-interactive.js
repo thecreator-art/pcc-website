@@ -18,31 +18,13 @@
     var a = e.target.closest && e.target.closest("a[href^='tel:']");
     if (a) window.gtag("event", "phone_call_click", { link_url: a.getAttribute("href"), page_path: location.pathname, transport_type: "beacon" });
   }, true);
-  function ensurePricingLinks(){
-    var nav = document.querySelector(".nav-links");
-    if (nav && !nav.querySelector('a[href="/pricing"]')) {
-      var item = document.createElement("div");
-      item.className = "nav-item";
-      item.innerHTML = '<a href="/pricing">Pricing</a>';
-      var faq = nav.querySelector(':scope > .nav-item > a[href="/faq"]');
-      var anchor = faq ? faq.parentElement.nextSibling : nav.querySelector(".nav-phone");
-      if (anchor) nav.insertBefore(item, anchor);
-      else nav.appendChild(item);
-    }
-    document.querySelectorAll("footer h4").forEach(function(heading){
-      if (heading.textContent.trim() !== "Quick Links") return;
-      var list = heading.nextElementSibling;
-      if (!list || list.querySelector('a[href="/pricing"]')) return;
-      var li = document.createElement("li");
-      li.innerHTML = '<a href="/pricing">Pricing</a>';
-      var faq = list.querySelector('a[href="/faq"]');
-      if (faq && faq.parentElement.nextSibling) list.insertBefore(li, faq.parentElement.nextSibling);
-      else if (faq) faq.parentElement.after(li);
-      else list.appendChild(li);
-    });
-  }
   function initPCC(){
-    ensurePricingLinks();
+    // On mobile and metered connections the hero uses a local still.
+    var hero = document.querySelector(".hero-video");
+    if (hero && matchMedia("(min-width: 901px) and (prefers-reduced-motion: no-preference)").matches &&
+        !(navigator.connection && navigator.connection.saveData)) {
+      hero.play().catch(function(){ /* Keep the poster when autoplay is blocked. */ });
+    }
     // 1. Mobile drawer. A modal keeps focus and touch input inside the menu.
     var ham = document.querySelector(".hamburger-mob");
     var navLinks = document.querySelector(".nav-links");
@@ -55,7 +37,7 @@
       menu.id = "pcc-mobile-menu";
       menu.className = "pcc-menu";
       menu.setAttribute("aria-label", "Mobile navigation");
-      menu.innerHTML = '<div class="pcc-menu-head"><a href="/" aria-label="Post Construction Cleaners home"><img src="/pcc-logo.png" alt="Post Construction Cleaners" width="160" height="80"></a><button class="pcc-menu-close" type="button" aria-label="Close menu" autofocus>×</button></div><nav class="pcc-menu-links" aria-label="Main navigation"></nav><div class="pcc-menu-foot"><a class="pcc-menu-quote" href="/#quote">Get a Free Quote <span aria-hidden="true">↗</span></a><a class="pcc-menu-phone" href="tel:2133103848">(213) 310-3848</a><p>Los Angeles &amp; surrounding communities</p></div>';
+      menu.innerHTML = '<div class="pcc-menu-head"><a href="/" aria-label="Post Construction Cleaners home"><img src="/assets/pcc-logo.webp" alt="Post Construction Cleaners" width="160" height="80"></a><button class="pcc-menu-close" type="button" aria-label="Close menu" autofocus>×</button></div><nav class="pcc-menu-links" aria-label="Main navigation"></nav><div class="pcc-menu-foot"><a class="pcc-menu-quote" href="/#quote">Get a Free Quote <span aria-hidden="true">↗</span></a><a class="pcc-menu-phone" href="tel:2133103848">(213) 310-3848</a><p>Los Angeles &amp; surrounding communities</p></div>';
       var mobileLinks = menu.querySelector(".pcc-menu-links");
       navLinks.querySelectorAll(":scope > .nav-item").forEach(function(item){
         var submenu = item.querySelector(".dropdown");
@@ -183,7 +165,10 @@
         var fd = new FormData(form);
         var name = ((fd.get("firstName") || "") + " " + (fd.get("lastName") || "")).trim();
         var src = leadSource();
-        var formUsed = form.closest(".sticky-quote-panel") ? "Sticky quote panel" : (form.getAttribute("style") ? "Hero quote form" : "Page quote form #" + (idx + 1));
+        var formUsed = form.closest(".sticky-quote-panel") ? "Sticky quote panel" :
+          form.closest(".hero") ? "Hero quote form" :
+          form.closest("#quote") ? "Home quote section" :
+          form.closest(".sidebar") ? "Page sidebar" : "Page quote form #" + (idx + 1);
         var clickId = ["gclid","gbraid","wbraid","fbclid","msclkid"].map(function(k){ var v = ss("pcc_" + k); return v ? k + "=" + v : ""; }).filter(Boolean).join(", ");
         var payload = {
           access_key: W3F_KEY,
