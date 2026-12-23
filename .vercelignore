@@ -1,0 +1,7 @@
+spec
+docs
+*.md
+.DS_Store
+.vercelignore
+dist
+vaultio.json

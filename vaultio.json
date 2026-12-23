@@ -1,0 +1,1 @@
+{ "dist": "dist", "build": "node spec/build-dist.mjs" }
