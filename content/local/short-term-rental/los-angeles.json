@@ -1,39 +1,77 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning between rental guests in Los Angeles",
-  "intro": [],
+  "description": "Rental turnovers in Los Angeles for registered home-sharing hosts: the city's 120 day limit, linens, restocking and a clean between checkout and check-in.",
+  "hero": "Linens, kitchen, bathrooms and a final look, between an 11 a.m. checkout and a 3 p.m. arrival.",
+  "heading": "Turnovers for Registered LA Hosts",
+  "intro": [
+    "In Los Angeles a short stay rental has to be the home you live in, so a turnover here is rarely a hotel room reset. Your own clothes, food and papers are in the house, and guests have the rest. We clean around that line and close up what is yours.",
+    "A checkout at 11 a.m. and a check-in at 3 p.m. leave four hours. Two sets of sheets per bed make that window workable, because the beds can be made while the first load is washing."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "City rules that shape the calendar",
+      "paras": [
+        "These come from Los Angeles City Planning's home-sharing program, checked in December 2026. Read the current version before you list, since the city updated its guidelines in July."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Rule",
+          "What the city says"
+        ],
+        "rows": [
+          [
+            "Which home",
+            "Your primary residence, where you live more than six months a year"
+          ],
+          [
+            "Nights",
+            "Up to 120 days in a calendar year, or more with an extended registration"
+          ],
+          [
+            "Registration",
+            "Renewed every 12 months, with the number shown on each listing"
+          ],
+          [
+            "Rent stabilized units",
+            "Not eligible"
+          ],
+          [
+            "Tenants",
+            "Need the owner's notarized approval"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Split the house before the first guest",
+      "paras": [
+        "Pick one closet or cabinet that locks and move medicine, mail and valuables there. Label the shelf guests may use. Then take a photo of each bed and counter the way you want it, and the crew can match the picture every time. Keep a spare key for us somewhere guests do not look."
+      ]
+    },
+    {
+      "h2": "What we send you afterward",
+      "paras": [
+        "You get a message when the place is ready, with photos of stains, breakage or missing items if there are any, and a short list of what is running low. Coffee, paper goods and soap can be restocked from your own shelf."
+      ]
+    },
+    {
+      "h2": "Sunday checkouts",
+      "paras": [
+        "We are closed on Sundays. A guest who leaves on Sunday can be followed by a Monday clean, but not by a new arrival the same afternoon. You can block Sunday night, or end weekend stays on Monday morning. Set that in your calendar before the bookings come in."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can I rent my second home in Los Angeles on Airbnb?",
+      "a": "Not under the city's home-sharing program, which covers only a host's primary residence. Stays longer than 30 days fall outside that program. City Planning publishes a chart of the options, and its staff can answer questions about a certain address."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What happens if a guest checks out late?",
+      "a": "Call us as soon as you know. We can begin with the rooms that are free, or bring more people if a crew is available. It helps to decide beforehand who may approve extra time, and to message the next guest early."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you wash the sheets on site?",
+      "a": "We can do either. Laundry on site works when the machine is fast and you keep a spare set for every bed. With one small washer or many beds, taking linens away is easier. Tell us the bed count and the washer type when you ask for a quote."
     }
   ]
 }

@@ -1,39 +1,78 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO office cleaning in Los Angeles",
-  "intro": [],
+  "description": "Office cleaning in Los Angeles after your team leaves: loading at yellow curbs, bins under the new city trash contracts, and a task list by room.",
+  "hero": "Evening, overnight or early visits from Monday through Saturday, on a list your office manager can check.",
+  "heading": "Office Cleaning After Everyone Goes Home",
+  "intro": [
+    "Most Los Angeles offices want the same thing: walk in at eight and find the trash gone, the restrooms stocked and the kitchen counter clear. That happens at night or before opening, so the details that matter are doors, alarms and parking.",
+    "We clean at any hour from Monday through Saturday. A small studio may need two evenings a week. A busy floor with clients coming and going may want five."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Set the list by room, not by hour",
+      "paras": [
+        "A list tied to rooms is easier to check in the morning than a block of time. This is a common starting point, and you can move any line."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Area",
+          "Each visit",
+          "Once a month"
+        ],
+        "rows": [
+          [
+            "Restrooms",
+            "Fixtures, mirrors, floor, paper and soap",
+            "Partitions, tile walls, vents"
+          ],
+          [
+            "Kitchen",
+            "Counters, sink, table, trash",
+            "Inside the refrigerator and microwave"
+          ],
+          [
+            "Desks and meeting rooms",
+            "Clear surfaces, glass doors, floor",
+            "Chair bases, baseboards, blinds"
+          ],
+          [
+            "Entry",
+            "Door glass, mat, front desk",
+            "Light fixtures and high ledges"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Loading at the curb",
+      "paras": [
+        "At a yellow curb in the city, vehicles with commercial plates get 30 minutes to load from 7 a.m. to 6 p.m., Monday through Saturday. For daytime visits, tell us if your building has a dock or a garage with enough height for a van. Evening crews need to know which entrance stays unlocked."
+      ]
+    },
+    {
+      "h2": "Say what kind of workplace it is",
+      "paras": [
+        "An editing suite has dark rooms and gear nobody should move. A showroom has samples out on the floor. A clinic has its own rules for medical waste, and that stays with your staff. A warehouse office may need only a break room and two restrooms. Tell us what you do there and which surfaces are off limits, and the quote can leave them out."
+      ]
+    },
+    {
+      "h2": "New trash contracts in February 2027",
+      "paras": [
+        "The city's commercial trash and recycling program, recycLA, moves to new contracts on February 1, 2027. Your hauler, bins or pickup days could change. Forward the notice when it reaches you, so our crew sorts bags the way your building needs them from the first week."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean our office without anyone there?",
+      "a": "Yes, that is how most night work goes. We need a key or badge, the alarm steps, and a contact who picks up after hours. Walk us through once in person and point out screens, papers and rooms that nobody should touch."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you stock paper towels and soap?",
+      "a": "We can refill them each visit from your supply closet and leave a note when something runs low. If you would prefer that we bring the supplies, ask for that in the quote so the brands and dispenser sizes match what is on your walls."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How often should a ten person office be cleaned?",
+      "a": "Two or three evenings a week is a common start for a team that size. A shared kitchen, a dog or daily visitors push it up. Try one schedule for a month, then drop or add an evening based on how the restrooms and kitchen look."
     }
   ]
 }

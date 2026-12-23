@@ -1,39 +1,65 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO recurring house cleaning in Beverly Hills",
-  "intro": [],
+  "description": "Recurring house cleaning in Beverly Hills: day permits for the crew's car, what goes in the black and green carts, and a room list that shifts by season.",
+  "hero": "A steady crew day with the parking, gate and cart details settled before the first visit.",
+  "heading": "Weekly Cleaning on a Permit Parking Street",
+  "intro": [
+    "For a recurring cleaning in Beverly Hills, settle parking before you settle the room list. Many residential blocks need a permit, and a crew that has to move the car halfway through loses time in your kitchen.",
+    "Once that is fixed, the rest is simple. Choose weekly, every two weeks or monthly, and tell us which rooms are lived in and which are only for guests."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Parking for the crew",
+      "paras": [
+        "The city offers one-day permits for guests and workers. It asks for the plate, state, make, model and color of the car, and we can send you those before each visit. A permit does not cover street cleaning hours, meters, alleys or no parking zones. If you have room in the driveway, that is easier for everybody.",
+        "Overnight street parking is barred from 2:30 to 5 a.m., which matters only if you ask for a very early start. For most homes a morning arrival after the school run is simplest, with the gate code sent the day before."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "What goes in which cart",
+      "paras": [
+        "Homes with city collection have two carts, and we sort as we empty the bins."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Cart",
+          "What goes in"
+        ],
+        "rows": [
+          [
+            "Green",
+            "Food scraps, food-soiled paper, yard waste"
+          ],
+          [
+            "Black",
+            "Household trash and recyclables together"
+          ],
+          [
+            "Neither",
+            "Paint, chemicals, batteries, medical waste"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Rooms that sit unused",
+      "paras": [
+        "A formal dining room or a guest suite does not need the same attention every week. We can dust those once a month and give the time to the kitchen, the family bathroom and the back hall where shoes and dogs come in. Before a holiday or a visit, tell us a week ahead and we switch the order.",
+        "If you have a housekeeper on some days, share the split. One person's list should not repeat the other's, and the slower jobs are the ones to hand to us."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Do your cleaners need a parking permit on my street?",
+      "a": "On many residential blocks, yes. Read the sign nearest your house. If it is a permit zone, you can request a one-day permit from the city with our plate number, or let us use the driveway. We send the car's details when the visit is booked."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can the same day work for cleaning and the gardener?",
+      "a": "It can, but put the gardener first. Leaves and dust from outside land on the entry and patio doors. If both have to come at once, we begin upstairs and leave the ground floor and the back door until the garden work has finished."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you change beds and do laundry?",
+      "a": "We change beds when clean sheets are left out. A load of towels can run while we work if you show us the machine and the settings you use. Tell us about anything that must not go in the dryer, or keep it in a separate basket."
     }
   ]
 }

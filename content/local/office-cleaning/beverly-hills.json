@@ -1,39 +1,68 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO office cleaning in Beverly Hills",
-  "intro": [],
+  "description": "Office, suite and showroom cleaning in Beverly Hills: evening access, city garages, three-stream bins and a checklist for client-facing rooms.",
+  "hero": "Evening and early visits for suites, studios and showrooms where clients see every surface.",
+  "heading": "Clean Suites for Client-Facing Offices",
+  "intro": [
+    "Offices in Beverly Hills are often small suites with a steady flow of visitors, so the entry, the restroom and the meeting table matter more than the back rooms. We build the list around what a client sees between the elevator and the chair.",
+    "Visits run in the evening or before opening, Monday through Saturday. Two or three a week is a normal start for a suite with a handful of staff. A salon, a gallery or an agency that receives people all day may want every evening."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "A checklist for the front of the office",
+      "paras": [
+        "Walk in as a visitor would and note what you look at. Most lists end up close to this one. Back offices, files and the supply room can go on a slower turn, once a week or twice a month."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Where",
+          "Look for"
+        ],
+        "rows": [
+          [
+            "Entry",
+            "Prints on the glass, marks on the door plate, a flat mat"
+          ],
+          [
+            "Reception",
+            "Dust on the desk edge, tidy magazines, a clean phone"
+          ],
+          [
+            "Meeting room",
+            "Rings on the table, crumbs in chair seams, smudged screen edge"
+          ],
+          [
+            "Restroom",
+            "Water spots, full soap and paper, an empty bin"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Bins for three kinds of waste",
+      "paras": [
+        "Commercial buildings in the city are served by Athens Services and are moving to three streams: organics, recycling and trash. Ask your building manager which containers have arrived. We set out liners to match and keep coffee grounds out of the paper."
+      ]
+    },
+    {
+      "h2": "Getting in and parking",
+      "paras": [
+        "The city runs 19 public parking facilities, so a crew can usually find a space near a suite without a garage of its own. What we need from you is the evening door code, the alarm steps and the name of the night guard if there is one. Leave lights on along the hall the crew walks in by.",
+        "Moving to a new suite? The city can limit commercial moves to Sundays at some locations. We are closed that day, so plan the cleaning for the Saturday before or the Monday after."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a medical or dental suite?",
+      "a": "We can clean the waiting room, offices, restrooms and floors. Clinical waste, instruments and treatment surfaces stay with your staff, who follow their own rules for them. Show us which rooms and cabinets are off limits, and we mark them on the list."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you sign in with building security?",
+      "a": "Yes. Send us the building's vendor form early, along with any insurance paperwork the manager asks to see. Give security the visit days and a contact in your office. That avoids a crew waiting in the lobby while someone looks for a phone number."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean showrooms with fragile displays?",
+      "a": "Yes, with limits set in advance. We clean floors, glass, counters and restrooms, and your staff handles the pieces on display. If a shelf has to be dusted, clear it first or have a person there who can lift the items."
     }
   ]
 }

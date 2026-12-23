@@ -1,39 +1,73 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO move-in and move-out cleaning in Los Angeles",
-  "intro": [],
+  "description": "Move-out cleaning in Los Angeles for renters, owners and landlords: what a deposit can be charged for, how bulky pickup works, and what to empty first.",
+  "hero": "An empty-home clean between the last box out and the keys changing hands.",
+  "heading": "Before You Hand Back the Keys",
+  "intro": [
+    "About 64 percent of Los Angeles households rent, so a move-out clean here usually has a deposit riding on it. The target is the condition on your move-in photos. Send those with your request if you kept them.",
+    "California's court self-help guide says a landlord may charge for cleaning only to make the unit as clean as it was when the tenant arrived. It also gives the landlord 21 days after you leave to return the deposit or send an itemized statement."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "A countdown for the last week",
+      "paras": [
+        "Tenants in California can ask for an inspection before they move out. Doing it early gives you a list, and it gives us something exact to clean against."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "When",
+          "What to get done"
+        ],
+        "rows": [
+          [
+            "Seven days out",
+            "Ask for the early inspection and write down each point raised"
+          ],
+          [
+            "Three days out",
+            "Tell LA Sanitation about the couch or mattress, at least one business day before your trash day"
+          ],
+          [
+            "The night before",
+            "Empty cupboards, defrost the freezer, leave power and water on"
+          ],
+          [
+            "Cleaning day",
+            "Last boxes out first, then hand us the keys"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "What an empty apartment shows",
+      "paras": [
+        "Furniture hides a lot. Once it is gone you see the dust line behind the bed, crumbs under the range and marks at light switches. We open every drawer and cabinet, wipe the shelves, clean the oven and refrigerator if they stay, and finish at the front door."
+      ]
+    },
+    {
+      "h2": "If you are the one moving in",
+      "paras": [
+        "Come at it from the other side: book after repairs and painting are done and before the truck. Shelves are bare, so linens and dishes can go straight in. A landlord turning over a building can send several unit numbers at once with the date each one empties."
+      ]
+    },
+    {
+      "h2": "Keep the noisy part before ten",
+      "paras": [
+        "City noise rules bar loud loading and unloading near homes between 10 p.m. and 7 a.m., within 200 feet. Movers have to stop by then. A cleaning crew working inside is quieter, but ask your manager about late elevator use and the lobby door before you settle on an evening."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Does the city pick up furniture left after a move?",
+      "a": "Yes, for residents LA Sanitation serves. It collects bulky items at the curb on your regular trash day without an added charge or a limit on the number of pieces. You have to give notice at least one business day ahead, through MyLA311, online or by phone."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do lights and water have to stay on?",
+      "a": "Yes, please. We need hot water for kitchens and baths, power for the vacuums, and light to see the corners. Set the shutoff for the day after your cleaning, and check that the refrigerator has been emptied before the power is cut."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean the same evening the movers finish?",
+      "a": "Often, when a crew is free. We book any hour from Monday through Saturday, so an evening start after the truck leaves is worth asking about. Give the movers' finish time some slack, because an empty home is far quicker to clean than one with boxes in it."
     }
   ]
 }

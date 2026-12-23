@@ -1,39 +1,73 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO move-in and move-out cleaning in Beverly Hills",
-  "intro": [],
+  "description": "Move-in and move-out cleaning in Beverly Hills, with the city's moving van sign rules, alley cleanup weeks and a room order that suits your movers.",
+  "hero": "An empty-house clean set between the movers, the walk-through and the next set of keys.",
+  "heading": "Moving Day Has Paperwork Here",
+  "intro": [
+    "A move in Beverly Hills runs on the van's permit signs, so book those first and the cleaning second. Once the van has a day and a curb, we can fit in after the last box or before the first one.",
+    "Empty rooms go quickly. The time is spent inside cabinets, closets, ovens and bathrooms, and on the floors once the movers have stopped walking on them."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Signs for the moving van",
+      "paras": [
+        "The city sells temporary no parking signs for moving vans at the City Hall cashier. Homes north of Santa Monica Boulevard do not need them. Check your address with the city if you are near the line."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Step",
+          "City rule"
+        ],
+        "rows": [
+          [
+            "How many",
+            "At least two signs"
+          ],
+          [
+            "When to post",
+            "72 hours or more before the move"
+          ],
+          [
+            "Moving hours",
+            "8 a.m. to 6 p.m., any day"
+          ],
+          [
+            "Where to buy",
+            "City Hall cashier"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Getting rid of what stays behind",
+      "paras": [
+        "Alley cleanups run on a two-week pattern: the first and third weeks of the month north of Santa Monica Boulevard, the second and fourth weeks to the south. Ask the city what it accepts and how many pieces. Anything headed for the alley should be out of the house before we begin, or we end up cleaning around it."
+      ]
+    },
+    {
+      "h2": "Closets, built-ins and the garage",
+      "paras": [
+        "Larger homes here have dressing rooms, pantries and bars with dozens of drawers. Count them for us. We vacuum each drawer, wipe it and leave it open to dry. If the garage and the guest house are part of the handover, list them too, because they are easy to forget and slow to add on the day."
+      ]
+    },
+    {
+      "h2": "The walk-through",
+      "paras": [
+        "Plan half an hour between our last room and the keys. Turn on every light, open the tall cabinets and look at the shower glass from the side. If something needs another pass, the crew is still there with the right cloths, and nobody has to come back to an empty house for one shelf."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Should the cleaners come before or after the movers?",
+      "a": "After, if you are leaving. Before, if you are arriving. When both happen in one week, we can split the job: the old place on the evening the van pulls away, and the new one a day ahead of it. Send both addresses together."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you meet my real estate agent for access?",
+      "a": "Yes. Give us the agent's name and number and tell the agent we are coming. A lockbox works too. If the house is being shown, let us know the first showing so the floors and the entry are the last things we touch."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean a house that has been empty for months?",
+      "a": "Yes. Expect dust on every flat surface, dry drain traps and a stale smell in closed closets. We run each tap, air the rooms while we work and wipe the insides of cabinets. Make sure power and water are switched on before the visit."
     }
   ]
 }

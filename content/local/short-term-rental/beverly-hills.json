@@ -1,39 +1,69 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning between rental guests in Beverly Hills",
-  "intro": [],
+  "description": "Beverly Hills does not allow short-term rentals. We clean furnished homes and guest houses there between long leases, family visits and owner stays.",
+  "hero": "Turnovers between long leases, family stays and the owner's own visits.",
+  "heading": "Turnovers Where Short Stays Are Not Allowed",
+  "intro": [
+    "Beverly Hills prohibits short-term rentals across the whole city. That covers guest houses, accessory units and outdoor areas as well as the main house. The first lease on a home has to run for at least 12 months.",
+    "So we do not clean for nightly or weekly guests here. What we do is reset furnished homes between long leases, get a guest house ready for family, and open up a house before its owner returns."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Three resets we can help with",
+      "paras": [
+        "Each one needs the beds, baths and kitchen done, but the extras differ."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Occasion",
+          "What it adds"
+        ],
+        "rows": [
+          [
+            "New tenant in a furnished home",
+            "Every drawer and cabinet, an inventory check, mattress and sofa vacuumed"
+          ],
+          [
+            "Family in the guest house",
+            "Fresh linens, a stocked bath, dust cleared from a closed room"
+          ],
+          [
+            "Owner coming back",
+            "Rooms aired, refrigerator washed, patio door tracks and outdoor chairs wiped"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Closed houses gather their own dirt",
+      "paras": [
+        "A house that has been shut for two months looks tidy and still needs a day of work. Dust sits evenly on everything, drains dry out and stored sheets smell of the cupboard. We wash linens again before making the beds, run each tap, and check window sills for insects."
+      ]
+    },
+    {
+      "h2": "Keep one record of the house",
+      "paras": [
+        "A short inventory with photos saves time at every handover. List the linens by bed size, the kitchen pieces by count and any mark already on the furniture. We can work through it room by room and note what is missing or worn. Between leases that list matters more than the speed of the clean, because there are days to do it properly."
+      ]
+    },
+    {
+      "h2": "If you host in a neighboring city",
+      "paras": [
+        "Rules change at the city line. Los Angeles, West Hollywood and Santa Monica each write their own, and a listing that is fine on one street may not be on the next. Look up the address first, then the rules for that city. We can clean at a permitted rental in those places on the usual checkout to check-in timing."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can I list my Beverly Hills guest house on Airbnb?",
+      "a": "No. The city's ban on short-term rentals includes guest houses and accessory units. The city's own page on short-term rentals explains the rule and the 12 month minimum for a first lease. Call the city if your situation is unusual."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you prepare a furnished house for a new tenant?",
+      "a": "Yes. Send the inventory list, the bed count and the date the last tenant leaves. We clean inside storage, launder what stays and photograph each room when it is finished, so you and the tenant start from the same record."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How much notice do you need before I come home?",
+      "a": "A week is comfortable, and less can work when a crew is free. Tell us how long the house has been closed, who can let us in and which bedrooms you plan to use. We can also put basic groceries away if they are delivered that day."
     }
   ]
 }

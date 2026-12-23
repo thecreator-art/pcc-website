@@ -1,39 +1,78 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO deep cleaning in Los Angeles",
-  "intro": [],
+  "description": "Deep cleaning in Los Angeles for older kitchens, tiled baths and hard water film, planned by the age of your home and the part of the city it stands in.",
+  "hero": "One long visit for the grout, vents, cabinet fronts and corners that weekly cleaning passes by.",
+  "heading": "Start With the Year Your House Was Built",
+  "intro": [
+    "A deep clean in Los Angeles often comes down to age. More than half of the homes in the city were built before 1970, and older rooms tend to have small tile, deep sills and layered trim, all of which hold dust and need handwork.",
+    "So we ask for the year first, then which rooms have been redone. A 1920s duplex with its first bathroom is a different day from a townhouse finished in 2005, even at the same square footage."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Hard water changes by neighborhood",
+      "paras": [
+        "The white film on shower glass is partly a matter of address. The Department of Water and Power blends several supplies, and its report for 2025 shows how far apart they are. Aqueduct water, which feeds much of the western side, is the softest of the four listed here.",
+        "If your taps crust over quickly, tell us. Glass, chrome and tile get more of the day, and other rooms get a little less."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Where the water comes from",
+          "Hardness in 2025, milligrams per liter"
+        ],
+        "rows": [
+          [
+            "Los Angeles Aqueduct",
+            "103"
+          ],
+          [
+            "Jensen plant",
+            "140"
+          ],
+          [
+            "Weymouth plant",
+            "234"
+          ],
+          [
+            "Diemer plant",
+            "236"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Places we slow down",
+      "paras": [],
+      "list": [
+        "Range hoods and the tops of kitchen cabinets, where cooking film catches dust",
+        "Louvered closet doors and wall heater grilles, one slat at a time",
+        "Tub surrounds, faucet bases and the grout line behind the toilet",
+        "Floor under beds and sofas, if you can clear what is stored there"
+      ]
+    },
+    {
+      "h2": "The box of old paint in the closet",
+      "paras": [
+        "Deep cleans turn up half-used paint, batteries and garden chemicals. Los Angeles residents can take those to a city S.A.F.E. center without charge, up to 15 gallons or 125 pounds a visit. We set such items aside for you and do not carry them away."
+      ]
+    },
+    {
+      "h2": "Two halves of the day",
+      "paras": [
+        "Dry work comes first: vents, shelves, blinds, baseboards. Wet work follows once the dust is down. If you plan to stay home, pick the room you need and we can finish it before lunch."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "How long does a deep clean take?",
+      "a": "It depends on the number of bathrooms, the size of the kitchen and how long it has been since the last one. A studio can be done in part of a day. A lived-in family house may need a full crew for most of one. Photos of the showers and oven help us plan."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do I need a deep clean before weekly service?",
+      "a": "It is the usual first step. The long visit clears built-up grease, scale and dust, and the shorter visits keep it that way. If another company cleaned recently and the place is in good shape, send photos and we can talk about starting smaller."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean inside the oven and refrigerator?",
+      "a": "Yes, if you ask when you book. Please empty the refrigerator, or at least the shelves you want washed, and leave the oven off that morning so the racks are cool. Let us know if the oven has a self-cleaning liner, since those need gentler products."
     }
   ]
 }

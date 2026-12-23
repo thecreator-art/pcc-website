@@ -1,39 +1,73 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO recurring house cleaning in Los Angeles",
-  "intro": [],
+  "description": "Weekly, two-week or monthly house cleaning in Los Angeles, set around street sweeping days, keys and codes, and the rooms your household uses most.",
+  "hero": "The same list of rooms on a day that works for your street, weekly, every two weeks or once a month.",
+  "heading": "House Cleaning That Works With Your Street",
+  "intro": [
+    "Recurring cleaning in Los Angeles is half cleaning and half logistics. The room list settles after the first couple of visits. Parking, keys and the right weekday are what keep it going.",
+    "Most homes begin with one longer visit to clear built-up dust and bathroom scale. After that the crew keeps to a shorter list and rotates the extras, such as blinds one time and the refrigerator the next."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Choose a weekday your curb agrees with",
+      "paras": [
+        "Posted streets in the city are swept every other week, either the first and third weeks of the month or the second and fourth. Cars left there during the signed hours can be cited. Look at the signs on both sides of your block, then give us the weekday that stays open, or tell us about the driveway."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Which rhythm suits your household",
+      "paras": [
+        "Be honest about who does the daily tidying. That decides more than square footage does."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Visits",
+          "Often picked by",
+          "Between visits you handle"
+        ],
+        "rows": [
+          [
+            "Weekly",
+            "Homes with children, pets or roommates",
+            "Dishes and laundry"
+          ],
+          [
+            "Every two weeks",
+            "Couples and people who travel for work",
+            "A quick bathroom wipe and the kitchen floor"
+          ],
+          [
+            "Monthly",
+            "Tidy households that want the heavy rooms done",
+            "Most of the week-to-week cleaning"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "A note on the counter helps",
+      "paras": [
+        "Write down what changed: a guest room in use, a new rug, a baby asleep at the back until eleven. Tell us about pets and which doors they slip through. Leave out the product you like for wood or stone. Mark one room to skip if you are short on time, and we put those minutes into the kitchen."
+      ]
+    },
+    {
+      "h2": "The short list and the long list",
+      "paras": [
+        "Kitchen counters, sinks, showers, toilets, dusting and floors are on every visit. The long list holds the slower things: inside the microwave, ceiling fans, door frames, the patio table. We take one or two of those each time, so every part of the house gets its turn over a few months. Add to it whenever something starts to bother you."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Do I have to be home when you clean?",
+      "a": "No. Many customers leave a key, a lockbox code or smart lock access. Send the gate and alarm steps in writing before the first visit, and tell us which doors stay closed. Being there for the first walk through the house is still useful, even for ten minutes."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do your cleaners bring a vacuum and supplies?",
+      "a": "Yes, the crew arrives with vacuums, cloths and products. If your floor or counter maker recommends one product, leave it out with a note and we can use that. Let us know in advance about allergies or scents you would like us to avoid."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean while I work from home?",
+      "a": "Yes. Tell us when your calls are. We can start in the bedrooms and baths, save the vacuum for a gap in your calendar and do the office last or leave it out. A closed door with a sticky note on it is enough of a signal."
     }
   ]
 }

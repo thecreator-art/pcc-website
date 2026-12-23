@@ -1,39 +1,73 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning after construction in Beverly Hills",
-  "intro": [],
+  "description": "Cleanup after a Beverly Hills remodel or new build, planned around the city's weekday construction hours, the debris bin and the finishes going in last.",
+  "hero": "Rough, detail and touch-up visits for remodels, additions and new homes, booked with your contractor's schedule in hand.",
+  "heading": "Cleaning Up After a Beverly Hills Remodel",
+  "intro": [
+    "After a remodel in Beverly Hills, fine dust is in the closets, on top of the doors and inside every new drawer. We clear it in stages, so the last visit is a light one and the rooms are ready for furniture.",
+    "Your contractor's calendar decides the dates. Send it to us with the painter's last day and the floor finisher's last day marked, because those two move more than any others."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "A shorter building week",
+      "paras": [
+        "Beverly Hills allows construction from 8 a.m. to 6 p.m., Monday through Friday, and not on public holidays. Ask your contractor whether the permit treats cleanup as part of the construction work. If it does, plan our visits inside those hours and leave a weekday free before the final walk."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Visit",
+          "Best moment",
+          "What we clear"
+        ],
+        "rows": [
+          [
+            "Rough",
+            "After drywall and before finish carpentry",
+            "Scraps, stickers, heavy dust"
+          ],
+          [
+            "Detail",
+            "After paint, tile and fixtures",
+            "Cabinets, baths, glass, vents, floors"
+          ],
+          [
+            "Touch-up",
+            "After the punch list",
+            "Fingerprints, settled dust, last labels"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "The bin and the driveway",
+      "paras": [
+        "Large construction bins are arranged through the city's solid waste office. Tell us where yours sits and when it leaves, since the touch-up visit is simpler with the driveway open. Small bags from our crew can go in while it is still there, if your contractor agrees."
+      ]
+    },
+    {
+      "h2": "Hillside homes with a lot of glass",
+      "paras": [
+        "Trousdale Estates was built up from the mid 1950s into the 1970s, and many homes of that period have long glass walls. On those jobs we want the glass maker's care sheet and the stone sealer's name before we start. Sliding door tracks get their own line on the list, because grit from the patio work ends up in them."
+      ]
+    },
+    {
+      "h2": "Neighbors, gates and the street",
+      "paras": [
+        "Before the first visit, ask your contractor where workers may park and who opens the gate. We carry vacuums and tool boxes from the van, so a short path matters. If a neighbor has complained about dust or noise during the build, tell us and we keep the loud work for late morning."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "When should I book the cleaning for my remodel?",
+      "a": "Get in touch when cabinets are being installed. That is close enough for real dates and early enough to hold a crew. Give us the painter's finish date and your move-in date, and we can suggest how many visits fit between the two."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean while the contractor is still working?",
+      "a": "Yes, in the rooms that are finished. We ask for doors or plastic between us and any sanding or cutting, and we save hallways for the end. If trades are still in every room, a rough pass now and a detail visit later is the better plan."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you remove paint specks from new windows?",
+      "a": "We can, once we know what the glass is. Coated and tempered panes have maker's instructions about blades and cleaners, so please find the paperwork or leave the stickers on until we have read them. Send a close photo of the specks with your request."
     }
   ]
 }

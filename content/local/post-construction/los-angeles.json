@@ -1,39 +1,72 @@
 {
-  "description": "",
+  "description": "Construction cleanup for Los Angeles offices, shops and shared halls, timed around city inspection hours, trades still on site and your handover day.",
   "hero": "",
-  "heading": "TODO cleaning after construction in Los Angeles",
-  "intro": [],
+  "heading": "Getting an LA Build-Out Ready for Keys",
+  "intro": [
+    "On a commercial job in Los Angeles the cleaner is usually the last trade in. Offices, shops and shared hallways have to be clear of dust before furniture, tenants and sometimes an inspector arrive, so we plan the visits backward from your handover day.",
+    "Three visits fit most build-outs: a rough pass once drywall is done, a detail clean when the fixtures are in, and a touch-up after the punch list. A small suite may need only the last two."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Work back from the inspection",
+      "paras": [
+        "City inspectors work weekdays from 7 a.m. to 3:30 p.m., and a visit has to be requested the day before, by 2 p.m. We like to have floors clear and electrical panels easy to reach by that afternoon.",
+        "A tenant improvement needs a new certificate of occupancy only when the use of the space changes. Ask your contractor which sign-off comes last on your permit, and book the detail clean around that one."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Day",
+          "City construction hours",
+          "What fits then"
+        ],
+        "rows": [
+          [
+            "Monday to Friday",
+            "7 a.m. to 9 p.m.",
+            "Evening cleaning once the trades leave"
+          ],
+          [
+            "Saturday",
+            "8 a.m. to 6 p.m.",
+            "Detail work on a quiet floor"
+          ],
+          [
+            "Sunday",
+            "No permitted work",
+            "We are closed as well"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Who takes the debris",
+      "paras": [
+        "Los Angeles requires a city permit for companies that haul construction and demolition debris. Leave the bin and the loads with your contractor's permitted hauler. We sweep, bag the small leftovers and stage them where your site lead wants them."
+      ]
+    },
+    {
+      "h2": "Where a commercial space differs from a house",
+      "paras": [],
+      "list": [
+        "Storefront glass has paint specks, tape and label glue to clear before a window display goes in",
+        "Open ceilings hold dust on pipes and ducts, so we begin up there and finish at floor level",
+        "New restrooms need grout haze and sealant smears removed, and the film peeled off dispensers",
+        "Shared corridors belong to the landlord, so settle early who cleans the path from the freight elevator to your door"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a Los Angeles office build-out at night?",
+      "a": "Yes. We take bookings at any hour from Monday through Saturday. Night work suits an occupied building as long as the property manager approves the hours and leaves lights, water and one elevator running. Tell us about alarm codes and who answers the phone late."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What do you need to bid a commercial cleanup?",
+      "a": "Send the square footage or a floor plan, recent photos, the ceiling height and the handover date. Say whether every trade has finished. A suite where painters are still working needs a different plan from one that is only waiting for desks."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Should the cleaning happen before or after furniture is delivered?",
+      "a": "Before, in most cases. Open floors are quicker to clean, and desks go down on a clean surface. Many tenants add a short return visit once the installers have gone, to pick up foam crumbs, cardboard scraps and fingerprints on new glass."
     }
   ]
 }

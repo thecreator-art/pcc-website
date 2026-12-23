@@ -1,39 +1,48 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO condo and apartment cleaning in Los Angeles",
-  "intro": [],
+  "description": "Condo and apartment cleaning in Los Angeles, from converted downtown lofts to high floors: elevator bookings, front desk paperwork, brick and big glass.",
+  "hero": "For lofts, towers and mid-size buildings where the front desk matters as much as the mop.",
+  "heading": "Cleaning Lofts, Condos and High Floors",
+  "intro": [
+    "Cleaning an apartment or condo in Los Angeles starts at the front desk. Around 30 percent of the city's homes are in buildings with 20 units or more, and each building has its own rules on elevators, vendor sign-in and quiet hours.",
+    "Inside, the job is smaller than a house but denser. A two-bedroom has the same oven, showers and glass as a home twice its size, with less room to set anything down."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Lofts that began as offices",
+      "paras": [
+        "Downtown gained more than 12,000 homes in the first 15 years after the city made it easier to convert older commercial buildings in 1999. On February 1, 2026 a wider version of that ordinance took effect across Los Angeles, for commercial buildings at least 15 years old.",
+        "If your home is one of these, tell us what was left exposed. Brick sheds grit onto the floor below it, bare concrete marks easily with the wrong product, and open ducts need a pole and a ladder. Tall single windows may be the building's job on the outside, so check who cleans which side."
+      ]
     },
     {
-      "h2": "",
+      "h2": "Ask the building these four things",
       "paras": [],
-      "table": {
-        "head": [],
-        "rows": []
-      }
+      "list": [
+        "Whether outside cleaners must register, and what insurance paperwork the manager wants to see",
+        "Which elevator to use, and if it has to be padded or reserved",
+        "Where a van can park, and the height of the garage door",
+        "The hours when vacuums are allowed"
+      ]
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Small rooms, planned order",
+      "paras": [
+        "We work from the far bedroom to the entry so nobody walks back over a wet floor. Balcony doors go before floors because the track holds the dirt. If you have a stacked washer, clear the shelf above it and we can wipe the lint from the wall behind."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can the concierge let your crew in?",
+      "a": "Usually, once you add our name to the visitor list and tell the desk how long we need. Some buildings want an email from the owner or tenant for each visit, others accept a standing note. Ask what they prefer before the first appointment."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean windows on a high floor?",
+      "a": "We clean the inside glass, frames and tracks, and the balcony side where there is a safe place to stand. The outside of a tower is normally arranged by the building. Your manager can tell you the date of the next exterior wash."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How do you treat polished concrete floors?",
+      "a": "Gently. We dust mop first, then use a damp pad with a mild cleaner that suits sealed concrete. Tell us if yours was waxed or recently resealed, and pass on any care sheet from the installer or the building."
     }
   ]
 }

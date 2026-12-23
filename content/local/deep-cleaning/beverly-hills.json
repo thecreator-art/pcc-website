@@ -1,39 +1,68 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO deep cleaning in Beverly Hills",
-  "intro": [],
+  "description": "Deep cleaning in Beverly Hills for prewar houses and stone baths, with extra time for the scale that the city's 17 grain hard water leaves on glass.",
+  "hero": "Hand detail for plaster trim, stone baths, tall cabinets and shower glass that has gone cloudy.",
+  "heading": "Old Houses and Very Hard Water",
+  "intro": [
+    "Two things set the pace of a deep clean in Beverly Hills: how old the house is and how hard the water is. Both put the hours into kitchens, bathrooms and trim instead of open floor.",
+    "Of about 16,500 homes in the city, some 4,700 were built before 1940. Those rooms tend to have picture rails, paneled doors and built-in cabinets, and each edge is dusted and wiped by hand."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "What 17 grains does to a bathroom",
+      "paras": [
+        "The city puts its water at about 290 milligrams per liter, or 17 grains per gallon. That counts as very hard, and it shows first on shower doors, black fixtures and the base of each faucet. We test a small corner before treating a whole pane, and we dry it fully to judge the result.",
+        "Marble and limestone need a different product from glass. Acid cleaners made for scale are not meant for soft stone, so tell us which rooms have it."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Surface",
+          "How we approach it"
+        ],
+        "rows": [
+          [
+            "Shower glass",
+            "Scale remover, soft pad, then a dry towel"
+          ],
+          [
+            "Marble or limestone",
+            "Stone-safe cleaner only, no acid"
+          ],
+          [
+            "Chrome and nickel",
+            "Short contact, rinse, buff dry"
+          ],
+          [
+            "Painted trim",
+            "Damp cloth, light pressure, no scrubbing pads"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "High places in tall rooms",
+      "paras": [
+        "Crown molding, curtain rods, chandeliers and the tops of bookcases are reached with a pole or a ladder. Let us know the ceiling height. If a light fixture is antique or wired low over a table, we would sooner dust it in place than take it apart."
+      ]
+    },
+    {
+      "h2": "Before the crew arrives",
+      "paras": [
+        "Put away jewelry, papers and small breakables. Walk through once and pick the three rooms that matter most to you. We start there while everyone is fresh, and you can see the standard before we move on to the rest. A second pair of eyes helps: if you have a house manager, ask for the list of things that have bothered the family since the last deep clean."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can hard water stains come off shower doors?",
+      "a": "Often, yes, if the mineral is sitting on top of the glass. Marks that have been there for years may have etched the surface, and cleaning does not reverse that. We try a small area first and show you the result before spending time on the whole door."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean chandeliers?",
+      "a": "We dust them in place and wipe the parts we can reach safely from a ladder. Large crystal pieces that must be taken down or rewired belong with a lighting specialist. Send a photo with the ceiling height and we can tell you which kind yours is."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How often does a large house need a deep clean?",
+      "a": "Once or twice a year suits many homes that also have regular visits. Without regular visits, every three or four months is more realistic. A house that is closed for part of the year does well with one just before the family comes back."
     }
   ]
 }

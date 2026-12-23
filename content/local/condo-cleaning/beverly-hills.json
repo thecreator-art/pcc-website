@@ -1,39 +1,71 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO condo and apartment cleaning in Beverly Hills",
-  "intro": [],
+  "description": "Condo and apartment cleaning in Beverly Hills: trash chute rules, overnight parking exemptions, doorman sign-in and care for compact stone kitchens.",
+  "hero": "For condos and apartments where the lobby, the elevator and the neighbors are part of the job.",
+  "heading": "Apartment and Condo Cleaning, Building Rules First",
+  "intro": [
+    "More than half of the homes in Beverly Hills, about 52 percent, are in buildings with five units or more. Cleaning one of them means a sign-in, an elevator and a neighbor on the other side of the wall, so we ask about the building before we ask about the rooms.",
+    "The rooms themselves are quick to describe. Count the baths, tell us what the counters and floors are made of, and say whether anyone works or sleeps there during the day. A pet that hides when strangers arrive is worth a mention too, along with the closet it hides in."
+  ],
   "sections": [
     {
-      "h2": "",
+      "h2": "Send these details with your request",
       "paras": [],
-      "list": []
+      "list": [
+        "The manager's name, and the form outside workers fill in",
+        "Which door the crew should use, and whether shoes or carts are restricted in the lobby",
+        "Hours when a vacuum would bother the unit below",
+        "The spot in the garage we may use, with its number"
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Trash rooms, chutes and carts",
+      "paras": [
+        "Larger multi-family buildings are served by the city's contractor, Athens Services, and not by city crews. Your building may be changing its containers. Ask what can go down the chute. Boxes and glass usually have to be carried, so point us to the right room."
+      ]
+    },
+    {
+      "h2": "An order that suits a small floor plan",
+      "paras": [
+        "We start with the bathrooms so products have time to work, move to the kitchen, then dust and finish the floors toward the front door. In a galley kitchen the hood, the backsplash and the cabinet fronts all catch the same cooking film. They are done together, top to bottom. If the washer sits in a closet, open the doors for us, since lint gathers behind it."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Room",
+          "Easy to miss"
+        ],
+        "rows": [
+          [
+            "Bathroom",
+            "Fan cover, back of the door, under the vanity"
+          ],
+          [
+            "Kitchen",
+            "Toe kicks, top of the refrigerator, hood filter"
+          ],
+          [
+            "Living room",
+            "Balcony track, lamp shades, air vents"
+          ],
+          [
+            "Bedroom",
+            "Headboard, closet track, window sill"
+          ]
+        ]
       }
-    },
-    {
-      "h2": "",
-      "paras": []
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can my guests or helpers park on the street overnight?",
+      "a": "Residents of multi-family buildings can request up to 13 overnight exemptions a month from the city. Without one, street parking is not allowed from 2:30 to 5 a.m. It is a question for house guests more than for cleaners, since a daytime visit is over long before then."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you need the owner's permission in a rented condo?",
+      "a": "Not for ordinary cleaning inside your own unit. The building may still want to know who is coming, so check with the manager. If you want sealed stone, carpets or built-in appliances treated, ask your landlord what products are allowed."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How do you keep noise down for neighbors?",
+      "a": "We vacuum in the middle of the day where the building allows it, lift chairs instead of dragging them and keep the front door shut. Tell us about a baby next door or a neighbor who works nights, and we can plan the loud rooms around it."
     }
   ]
 }
