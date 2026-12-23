@@ -124,7 +124,7 @@ function townPage(html, service, town, d) {
   const inner =
     `<div class="pcc-guide pcc-local"><h2>${esc(d.heading)}</h2><div class="rule"></div>${d.intro.map(p).join("")}${parts.join("")}` +
     `<p class="pcc-callout"><a href="/services/${service}">${esc(s.page)}</a></p>` +
-    reviewBlock(reviewsFor(service, town), "What customers say") + faqBlock(d.faqs, d.faqTitle ?? `${s.link} questions from ${name}`) + `</div>` +
+    reviewBlock(reviewsFor(service, town), "What customers say") + faqBlock(d.faqs, `${s.ask ?? s.link} questions from ${name}`) + `</div>` +
     links(`Also in ${name}`, [...others.map((k) => [`/${k}/${town}`, `${SERVICES[k].link} in ${name}`]), [`/locations/${town}`, `All services in ${name}`]]) +
     links("In nearby towns", near.map((t) => [`/${service}/${t}`, `${s.link} in ${TOWNS[t].name}`]));
   html = swapBody(html, inner);

@@ -27,7 +27,7 @@ export const SERVICES = {
   "regular-cleaning": { link: "House cleaning", page: "How recurring visits work", photos: ["wiping-wood-table", "crew-of-five", "wiping-kitchen-counter", "vacuuming-hallway", "green-microfiber-cloths"] },
   "office-cleaning": { link: "Office cleaning", page: "Our office cleaning service", photos: ["crew-of-five", "vacuuming-hallway", "green-microfiber-cloths", "dusting-wall-by-mirror", "equipment-on-wood-floor"] },
   "condo-cleaning": { link: "Condo cleaning", page: "Condo and apartment cleaning explained", photos: ["black-kitchen-corner", "grey-bathroom", "wiping-kitchen-counter", "steel-fridge-wood-floor", "crew-of-five"] },
-  "short-term-rental": { link: "Rental turnovers", page: "How a rental turnover works", photos: ["white-bathroom", "green-microfiber-cloths", "black-kitchen-wood-floor", "wiping-wood-table", "wiping-kitchen-counter"] },
+  "short-term-rental": { link: "Rental turnovers", ask: "Rental turnover", page: "How a rental turnover works", photos: ["white-bathroom", "green-microfiber-cloths", "black-kitchen-wood-floor", "wiping-wood-table", "wiping-kitchen-counter"] },
 };
 
 // The client's own job photos, cropped to 3:2 in assets/town/. The alt text
