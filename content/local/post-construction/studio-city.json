@@ -1,39 +1,53 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning after construction in Studio City",
-  "intro": [],
+  "description": "Construction cleaning in Studio City after a kitchen, bath or whole-house remodel, covering the older rooms that caught the dust as well as the new ones.",
+  "hero": "For prewar houses where a new kitchen meets an old hallway and the dust went into both.",
+  "heading": "New Rooms Inside an Old Studio City House",
+  "intro": [
+    "Cleaning up after a remodel in Studio City means two kinds of room under one roof: the new kitchen or bath, and the older rooms beside it that took the dust. We clean both. Do only the new part and the first person down the hall carries plaster powder back into it.",
+    "Laurel Terrace, just south of Ventura Boulevard and west of Laurel Canyon, shows how common the mix is. The city surveyed 328 properties there in 2013, mostly one-story houses from the late 1920s to the mid 1940s, and noted 94 with extensive alterations."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Where the powder settles",
+      "paras": [
+        "Plastic sheeting slows dust down. It still gets through the heater, the gap under a door and every trip to the truck. This is where we look in each part of the house."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Part of the house", "First places we check"],
+        "rows": [
+          ["New kitchen", "Drawer boxes, hinges, tops of wall cabinets"],
+          ["New bathroom", "Vanity interior, tile edges, stickers on glass"],
+          ["Old hallway", "Heater grille, door tops, picture hooks"],
+          ["Old bedrooms", "Closet shelves, lampshades, window locks"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Working on a 50 foot lot",
+      "paras": [
+        "Lots in Laurel Terrace average about 50 by 135 feet. During a job, the bin, the tile saw and two trucks can fill the driveway and the strip of lawn beside it. Ask your contractor which door is the work door and when the bin leaves. We clean toward that door and finish there, so nobody walks back over a floor that is done.",
+        "If tile or stone was cut in the side yard, say so. That slurry dries pale and comes inside on shoes, so the path from the gate gets swept before we start on the rooms."
+      ]
+    },
+    {
+      "h2": "One visit or three",
+      "paras": [
+        "A single bathroom with a door that closes may need one visit. A kitchen with the walls opened up is better split: a rough pass while the trades are still coming and going, a detail clean after the last coat of paint, and a short touch-up once the punch list is signed. Send the date the floor finisher wants people kept off the boards. That date sets ours."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean while my family is living in the house?",
+      "a": "Yes. We start with the bedrooms and one bathroom so you have clean rooms to sleep and wash in, then move toward the work area. Clear the beds and dressers, keep pets in a closed room, and tell us which rooms the trades still need the next day."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What if my house was built before 1978?",
+      "a": "Ask your contractor about lead paint before you book us. The federal rule says paid work that disturbs paint in a home from before 1978 has to be done by a certified firm. Their own cleanup comes first. We come in after the contractor tells you that area is finished."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean sofas and rugs that were under plastic?",
+      "a": "We vacuum rugs, cushions and lampshades with a brush head, on both sides where we can turn them. Curtains, wool and silk are better sent to a cleaner that handles fabric. Point out anything valuable, and we leave it covered until you decide."
     }
   ]
 }

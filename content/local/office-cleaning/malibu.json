@@ -1,39 +1,53 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO office cleaning in Malibu",
-  "intro": [],
+  "description": "Office cleaning in Malibu for Civic Center suites, clinics, shops and studios: evening visits, sand at the entry and mop water that goes down the right drain.",
+  "hero": "Evening or early visits for offices, clinics, studios and shops spread along the highway.",
+  "heading": "Cleaning Malibu Offices, Clinics and Shops After Closing",
+  "intro": [
+    "Many workplaces in Malibu are small: a few desks over a shop, a clinic with two treatment rooms, a real estate office by the highway. They do not need a night crew of ten. They need the restroom, the kitchenette, the entry and the glass done properly while nobody is there.",
+    "We come Monday through Saturday at any hour. In summer, an early start before the beach traffic may be the easier choice."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Find out where your drains go",
+      "paras": [
+        "This is an odd question for an office, but it matters here. The commercial core of the Civic Center is connected to the city's own treatment plant. A building elsewhere may be on a septic tank, and the shop next door may share it. Ask your landlord which it is. On a tank we keep wipes and strong products out of the toilets and ask which sink to use for mop water."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Sidewalks and entries",
+      "paras": [
+        "Malibu does not allow washing down sidewalks or driveways, so the front of a shop is swept, not hosed. We sweep to the property line, shake out the mats and spot clean gum or drips by hand with a cloth. If your lease puts the walkway on you, tell us how far it runs."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Workplace", "Every visit", "Once a week"],
+        "rows": [
+          ["Shop", "Door glass, mat, fitting room, till counter", "Lower shelves, window ledge"],
+          ["Clinic", "Restroom, sinks, waiting chairs", "Baseboards, blinds"],
+          ["Studio or gym", "Mirrors, floor, water station", "Lockers, equipment feet"],
+          ["Upstairs office", "Kitchenette, bins, desks left clear", "Stairs and handrail"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Working from a house",
+      "paras": [
+        "Plenty of small firms run from a guest room or a converted garage. If clients come to the door, we can clean that part on a separate day from the house, with its own list. Lock away anything with a client's name on it. Show us which door they use, because that path is what they see: the gate, the step, the bathroom and the chair.",
+        "Send photos and the days people are in. Two short visits a week often fit such a place better than one long one."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "How do you keep sand off a shop floor?",
+      "a": "Two mats help more than extra mopping: a coarse one outside and a flat one inside, each long enough for two steps. We vacuum both before the floor, because a mop pushes sand around. On busy beach days, ask whoever closes to give the entry a quick sweep."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a clinic or a dental office?",
+      "a": "Yes, the general areas: floors, sinks, restrooms, waiting room, door handles. Instruments, medical waste and anything your own rules reserve for trained staff stay with your team. Give us your list of off-limits rooms and products before the first evening, and walk us through once."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What happens if the highway is closed on our cleaning night?",
+      "a": "We call you and look for the next free evening or an early morning. If there is another way round and it is safe, we may still come, only later. Give us a contact who can approve a change after hours, and tell us which rooms cannot wait."
     }
   ]
 }

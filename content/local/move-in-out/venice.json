@@ -1,39 +1,78 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO move-in and move-out cleaning in Venice",
-  "intro": [],
+  "description": "Move-out and move-in cleaning in Venice, where many tenancies run for years: ovens, closets, sills and the wall behind the range, once it is empty.",
+  "hero": "For homes that have not been empty in years, and for the people about to live there next.",
+  "heading": "Moving Out After Many Years in Venice",
+  "intro": [
+    "Venice renters stay put. In ZIP code 90291, more than half of the households that rent had been in the same home since before 2020. When somebody like that finally leaves, the cleaning is about years of cooking and shelves that never moved.",
+    "So give it more time than the size of the place suggests. A one-bedroom held for twelve years is a longer job than a three-bedroom held for one."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "What a long stay leaves behind",
+      "paras": [
+        "These four spots decide how long we need. Send a picture of each."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Spot",
+          "What is there",
+          "What you can do first"
+        ],
+        "rows": [
+          [
+            "Behind the range",
+            "Baked grease, lost spoons",
+            "Ask the owner who may pull it out"
+          ],
+          [
+            "Closets",
+            "Dust outlines of boxes",
+            "Take out rods and hooks you added"
+          ],
+          [
+            "Window sills",
+            "Rings from plant pots",
+            "Move the plants a week early"
+          ],
+          [
+            "Shower",
+            "Layers of soap, tired caulk",
+            "Report loose tile to the owner"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Wait for the last carry",
+      "paras": [
+        "On a block where the truck cannot reach the front door, each couch and box crosses the kitchen on its way to the back gate. Shoes bring the alley in with them. Book us for after the truck has gone, even if that means the evening. Leave the gate key and the garage remote on the counter, and tell your mover we need the hall clear."
+      ]
+    },
+    {
+      "h2": "Coming in after somebody else",
+      "paras": [
+        "If you are the new tenant, start with what you eat from and wash in. We do drawers, cupboards, the refrigerator, the medicine chest and the tub before your first box is opened. In a cottage with wood walls, a morning with the windows open helps with the smell of old paint and cooking. Bring your shower curtain and bath mat that day and we can hang them."
+      ]
+    },
+    {
+      "h2": "Getting it ready for photographs",
+      "paras": [
+        "An owner who plans to sell has a different target: the camera. Bare rooms show the glass and the floor more than anything else. Set our date after the painter and before the photographer, with a night in between for floors to dry and for you to notice the one lamp that needs a bulb."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "I have rented here for twelve years. What should I do myself?",
+      "a": "The sorting, because only you can decide what goes. Clear under the sinks, the top closet shelf and the space above the refrigerator. Leave the scrubbing to us, and send honest photos of the oven so that the time in the quote is right."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean the garage or a storage shed as well?",
+      "a": "Yes, once it is empty. We sweep, take down cobwebs, wipe the shelves and clean the door that leads to the house. Old paint, batteries and pool chemicals have to be gone first. Ask for this in the quote, since a garage on the alley can hold a lot of dust."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you come while the painter is still working?",
+      "a": "Better the day after. Wet walls pick up dust, and a painter walks back over a mopped floor. If the dates cannot move, we can take rooms with a dry door between us and them, then return for the rest once the paint has set."
     }
   ]
 }

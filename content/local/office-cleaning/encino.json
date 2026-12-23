@@ -1,39 +1,78 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO office cleaning in Encino",
-  "intro": [],
+  "description": "Office cleaning in Encino for suites in the low buildings along Ventura and Burbank boulevards, with a clear split between your lease and the landlord.",
+  "hero": "For law, therapy, accounting and dental suites that share a hallway, a stairwell and a trash room.",
+  "heading": "Small Suites in Encino's Low Office Buildings",
+  "intro": [
+    "An Encino office is often a few rooms on the second floor of a low building. The city's survey of the area describes its midcentury offices that way: two to four stories, on or beside Ventura and Burbank boulevards.",
+    "Cleaning one is quick once two questions are answered. What does the landlord's janitor already do, and how does our crew get in after the front door locks?"
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Read the lease before you write the list",
+      "paras": [
+        "Shared buildings split the cleaning, and tenants sometimes pay twice for the same restroom. Check yours against this."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Space",
+          "Often covered by",
+          "Ask the manager"
+        ],
+        "rows": [
+          [
+            "Lobby, stairs, elevator",
+            "The building",
+            "Which nights it is done"
+          ],
+          [
+            "Restrooms on the hall",
+            "The building",
+            "Who refills soap and paper"
+          ],
+          [
+            "Your rooms and kitchenette",
+            "You",
+            "Nothing, this is our part"
+          ],
+          [
+            "Bags to the trash room",
+            "Depends on the lease",
+            "Where the key is kept"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Rooms where people talk in private",
+      "paras": [
+        "In a therapist's suite the waiting room works harder than the office. Chair arms, the door handle, the tissue box shelf and the sound machine get touched all day. In a law or tax office, paper is the issue. We do not shift files, even to dust. Leave a desk clear if you want it wiped, and leave it full if you want it skipped."
+      ]
+    },
+    {
+      "h2": "Neighbors behind the boulevard",
+      "paras": [
+        "Houses begin right behind many of these buildings, so the parking lot is somebody's back fence. Late at night we carry glass out in a lined bin instead of tipping it, and keep the van doors shut. If your lot gate locks at a set time, tell us the hour. We take bookings around the clock from Monday through Saturday, and an early start before your first appointment suits some buildings better."
+      ]
+    },
+    {
+      "h2": "Dust from the 101",
+      "paras": [
+        "The freeway runs above street level through Encino. Suites on that side can show a grey line on the window sill within days. Put those sills on each visit and leave the ones facing the courtyard for once a month."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Is once a week enough for a three room suite?",
+      "a": "Often, yes, when the building looks after the restrooms and only a few people come in. Empty the kitchenette bin yourselves midweek. If clients sit in your waiting room every day, a second short visit for that room and the glass door is worth having."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How do you get in if the building locks early?",
+      "a": "Through whatever the manager allows: a key, a fob or a code of our own. Ask for one that can be cancelled later without changing yours. We also need the alarm steps for the suite, which may be separate from the alarm for the building."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a dental office in Encino?",
+      "a": "We can do the reception, offices, staff room, restrooms and floors. Treatment chairs, instruments and red bag waste stay with your trained staff. Mark those rooms on a floor plan, and tell us which floor cleaner your equipment supplier allows near the chairs."
     }
   ]
 }

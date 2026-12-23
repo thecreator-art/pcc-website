@@ -1,39 +1,50 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO condo and apartment cleaning in West Hollywood",
-  "intro": [],
+  "description": "Condo cleaning in West Hollywood, from Kings Road mid-rises to towers near Sunset: balcony sliders, baths without windows, garages and front desks.",
+  "hero": "For homes with one wall of glass, a bath with no window and a garage gate to get through first.",
+  "heading": "Condos From Kings Road Up to Sunset",
+  "intro": [
+    "Roughly 5,300 homes in West Hollywood are in buildings of 50 units or more. A visit to one starts in the garage and ends at a sliding door, and we plan both ends before we talk about the kitchen.",
+    "Many of these units share a shape. The front door opens on an inside corridor, the bath and closets sit in the middle, and daylight comes from the balcony side. Dirt follows the same plan, which makes the work easy to predict."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "How Kings Road got its balconies",
+      "paras": [
+        "Kings Road was a street of single houses until it was rezoned for dense housing in 1963. The buildings that came next were bigger, and the city's housing study lists what they have in common: balconies with full glass sliders, a raised base and parking underneath. West Knoll Drive has a cluster of them too.",
+        "Sixty years on, those sliders are the hardest-working part of the unit. We vacuum the track, loosen what is packed in the corners with a small brush, and wipe the rail on both sides. The inside of the glass comes last, once the dust is down."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
-      "table": {
-        "head": [],
-        "rows": []
-      }
+      "h2": "The bathroom with no window",
+      "paras": [
+        "A bath in the middle of the floor plan depends on its fan. When the cover is furred with lint, steam stays in the room and settles on the ceiling and the top of the door. We wash the cover, wipe the upper walls and dry the caulk line around the tub. Run the fan for a while after each shower and the next visit is shorter."
+      ]
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Balconies have someone underneath",
+      "paras": [
+        "We clean a balcony with a broom, a bucket and cloths, never a hose, because the water would land on the neighbor below. Bring plants inside or group them on one side. The outside face of the building is a job for the association."
+      ]
+    },
+    {
+      "h2": "Before the first visit, email the desk",
+      "paras": [
+        "Ask how vendors sign in, what insurance paperwork the association wants, and which level of the garage we may use. Copy us on the reply. If the gate opens by phone, make sure it rings a number that somebody answers during the day."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean the outside of my balcony glass?",
+      "a": "Yes, the panes that open onto the balcony, when we can stand on it safely. Fixed windows with nothing beneath them are left to the building's exterior cleaner. Your association can tell you when that is next due, and we can do the inside in the same week."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "My building has a pool courtyard. Does that change anything?",
+      "a": "A little. In courtyard buildings the front door and a window often face the walkway around the pool, so they pick up splashes, sunscreen and leaves. Put both on the list. We also carry equipment past people's doors, so a mid-morning visit is considerate."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you get a condo ready for listing photos?",
+      "a": "Yes. Book us for the day before the photographer. Cameras pick up smudged mirrors, dusty slats and water spots on black fixtures, so those come first. Clear the counters yourself if you can, because an agent often wants to choose what stays in the picture."
     }
   ]
 }

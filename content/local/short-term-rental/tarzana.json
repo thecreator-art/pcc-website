@@ -1,39 +1,87 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning between rental guests in Tarzana",
-  "intro": [],
+  "description": "Rental turnovers in Tarzana for hosts near the Reseda Boulevard trailhead: dusty shoes, bikes, linens for longer stays and a stocked supply shelf.",
+  "hero": "Turnovers for homes where guests come back from the trail with half of it on their socks.",
+  "heading": "Guests Who Come for the Trails",
+  "intro": [
+    "A Tarzana rental falls under the city's home-sharing rules, so check that yours is allowed and registered first. The rules are laid out on our Los Angeles page.",
+    "Then think about dust. Reseda Boulevard ends at Marvin Braude Mulholland Gateway Park, where trails for hikers, mountain bikers and riders connect to Topanga State Park. A guest who walks there before breakfast brings fine dirt back to your shower, your sofa and your white towels."
+  ],
   "sections": [
     {
-      "h2": "",
+      "h2": "Catch the dust at the door",
       "paras": [],
-      "list": []
+      "list": [
+        "A stiff mat outside and a washable one inside",
+        "A bench with a tray under it for boots",
+        "A hose or a bucket by the side gate for bikes and paws",
+        "A basket marked for dirty towels, so nobody uses the bath mat"
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Stock the shelf by length of stay",
+      "paras": [
+        "We refill from supplies you keep in the house. These amounts for two guests are a starting point. Adjust them after your first few bookings."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Item",
+          "Two nights",
+          "A week"
+        ],
+        "rows": [
+          [
+            "Bath towels",
+            "4",
+            "8"
+          ],
+          [
+            "Dark towels for hikers",
+            "2",
+            "4"
+          ],
+          [
+            "Toilet paper",
+            "3 rolls",
+            "6 rolls"
+          ],
+          [
+            "Dish tabs and trash bags",
+            "3 of each",
+            "8 of each"
+          ],
+          [
+            "Coffee",
+            "One small bag",
+            "Two bags"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "What the crew checks last",
+      "paras": [
+        "After a trail weekend we go back over four places with a bright light: the shower floor, the gap under the sofa cushions, the bedroom rug and the inside of the washing machine, where grit settles. Then the photos go to you, along with anything that is torn, stained or missing."
+      ]
+    },
+    {
+      "h2": "A long lot takes a longer list",
+      "paras": [
+        "If guests may use a yard, a fire pit or a fruit tree, say so in the house notes and in ours. We can wipe the outdoor table, coil the hose and pick up fallen fruit near the door. Set a border too. Everything past the lemon tree, for example, may be the gardener's side, and guests can be asked to leave their boots there after a wet walk."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can white towels survive hikers?",
+      "a": "Longer, if there is something else to grab. Leave two dark towels per guest near the back door and mention them in your welcome note. We wash trail towels apart from the bath set. Anything with sunscreen or red dirt on it gets treated before it goes in."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How many sets of sheets should a Tarzana host own?",
+      "a": "Three per bed is comfortable: one on the bed, one in the wash and one on the shelf. With two, a slow dryer can hold up the whole afternoon. Buy the same color and size for each room, so a stained sheet can be swapped without a hunt."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you check for damage after each guest?",
+      "a": "We photograph what we find while we clean, such as a cracked glass, a burn on the counter or a broken blind, and send you the pictures. You decide what to raise with the guest or the booking site. We do not contact guests for you."
     }
   ]
 }

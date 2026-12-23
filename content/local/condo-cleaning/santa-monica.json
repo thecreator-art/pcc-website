@@ -1,39 +1,80 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO condo and apartment cleaning in Santa Monica",
-  "intro": [],
+  "description": "Condo cleaning in Santa Monica for small buildings with no front desk: entry codes, stairs, quiet hours, balcony doors and the inside of the glass.",
+  "hero": "For walk-ups, townhouse condos and mid-rises where you are the one who lets us in.",
+  "heading": "Condos Without a Front Desk",
+  "intro": [
+    "A condo cleaning in Santa Monica rarely starts with a concierge. About four in ten owners in the city live in a building with more than one home, and the largest group of them is in buildings of just five to nine units.",
+    "Places that size are often run by the owners. Nobody signs us in, so the code, the parking space and the rule about noise all have to come from you."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Send these before the first visit",
+      "paras": [
+        "One short message with these five lines is enough."
+      ],
+      "list": [
+        "The gate or lobby code, and a number to call if it stops working",
+        "Which floor, and whether the stairs are inside or outside",
+        "The space where a car may stand, with its number",
+        "Which wall you share with a bedroom next door",
+        "Any paper the board wants from vendors, such as proof of insurance"
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Three kinds of building",
+      "paras": [
+        "Each has its own slow part. Ours is the carrying, yours is the access."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Building",
+          "How we get in",
+          "What takes longer"
+        ],
+        "rows": [
+          [
+            "Walk-up, five to nine units",
+            "A key or code from you",
+            "Gear carried up by hand"
+          ],
+          [
+            "Mid-rise near Ocean Avenue",
+            "Intercom or lobby desk",
+            "Waiting for the elevator"
+          ],
+          [
+            "Townhouse condo",
+            "Your own front door",
+            "Short stairs, a bath on each level"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "The sunny side and the alley side",
+      "paras": [
+        "Late sun from the west shows every streak on a balcony slider. We clean the inside of that glass, then the frame and the track, and we do the outer face only where the balcony gives a safe place to stand. Rooms over the alley collect a darker dust from cars and bins. Their sills and screens get the extra minutes there."
+      ]
+    },
+    {
+      "h2": "Living by a small association",
+      "paras": [
+        "In a building of six homes, everybody notices a bucket on the landing. Our gear stays inside your unit, the hall door stays shut while the vacuum is on, and trash goes to your own bin. If the building asks for quiet before a certain hour, we take the kitchen and bath first and leave floors for later. Let the board know our day once, by email, and nobody has to wonder who is on the stairs."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "There is no elevator in my building. Does that matter?",
+      "a": "It helps to know. We pack what your rooms need and leave the rest in the van, so nothing blocks the landing. Tell us how many flights there are and if they are outdoors, since wet steps slow the carrying on a rainy day."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean the hallway for our small HOA?",
+      "a": "We can quote it as a separate job. The request should come from the board, because the cost and the keys belong to all the owners. Give us the number of floors, the kind of flooring and how often you want it done."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you wash the outside of condo windows?",
+      "a": "Only from a balcony or patio with safe footing. For the other panes, ask your board when the building is next due. We take care of the inside glass, the frames and the tracks, and grit in the track is often what makes a slider hard to push."
     }
   ]
 }

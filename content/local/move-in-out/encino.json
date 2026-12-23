@@ -1,39 +1,77 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO move-in and move-out cleaning in Encino",
-  "intro": [],
+  "description": "Move-in and move-out cleaning in Encino, with the garage, side yard and driveway planned so movers and cleaners in Encino Village do not collide.",
+  "hero": "For the empty hours between the moving truck and the new keys, garage included.",
+  "heading": "Moving Through Encino Village's Four Openings",
+  "intro": [
+    "A move-out clean in Encino usually covers a one-story house with an attached garage, and the garage is the part people forget. Put it on the list on day one.",
+    "Encino Village shows why timing matters too. The tract has 438 houses behind a block wall or fence, and its streets meet the outside at four places: two on Hatteras Street and two on Aldea Avenue. Your truck, our van and the buyer's sofa all pass through one of them."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Who gets the driveway, and when",
+      "paras": [
+        "Most of these lots have one driveway, and it cannot hold a moving truck and a cleaning crew together. This order leaves the fewest people waiting on the lawn."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Part of the day",
+          "In the driveway",
+          "In the house"
+        ],
+        "rows": [
+          [
+            "Morning",
+            "Moving truck",
+            "Movers, front door propped open"
+          ],
+          [
+            "Midday",
+            "Cleaning van",
+            "Kitchen, baths, closets, then floors"
+          ],
+          [
+            "Late afternoon",
+            "Buyer or agent",
+            "Walkthrough with the lights on"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "What an attached garage hides",
+      "paras": [],
+      "list": [
+        "Paint cans and garden sprays, which have to leave with you",
+        "A pale rectangle where the freezer stood, with years of dust around it",
+        "Webs along the door track and behind the water heater",
+        "Hooks, shelf liners and labels the next owner did not ask for"
+      ]
+    },
+    {
+      "h2": "Four designs, many changes since",
+      "paras": [
+        "The first buyers chose between four kinds of house: moderns, transitionals, ranches and Colonials. Owners have altered many of them since, with vinyl windows, new doors and wider kitchens. So we do not quote from the original plan. Tell us how many baths there are now, whether the garage has become a room, and if any window sticks."
+      ]
+    },
+    {
+      "h2": "Leaves on moving day",
+      "paras": [
+        "Ash, magnolia and sweet gum line these streets. Sweet gum drops hard, spiky seed balls, and movers bring them in on their boots all morning. Leave us an old mat for the front door. We do the entry floor last, after the final box has gone and the truck has left."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean the garage in a move-out?",
+      "a": "Yes, when it is on the list. We sweep, knock down webs, wipe shelves and clean the door to the house. Old oil stains on the slab are a job for a pressure washing company. Please have the garage empty, since we do not haul things away."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean while the seller is still packing?",
+      "a": "It works poorly. A room full of boxes gets cleaned around, and then it has to be done again. If the dates are tight, close off two bedrooms that are fully empty and we can begin there while the packing goes on in the kitchen."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Should I clean before my furniture arrives in Encino?",
+      "a": "Yes, even if the house looks tidy. Bare closets and empty kitchen drawers take a crew very little time, and you can unpack straight into them. Ask the seller to leave water and power on through that day, and send us the gate or garage code."
     }
   ]
 }

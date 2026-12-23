@@ -1,39 +1,60 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning between rental guests in Malibu",
-  "intro": [],
+  "description": "Short-term rental cleaning in Malibu for permitted homes: turnovers from Monday to Saturday, guest limits, posted house rules and linens on a septic system.",
+  "hero": "For owners with a city permit who need the beds, baths and sand sorted by three o'clock.",
+  "heading": "Turnovers for Permitted Malibu Rentals",
+  "intro": [
+    "Malibu requires a short-term rental permit, and has since January 15, 2021. The number has to appear on every advertisement. If the house is on a septic system, the owner also needs a valid operating permit for it or a compliance agreement with the city. Get those in order first. Then we can talk about sheets.",
+    "Our turnover runs from an 11 a.m. checkout to a 3 p.m. arrival, Monday through Saturday."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "How many guests, and how many towels",
+      "paras": [
+        "The city caps a rental at two people for each bedroom on record, plus two more, and never above 14 without a special event permit. The owner counts too, if present. We use that figure to set up the house, so each guest the permit allows has a bed and a dry towel."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Bedrooms on record", "Most people", "Bath towels for two rounds"],
+        "rows": [
+          ["2", "6", "12"],
+          ["3", "8", "16"],
+          ["4", "10", "20"],
+          ["5", "12", "24"],
+          ["6 or more", "14", "28"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Four hours and one washing machine",
+      "paras": [
+        "The city asks homes on septic to spread laundry through the day. A turnover pushes the other way, with every sheet due at once. We can take the linens away, or make the beds from a second set and run only the towels on site. Beach towels are the bulk of it. Keep them apart from the bath towels, in a darker color, and guests tend to use the right ones."
+      ]
+    },
+    {
+      "h2": "Last look before guests arrive",
+      "paras": [
+        "The permit rules give us a few things to check that a normal clean would not include."
+      ],
+      "list": [
+        "The city's Code of Conduct, posted inside the front door or on the wall beside it",
+        "Smoke and carbon monoxide detectors in place, with no low battery chirp",
+        "Fire extinguisher where the guest book says it is",
+        "Deck, outdoor shower and door tracks clear of sand",
+        "A lined bin in each bathroom, so wipes stay out of the toilet"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you do a Sunday turnover in Malibu?",
+      "a": "No. Sunday is our day off. For a weekend house that means planning ahead: end stays on Saturday or Monday, or block Sunday night. Set it in the booking calendar as a rule, so a same-day change on a Sunday cannot be sold by accident."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Who should guests call if something goes wrong?",
+      "a": "You or your agent. The city requires a contact who answers at any hour while the home is rented, and who can get in and fix things. That is not a role for the cleaners. We send you photos of damage and low supplies during the turnover, so you hear about it first."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do I have to live in the house to rent it out in Malibu?",
+      "a": "Not under the permit rules in force in December 2026. The city passed a second ordinance that would require a host on site, but it cannot start until the Coastal Commission approves it. Look at the city's rental page before you plan a season around it."
     }
   ]
 }

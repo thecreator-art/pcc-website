@@ -1,39 +1,73 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning after construction in Brentwood",
-  "intro": [],
+  "description": "Post construction cleaning in Brentwood for Crestwood Hills remodels, canyon additions and new houses, with bare block, open wood and glass done separately.",
+  "hero": "For block and timber houses off Kenter, additions in the canyons and new homes on older lots.",
+  "heading": "Dust Cleanup in Crestwood Hills and Newer Brentwood Houses",
+  "intro": [
+    "After a remodel in Brentwood, the walls tell us how to begin. A midcentury house may have bare block and open wood. A newer one is mostly painted board, stone and a long run of closets. Dust sits differently on each, so we ask what the house is made of before we ask how big it is.",
+    "We come up to three times: when the heavy work is done, after paint and fixtures, and once more after the last repairs."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Block, timber and glass",
+      "paras": [
+        "Crestwood Hills started in 1946, when four musicians decided to pool their housing budgets. About 160 houses were built from eight designs, in concrete block, wood and wide panes of glass. Raw block holds drywall powder in its pores, so it gets a brush vacuum before any damp cloth goes near it.",
+        "A city survey from 2013 counted seventeen of the originals as historic monuments. If yours is one of them, ask your architect which finishes were approved and send us that list ahead of the detail visit."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Material",
+          "First pass",
+          "Second pass"
+        ],
+        "rows": [
+          [
+            "Bare concrete block",
+            "Brush vacuum, top row down",
+            "Dry cloth, water only if it is sealed"
+          ],
+          [
+            "Open ceiling boards",
+            "Soft brush along the grain",
+            "The finisher's own product, if named"
+          ],
+          [
+            "Large fixed glass",
+            "Vacuum the frame and sill",
+            "Wash and dry the inside face"
+          ],
+          [
+            "New painted board",
+            "Dry dust from the ceiling line",
+            "Barely damp cloth"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "New builds and big additions",
+      "paras": [
+        "Around 1,600 homes in the 90049 ZIP code went up in 2010 or later, by Census estimate. In a house that new, the hours go into the parts that arrived in boxes: drawer runners, appliance cavities, speaker grilles and the rails of pocket doors. Protective film comes off before we clean, so ask your contractor who is peeling it. A room count with bathrooms, closets and stairs listed apart helps us more than square footage."
+      ]
+    },
+    {
+      "h2": "Getting tools up the hill",
+      "paras": [
+        "A canyon lot can have a steep drive, a turnaround full of lumber and room on the street for one truck. Send a photo taken from the road. If the tile setters have the driveway that morning, we can carry in from the curb, provided there is a clear path and one outside door we can use. Ask the site lead to leave us a working sink and a live outlet on each floor."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "When should the first cleaning happen after drywall?",
+      "a": "As soon as sanding has finished and the scraps are out. In a house with raw block or ceiling boards, do it before the finish carpenter starts, because those surfaces are harder to reach once cabinets and trim are in. The detail visit follows after paint."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean an unsealed wood ceiling?",
+      "a": "Yes, dry. We use a soft brush on the vacuum and leave liquid off raw boards unless the person who finished them names a product. Tell us the height at the ridge so we bring the right pole and ladder, and when the wood was last oiled."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can we stay in the house while part of it is still being built?",
+      "a": "Yes, if one side is finished and can be shut off with doors or plastic. We clean that side and the hall leading to it, then return for the rest. Point out where everyone sleeps, so the bedrooms and one bathroom are done first."
     }
   ]
 }

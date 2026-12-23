@@ -1,39 +1,68 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning between rental guests in Brentwood",
-  "intro": [],
+  "description": "Short-term rental cleaning in Brentwood for hosts who share the home they live in: guest rooms, separate entrances and turnovers from Monday to Saturday.",
+  "hero": "Turnovers for a guest room, a suite with its own door or the whole home while you are away.",
+  "heading": "Turnovers When the Guest Room Is Yours Too",
+  "intro": [
+    "Brentwood is part of Los Angeles, so the city's home-sharing rules apply here. Read those before you list, and ask the city about any separate unit behind the house. In practice the host lives in the place, and the turnover has to work around a family's things.",
+    "We work between an 11 a.m. checkout and a 3 p.m. arrival. In that gap we strip the beds, clean the bath and kitchen, restock from your shelf and send photos of any damage."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Three setups and what each one needs",
+      "paras": [
+        "Tell us which of these is closest to yours. It sets the length of the visit more than the number of beds does."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Setup",
+          "What we clean",
+          "What you do first"
+        ],
+        "rows": [
+          [
+            "A bedroom in your house",
+            "That room, its bath, the path to it",
+            "Tell us which kitchen shelf is for guests"
+          ],
+          [
+            "A suite with its own door",
+            "The suite, its kitchenette and the doorstep",
+            "Open the side gate, keep the dog indoors"
+          ],
+          [
+            "Your home while you travel",
+            "Every room guests used",
+            "Lock one closet, clear the refrigerator door"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Finding the door on a street without signs",
+      "paras": [
+        "Guests come to visit family, the university or the Getty Center on the hill, and many get here after dark. On streets with tall hedges and few house numbers, the entry matters. We can sweep the path, wipe the keypad, check that the porch light works and put the mat straight. Take one daytime photo of the gate and one of the lock, and use the same pair for your guests and for us."
+      ]
+    },
+    {
+      "h2": "Linens that go back in the right cupboard",
+      "paras": [
+        "When a family and its guests share one laundry, towels wander. Buy the guest set in a color you do not use yourself and keep it on its own shelf. We can wash on site if your machine is quick, or take the linens away. Leave one spare set per bed in case a wash runs long.",
+        "A blanket or a duvet needs its own wash day. Give us a gap in the calendar about once a month, and the slow items can be done then, along with the mattress and the space under the bed."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you turn over a guest room while we are at home?",
+      "a": "Yes. We only need the room, its bath and the hall between them. Tell us which doors stay closed and where the dog is. If you share the kitchen with guests, we wipe the counters and their shelf and leave the rest of your things alone."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What happens when a stay ends on a Sunday?",
+      "a": "We come on Monday, because we are closed on Sundays. Block Sunday night in your calendar, or set Sunday as a day with no checkout. A Monday arrival can still work if the clean is booked for that morning and guests come at three."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you bring the coffee and toilet paper?",
+      "a": "We restock from what you keep on the host's shelf. Buy in bulk, label the shelf and write down how many of each go out per stay. After each turnover we can tell you what is low, so you have a few days to replace it."
     }
   ]
 }

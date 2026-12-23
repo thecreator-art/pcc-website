@@ -1,39 +1,71 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO recurring house cleaning in Brentwood",
-  "intro": [],
+  "description": "Regular house cleaning in Brentwood planned around the trees: sycamore leaves in the canyon, magnolias on Gretna Green, and the dirt both bring indoors.",
+  "hero": "Weekly, every two weeks or monthly, with the entry, the back door and the patio track near the top of the list.",
+  "heading": "House Cleaning Under Sycamores and Magnolias",
+  "intro": [
+    "Much of the dirt in a Brentwood house starts outside. Leaves, seed fluff and damp soil come in on shoes, dogs and stroller wheels, so our regular visits begin at the doors and work inward.",
+    "Pick weekly, every two weeks or monthly. The first visit is normally a deep clean, and after that the list is shorter."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "What your street trees drop",
+      "paras": [
+        "The city's older street tree list has sycamores along Mandeville Canyon Road, and magnolias on Bowling Green Way and Gretna Green Way. They shed on different calendars. University of California advisers write that sycamores start losing leaves in midsummer and speed up in September and October until the branches are bare. If you live under them, consider going from every two weeks to weekly for those months."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Where it lands",
+          "On a regular visit"
+        ],
+        "rows": [
+          [
+            "Front mat and entry floor",
+            "Mat shaken out, floor vacuumed, then mopped"
+          ],
+          [
+            "Patio door track",
+            "Vacuumed dry before anything wet"
+          ],
+          [
+            "Mud room or laundry",
+            "Baskets lifted, corners swept"
+          ],
+          [
+            "Dog bed and the rug under it",
+            "Vacuumed both sides"
+          ],
+          [
+            "Window sills on the tree side",
+            "Wiped every other visit"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Dogs, children and a house in use",
+      "paras": [
+        "Tell us the dog's name and which gate has to stay latched. If there is a nap in the early afternoon, we do the far rooms first and keep the vacuum for later. Toys go in one basket per room, unsorted, because every family has its own order. If somebody works from home, mark the hours of their calls on the note and we clean that room before or after."
+      ]
+    },
+    {
+      "h2": "Trading tasks through the year",
+      "paras": [
+        "The length of the visit can stay the same while the work moves around. In leaf season the patio door and the back hall take a bigger share. In the quieter months we use those minutes on lamp shades, the inside of the oven door or the shelf of cookbooks. Leave a line on the counter with your choice, or let the crew pick from the list we agreed."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Do you sweep the porch and patio as well?",
+      "a": "We sweep the doorstep, shake the mats and wipe the patio table if you put it on the list. Leaves across the whole yard are a job for your gardener, and gutters and outside glass belong to other trades. Ask the gardener to come the day before us."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you skip rooms on some visits?",
+      "a": "Yes. Many homes have a room that is used twice a month. We can put it on every second or fourth visit and spend the time on the bathrooms and kitchen. Keep the door shut in between, and tell us when someone is coming to stay."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How do we give you a key?",
+      "a": "A key handed over at the first visit, a lockbox code or a smart lock all work. For a driveway gate, send the code and say whether it closes by itself. If you change a code for guests, change it back or text us before the next visit."
     }
   ]
 }

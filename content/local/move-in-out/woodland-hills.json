@@ -1,39 +1,78 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO move-in and move-out cleaning in Woodland Hills",
-  "intro": [],
+  "description": "Move-out and move-in cleaning in Woodland Hills, from Warner Center apartments to ranch houses with a garage, a patio and a driveway to share with the truck.",
+  "hero": "Empty apartments near Warner Center and empty houses in the hills, cleaned before the next key turns.",
+  "heading": "Empty Rooms, Garages and Circle Driveways",
+  "intro": [
+    "A move-out clean in Woodland Hills is one of two jobs. It is an apartment that must be ready for the next lease, or a house with a garage, a patio and decades of cupboards.",
+    "The numbers show the split. In ZIP code 91367, which includes Warner Center, about half of renting households moved in during 2020 or later, by Census estimates. In 91364, which takes in the hills to the south, about seven in ten households own their home."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Truck on one side, cleaners on the other",
+      "paras": [
+        "On some of the older ranch streets, such as Calenda Drive and the blocks from Dumont Street down to Wells Drive, a city survey notes driveways that circle back to the street. If you have one, moving day is easier: movers load at one end while we carry vacuums in from the other. With a single driveway, let the truck leave first. An hour of overlap in a narrow hall slows both crews down."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "A garage is a room too",
+      "paras": [
+        "An attached garage holds cobwebs, leaf dust and the outline of every box that stood there. We sweep it, wipe the shelves and clean the door into the kitchen. Paint, pool chemicals, batteries and propane need to be gone before that, because each has its own drop-off. Leave the opener on the counter with the keys and put the garage on your request, because many people forget to mention it."
+      ]
+    },
+    {
+      "h2": "Hillside houses take a longer walk-through",
+      "paras": [
+        "In the hills, look at the places a level house does not have: the storage space under the deck, the outside stairs, the lower room that became an office. Open each door before you ask for a quote. Tell us which of them the buyer or tenant is expecting to find empty, and whether the power reaches that far."
+      ]
+    },
+    {
+      "h2": "What differs between the two",
+      "paras": [
+        "Pick your column and add anything unusual."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Area",
+          "Apartment",
+          "House"
+        ],
+        "rows": [
+          [
+            "Kitchen",
+            "Oven, refrigerator, inside cabinets",
+            "The same, plus pantry and garage door"
+          ],
+          [
+            "Glass",
+            "Inside panes and balcony track",
+            "Inside panes and patio sliders"
+          ],
+          [
+            "Storage",
+            "Closets and balcony locker",
+            "Linen closets, laundry, garage shelves"
+          ],
+          [
+            "Last stop",
+            "Entry door and light switches",
+            "Front porch and mailbox"
+          ]
+        ]
       }
-    },
-    {
-      "h2": "",
-      "paras": []
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Should we clean before the listing photos or after the sale?",
+      "a": "Before the photos, then lightly again at the end. Clean rooms photograph better and stay easier to keep up during showings. After closing, when furniture is out, a second visit deals with what sat behind it. Ask for both dates at once if you know them."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean while the painters are still there?",
+      "a": "It is better to wait. Wet walls and sanding dust undo a clean floor within an hour. Have the painters finish and take their sheets away, then book us for the next day. If the dates cannot move, we can start in the kitchen with that door shut."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What do you need from a landlord who lives out of town?",
+      "a": "The address, the unit number, a way in and somebody local who can approve extras by phone. Photos from the last vacancy help. Tell us when the new tenant arrives, and we can leave the keys where your manager wants them."
     }
   ]
 }

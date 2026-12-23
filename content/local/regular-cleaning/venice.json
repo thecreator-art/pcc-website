@@ -1,39 +1,74 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO recurring house cleaning in Venice",
-  "intro": [],
+  "description": "Weekly, biweekly or monthly house cleaning in Venice, planned for canal houses and garden gates: front slider, stairs, and a safe place for the key.",
+  "hero": "A repeat visit for homes with a garden gate at the front and the car at the back.",
+  "heading": "House Cleaning by Canal and Garden Gate",
+  "intro": [
+    "Regular cleaning in Venice works best when it follows how you come and go. In a canal house the front glass faces the water, the car lives at the back, and dirt comes in by both doors.",
+    "So the visit has two fixed points, the front slider and the back entry. The rooms between them change from week to week, by a rotation you can edit."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Soil at the front, a car at the rear",
+      "paras": [
+        "For houses on the canals, city planning rules ask for an open yard that lets water soak in between the front wall and the canal. That puts soil, gravel or planting right outside the glass, and paws and bare feet do the rest. We spend extra minutes on that track and the first stretch of floor.",
+        "The same rules ask new canal houses for three parking spaces, and one of them can be the driveway behind the garage. If yours is empty on cleaning day, let us use it. There is little room to stop on the canal courts."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Where to leave the key",
+      "paras": [
+        "Along the walk streets a garden fence at the path may be no taller than 42 inches, so anything left in the front yard is on view. Put the lockbox at the back gate and send us the code. Tell us how the latch works, which way the gate swings, and if the dog has the yard that morning."
+      ]
+    },
+    {
+      "h2": "A rotation of four visits",
+      "paras": [
+        "Kitchen, bath, dusting and floors happen each time. One extra goes on top."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Visit",
+          "The extra"
+        ],
+        "rows": [
+          [
+            "First",
+            "Front slider, its track and the screens"
+          ],
+          [
+            "Second",
+            "Stair treads, handrail and landing walls"
+          ],
+          [
+            "Third",
+            "Shelf over the washer, bike corner, back door"
+          ],
+          [
+            "Fourth",
+            "Inside the refrigerator, tops of cabinets"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Houses with one big room",
+      "paras": [
+        "If the table is your office, there may be no door to close. Give us the hour of your longest call. We can do upstairs during it, then the kitchen, and bring the vacuum down once you have hung up. Some people take the laptop to the porch for the last half hour, which lets the floor dry with nobody on it."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Is every other week enough if we are at the beach most days?",
+      "a": "Often, if you rinse feet outside and sweep the back entry yourself in the off week. A dog, small children or a surfboard in the hall tips it toward weekly. Look at the bathroom floor on the day before each visit. That is the honest test."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you skip the studio behind the house?",
+      "a": "Yes. It can be left out, or cleaned on its own date with its own list. Tell us who lives or works there and which door is theirs, so nobody is surprised by a crew in the yard. If you share a gate code, let them know our day."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean outdoor furniture?",
+      "a": "We can wipe a table, chairs and a rail as one of the extras. Watering, pruning and clearing leaves off the path belong with a gardener. Tell us which pots are safe to move, because an old clay one full of wet soil is heavier than it looks."
     }
   ]
 }

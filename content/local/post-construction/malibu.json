@@ -1,39 +1,68 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning after construction in Malibu",
-  "intro": [],
+  "description": "Post construction cleaning in Malibu, fitted around the city's building hours, a slow stretch of highway and septic systems that are not yet in use.",
+  "hero": "Cleanup for remodels, additions and rebuilt homes, from the beach side of the highway up into the canyons.",
+  "heading": "Construction Cleanup Between the Highway and the Canyons",
+  "intro": [
+    "On a Malibu job the cleaning itself is the part we can predict. The road, the driveway and the water supply are what change, so we ask your contractor about those three before we set a date.",
+    "About half of Malibu's homes were built before 1976, by Census estimate. Opening up rooms of that age means dust from old plaster and tile as well as from new board."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Building hours and the debris bin",
+      "paras": [
+        "Malibu allows construction from 7 a.m. to 7 p.m. on weekdays and 8 a.m. to 5 p.m. on Saturday, with none on Sundays or city holidays. We keep vacuums and carrying inside those hours while trades are on site. A company that hauls building debris needs a city hauler permit, though contractors who haul their own are exempt. Leave the bin to them. We bag what is small and stack it beside it."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Visit",
+          "On the beach side",
+          "In the canyons"
+        ],
+        "rows": [
+          [
+            "Rough",
+            "Sand and sawdust swept from decks inward",
+            "Soil from the grading cleared at each door"
+          ],
+          [
+            "Detail",
+            "Door tracks, salt film on new glass, stone baths",
+            "Beams, tall windows, vents"
+          ],
+          [
+            "Touch-up",
+            "Tracks once more, after the last delivery",
+            "Entry and garage, after the driveway is finished"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Rebuilding after the 2025 fire",
+      "paras": [
+        "The Palisades Fire in January 2025 destroyed or damaged hundreds of homes and other structures in Malibu. In September 2026 the city granted the first certificate of occupancy for a home rebuilt after it.",
+        "As of December 2026, Caltrans has the highway from Sunset Boulevard to Carbon Beach Terrace at 25 miles an hour, with single-lane closures. Crews and deliveries for that stretch need a wider arrival window. The dates can change, so look at the Caltrans page the day before."
+      ]
+    },
+    {
+      "h2": "Before anyone runs a tap",
+      "paras": [
+        "For a home rebuilt after the fire, the city wants the septic system inspected by a practitioner on its register before it is used again. On any large job, ask your contractor if the tank and drains are ready. Until then we bring water in, wipe with damp cloths instead of rinsing, and carry the used water to wherever the site lead tells us."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a Malibu job site on a Saturday?",
+      "a": "Yes. The city's Saturday building hours are 8 a.m. to 5 p.m., so we fit a visit with trades on site inside them. An empty, finished house is simpler, and we can agree on other hours with you. Neither we nor builders work there on a Sunday."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "The house has no running water yet. Can you still clean?",
+      "a": "The rough visit, yes. It is mostly vacuuming, sweeping and bagging. For the detail visit we need clean water, a drain that is approved for use, and power. If one of those is missing, tell us early and we can move that visit instead of doing half of it."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean decks after construction?",
+      "a": "We sweep and vacuum them, wipe the rails and clear the door tracks. We do not hose them down. A deck with mortar, stain or paint splashes on it is a separate job for a company with the equipment to wash it and collect the water it uses."
     }
   ]
 }

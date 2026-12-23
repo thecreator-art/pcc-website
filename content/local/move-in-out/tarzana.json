@@ -1,39 +1,73 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO move-in and move-out cleaning in Tarzana",
-  "intro": [],
+  "description": "Move-out and move-in cleaning in Tarzana for raised hillside ranch houses: sliding glass, fireplaces, pool doors and a clear path for movers.",
+  "hero": "Empty-house cleaning for ranch homes that sit above the street, from the slider tracks to the front steps.",
+  "heading": "Leaving a House Above the Street",
+  "intro": [
+    "On the hill streets of Tarzana, an empty house is mostly glass, a fireplace and a long floor. Those three take the hours in a move-out clean, along with the kitchen.",
+    "Caballero Hills is typical. Its houses, on streets like Brewster Drive and La Subida Place about a mile south of Ventura Boulevard, date from 1958 to 1962. Buyers picked from at least 12 floor plans, with sliding glass walls, and the lots stand higher than the road."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Sliding doors come first",
+      "paras": [
+        "With the curtains gone, a buyer looks straight through the glass to the yard. We clean the inside, the track and the handle side of each slider before the floors, because the track holds sand and dog hair that ends up on the carpet. Leave the keys or the bar for every slider on the kitchen counter, with a label."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Leave in place",
+          "Take with you"
+        ],
+        "rows": [
+          [
+            "Curtain rods, if the contract says so",
+            "Hooks, picture nails, wall brackets"
+          ],
+          [
+            "Fireplace screen and tools, if sold",
+            "Ashes, once they are cold"
+          ],
+          [
+            "Pool equipment and its manual",
+            "Floats, chlorine, garden sprays"
+          ],
+          [
+            "Appliance booklets in one drawer",
+            "Everything stuck to the refrigerator"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Steps, slope and a heavy sofa",
+      "paras": [
+        "Movers on a raised lot use the driveway as a ramp and the front steps as a shortcut. Ask which one they plan to use, and we can take the other. The vacuums and cloths come with us, so all we need is one open door and a tap that works."
+      ]
+    },
+    {
+      "h2": "Arriving instead of leaving",
+      "paras": [
+        "If you are the new owner, go through the closed-up places first: the bar cabinet, the hall linen closet, the shelf over the washer. Previous owners forget those. Mark them with tape at the final walkthrough. We can wash the marked ones inside and give the bedrooms a lighter pass."
+      ]
+    },
+    {
+      "h2": "A house that sold with a pool",
+      "paras": [
+        "Wet footprints from the last swim dry into a trail between the pool door and the nearest bathroom. We follow that trail with a mop. The water itself is for a pool company, and it helps to have them come before we do the doors on that side."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "How long does an empty four bedroom house in Tarzana take?",
+      "a": "Less than the same house with furniture in it, but plan on most of a day for a crew if there are several sliders and an oven that was used often. Tell us the number of bathrooms and glass doors, and whether anyone smoked indoors."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean out the fireplace when we move?",
+      "a": "We can shovel cold ashes into a metal bucket, vacuum the firebox and wipe the glass and the hearth. Please do not light it in the last few days. The chimney is separate work, and buyers often ask for that inspection on their own."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can cleaning wait until after the new carpet goes in?",
+      "a": "Split it. Closets, kitchen, baths and windows go before the carpet crew, so no dirt falls on the new pile. A short visit afterward picks up fibers and the dust on the baseboards. Tell us the installer's date and we book both visits around it."
     }
   ]
 }

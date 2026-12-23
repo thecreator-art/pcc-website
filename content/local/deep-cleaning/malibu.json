@@ -1,39 +1,52 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO deep cleaning in Malibu",
-  "intro": [],
+  "description": "Deep cleaning in Malibu for homes with salt on the hardware, sand in the door tracks and mineral marks in the shower, one long visit at a time.",
+  "hero": "Salt, sand and hard water each leave a different mark, and each comes off a different way.",
+  "heading": "Salt by the Door, Minerals in the Shower",
+  "intro": [
+    "A house by the water in Malibu collects three things that a weekly clean only thins out: salt on metal and glass, sand in anything with a track, and white scale where tap water dries. A deep clean goes after all three, room by room.",
+    "Inland, up a canyon, trade the sand for dry dust and oak leaves. Say which you have and we plan the hours to match."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Two water plants, two kinds of scale",
+      "paras": [
+        "Malibu's tap water comes through the county's Waterworks District 29, from two treatment plants. In the county's 2025 testing, hardness averaged 234 milligrams per liter at one and 140 at the other. The first is well into very hard. So a shower that looks dull after a month is not a sign that anybody has been careless. We let a scale remover sit on the glass, wipe it off with a soft pad and dry the pane before judging it."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["What it is", "Where to look", "How we lift it"],
+        "rows": [
+          ["Salt film", "Inside of ocean doors, lamps, hinges", "Damp cloth, clean water, dry cloth"],
+          ["Sand", "Door tracks, sofa seams, closet floors", "Vacuum first, wet cloth last"],
+          ["Scale", "Shower glass, taps, kettle, toilet rim", "Remover made for it, never on marble"],
+          ["Canyon dust", "Beams, fan blades, book tops", "Soft brush on the vacuum"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Metal, wood and woven things",
+      "paras": [
+        "Brass, nickel and steel all react to sea air in their own way. We clean handles and lamp bases with water and a mild soap, dry them, and leave any polishing to you unless you name the product. Rattan and rope chairs are vacuumed, not soaked. Driftwood pieces and shells on a shelf are lifted one by one, so tell us which are fragile and we go around them."
+      ]
+    },
+    {
+      "h2": "Start at the ocean side",
+      "paras": [
+        "We begin with the doors that face the beach, since they hold the most sand, and close them behind us. Strip the beds and roll up small rugs before the crew comes if you can. Towels and wet suits need to be off the rail. In a long, narrow house, one person can work each level and meet at the kitchen, which is normally the slowest room."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you get rust marks off door handles near the ocean?",
+      "a": "Light surface marks sometimes wipe away with a mild cleaner and a soft cloth. Pitted metal does not come back with cleaning. We try one handle, show you, and stop there if it makes no difference. A hardware supplier can tell you if the finish can be redone."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How often should a beach house have a deep clean?",
+      "a": "Twice a year is a sensible start for a house in regular use, with one of them after summer when the sand is at its worst. A home away from the beach can often go longer. If you open the ocean doors every day, look at the tracks and decide from there."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean outdoor furniture and grills?",
+      "a": "We wipe down tables, chairs and the outside of a grill if you add them to the list. The inside of a grill is a job for a grill cleaner. Cushions are vacuumed on both sides. We use a bucket and cloths outside, not a hose."
     }
   ]
 }

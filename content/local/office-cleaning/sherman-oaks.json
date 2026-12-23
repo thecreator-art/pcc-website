@@ -1,39 +1,57 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO office cleaning in Sherman Oaks",
-  "intro": [],
+  "description": "Office cleaning in Sherman Oaks for boulevard suites, clinics, showrooms and strip mall offices, with what to ask your landlord before the first night.",
+  "hero": "Suites, clinics and showrooms along the boulevard, cleaned after the last person badges out.",
+  "heading": "Read the Lease, Then Book the Cleaner",
+  "intro": [
+    "If you rent a suite in Sherman Oaks, find out first what your building already cleans. Many landlords cover the lobby, the elevators and the shared restrooms and stop at your door. Some include a light nightly pass inside. The quote you need is for the gap between the two.",
+    "Along Ventura Boulevard the city's survey describes a mix of sidewalk storefronts, office buildings, strip malls and larger centers, all on one long strip. Each kind of building sets different terms for whoever comes in at night."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
+      "h2": "What to settle, by building",
       "paras": [],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Where you are", "Ask before we start"],
+        "rows": [
+          ["Suite in an office tower", "After-hours sign-in, freight elevator, when the air goes off"],
+          ["Strip mall unit", "Who has the key to the trash enclosure"],
+          ["Ground floor clinic", "Which rooms and bins only your staff may handle"],
+          ["Showroom", "Alarm zones, and whether the display may be touched"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Tall glass at street level",
+      "paras": [
+        "The boulevard was built to be seen from a car. The city's survey singles out a 1949 auto showroom at 14401 Ventura with glass walls two stories high. If your own front is a full wall of window, expect handprints at three feet, a dusty frame at ten, and afternoon sun that shows both. We do the lower band each visit and reach the upper part from a ladder on a schedule you choose. The street side belongs to a window company."
+      ]
+    },
+    {
+      "h2": "Work that waits for the quiet",
+      "paras": [
+        "A few jobs are better with the whole suite empty: vacuuming under desks, mopping the kitchen, dusting the tops of partitions. Give us two evenings when nobody works late. If your team keeps odd hours, we can start at four in the morning instead.",
+        "Air conditioning often shuts down after hours in a multi-tenant building. A mopped floor dries more slowly then, so we do hard floors early in the visit and carpets at the end."
+      ]
+    },
+    {
+      "h2": "The first two weeks",
+      "paras": [
+        "Keep a notepad by the coffee machine. Anyone who spots a missed bin or a streaked table writes it down. After two weeks we go through the page with you, change the list, and throw the notepad away."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Does my building have to approve you first?",
+      "a": "Often, yes. Property managers may ask outside companies to register before working at night. Ask what insurance paperwork the building wants and who should receive it, then pass that along to us. Do this a week or more before the first visit so the guard has a name on the list."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a dental or therapy office?",
+      "a": "Yes, the parts that are not clinical: the waiting room, front desk, restrooms, floors and break room. Instruments, treatment trays and medical waste stay with your staff. Mark which rooms are off limits, and tell us which disinfectant your office uses on chairs and counters."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can one crew handle two suites in the same building?",
+      "a": "Yes, and it saves a second trip through the garage and the front desk. Give us a separate list and a separate key for each suite, even if one company rents both. Say which is done first, such as the one where people start earliest."
     }
   ]
 }

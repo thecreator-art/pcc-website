@@ -1,39 +1,72 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO office cleaning in Woodland Hills",
-  "intro": [],
+  "description": "Office cleaning in Woodland Hills for Warner Center suites and boulevard storefronts: what your lease already covers, and which evenings are worth booking.",
+  "hero": "Evening and early visits for upstairs suites, showrooms and shops, Monday through Saturday.",
+  "heading": "Warner Center Suites and Boulevard Storefronts",
+  "intro": [
+    "Office cleaning in Woodland Hills depends on who holds the key. Upstairs in Warner Center a property manager runs the doors, the elevators and often part of the cleaning. In a storefront on Ventura or Topanga Canyon Boulevard, all of it is yours.",
+    "There is a lot of space to look after. The Los Angeles Business Journal put the office inventory here at 7.6 million square feet in October 2025. Your own piece of it may be four rooms, so begin with what those four rooms need."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Read the cleaning clause in your lease",
+      "paras": [
+        "Some leases include a nightly service from the building, usually trash, carpets and the shared restrooms. Tenants then hire us for the rest: the kitchen, meeting room glass, desks, the reception floor. Other leases leave the whole suite to the tenant. Send us that paragraph with your request and we can quote what is missing and nothing twice."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Task",
+          "Suite in a tower",
+          "Storefront"
+        ],
+        "rows": [
+          [
+            "Restrooms",
+            "Often shared, done by the building",
+            "Yours, on every visit"
+          ],
+          [
+            "Trash",
+            "Bags to the bin room on your floor",
+            "Bags to the bin behind the shop"
+          ],
+          [
+            "Glass",
+            "Partitions and suite doors",
+            "Front door and window, from inside"
+          ],
+          [
+            "Getting in",
+            "Badge, sign-in sheet, elevator hours",
+            "Key, alarm, light panel"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Older shops along the boulevards",
+      "paras": [
+        "A city survey dates most of the commercial buildings on the main streets to the 1950s, 1960s and 1970s. Expect one small restroom, ceiling panels that shed a little dust and a floor that has been covered more than once. Tell us what the top layer is before anybody mops it. For a car showroom or a furniture floor, mark the pieces that customers touch. Those need attention more often than the corners do."
+      ]
+    },
+    {
+      "h2": "Pick evenings by headcount",
+      "paras": [
+        "If the team comes in Tuesday through Thursday, five visits a week is too many. Two evenings, after the first busy day and after the last, keep the kitchen and restrooms in order. Add a monthly visit for blinds, chair legs and the inside of the refrigerator. A practice that sees patients or clients daily is different and may want someone in every working night."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you work in a suite that the building also cleans?",
+      "a": "Yes. We split the list so nobody does the same task twice. Ask the manager which nights their crew is on your floor and what they are contracted to do. Then we come at another hour, or on the same night in a different order."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you need the air conditioning left on at night?",
+      "a": "Usually not. Lights, water and one elevator are enough for a normal visit. During a run of very hot days ask the building about cooling after hours, or let us come early in the morning. Some leases bill the tenant for cooling at night, so check first."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean showroom and shop floors before opening?",
+      "a": "Yes, early visits are possible from Monday through Saturday. Tell us the opening hour, the floor material and what can be moved. Displays on wheels are simple. For cars or heavy furniture, we clean around them and note the spots that need a move."
     }
   ]
 }

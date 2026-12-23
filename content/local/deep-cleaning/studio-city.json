@@ -1,39 +1,58 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO deep cleaning in Studio City",
-  "intro": [],
+  "description": "Deep cleaning in Studio City for small older houses with paned wood windows, tiled baths and built-ins, done by hand from the ceiling down in one long visit.",
+  "hero": "Small rooms, paned windows and a century of trim deserve a slow visit.",
+  "heading": "A Long Visit for a Small Old House",
+  "intro": [
+    "A deep clean in Studio City is often slow handwork in modest rooms, and it takes longer than the floor plan suggests. Near Valley Spring Lane, west of Lankershim Boulevard, the city's survey listed 53 houses built between 1919 and 1950, mostly one story. Rooms of that age have more corners, more casing and more little doors than an open plan from last year.",
+    "So we quote by what is in the rooms. A count of windows, baths and built-in cabinets tells us more than square feet."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Twelve panes, forty-eight corners",
+      "paras": [
+        "Colonial style houses from the late 1930s, like the row on Agnes Avenue, were built with wood windows divided into small panes. One window with twelve panes has 48 inside corners. We go over the bars with a dry brush, follow with a damp cloth, and do the glass at the end. Water on loose dust makes paste, and paste stays in the corners.",
+        "Painted sills get a mild soap and very little water. If the paint is lifting, we stop there and show you."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
-      "table": {
-        "head": [],
-        "rows": []
-      }
+      "h2": "Extras an older house needs",
+      "paras": [
+        "These places fall outside a normal visit. Pick the ones that apply and we add them to the plan."
+      ],
+      "list": [
+        "The floor heater grille, switched off and cold",
+        "The telephone niche and other wall alcoves",
+        "Glass doors on the dining room hutch, both sides",
+        "The mirrored medicine cabinet and its shelves",
+        "Shelves on the laundry porch",
+        "Picture rail and the tops of door frames"
+      ]
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "A kitchen from three decades",
+      "paras": [
+        "In a house this age the cabinets, counter and range can each come from a different remodel. Painted wood wants a soft cloth and quick drying. Old counter tile wants a small brush along the grout. New quartz wants plain soap and no scouring powder. Tell us which parts are original, because those get the gentlest treatment."
+      ]
+    },
+    {
+      "h2": "If you keep studio hours",
+      "paras": [
+        "An early call or a night shoot is no trouble. We can start at any hour from Monday to Saturday, so the crew can arrive as you leave."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean old wood windows on both sides?",
+      "a": "We do the inside glass, the bars and the sills. For the outside panes, send photos first. Shutters, shrubs under the window and the height from the ground change what can be reached, and we would like to see that before we put it in a quote."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Is it safe to scrub original bathroom tile?",
+      "a": "With a soft brush and a mild cleaner, yes. We stay off grout that is loose or missing and point it out to you, since that needs repair before anyone scrubs it. Let us know if the tub or tile was ever reglazed, because that coating calls for a gentler product."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Which rooms come first if I cannot do the whole house?",
+      "a": "The kitchen and the bathrooms, because grease and soap film get harder to remove the longer they stay. Bedrooms come next, mainly for the dust under beds and on closet shelves. A living room that is vacuumed every week can wait for another visit."
     }
   ]
 }

@@ -1,39 +1,72 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning between rental guests in Calabasas",
-  "intro": [],
+  "description": "Calabasas bars paid stays of under 30 days. We clean furnished homes and guest units between longer stays, and explain what a month of living leaves behind.",
+  "hero": "Resets between furnished stays of 30 days or more, with time to do them properly.",
+  "heading": "Month-Long Stays, Not Weekend Guests",
+  "intro": [
+    "Short-term rentals are not allowed in Calabasas. Section 17.12.175 of the city code bars paid stays of less than 30 days on any property, apart from approved hotels, motels and bed and breakfast inns. The section on accessory units says the same for a guest house in the yard.",
+    "What is left is the furnished rental of 30 days or longer: a family between houses, a visiting doctor, a crew on a long project. We clean those homes between tenants, and before an owner comes back."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "What a month leaves that a weekend does not",
+      "paras": [
+        "People cook, do laundry and open every drawer when they stay for weeks. The reset grows with them."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Room",
+          "After a weekend",
+          "After a month or more"
+        ],
+        "rows": [
+          [
+            "Kitchen",
+            "Counters and dishes",
+            "Oven, refrigerator shelves, pantry crumbs"
+          ],
+          [
+            "Bathroom",
+            "Quick wipe, new towels",
+            "Grout, drain covers, cloudy glass"
+          ],
+          [
+            "Bedroom",
+            "Fresh sheets",
+            "Mattress vacuumed, drawers, under the bed"
+          ],
+          [
+            "Linens",
+            "One load",
+            "Duvets, pillows, mattress pads"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Offer a visit in the middle",
+      "paras": [
+        "A cleaning every two weeks during the stay makes the last one much shorter. Put it in the rental agreement so the tenant expects us, and say who pays. We need the tenant's name and phone number, a time that suits them and a list of rooms that stay private. It is also an early look at the house. If a tap drips or a blind is broken, you hear about it in week two instead of at the end."
+      ]
+    },
+    {
+      "h2": "Leave two clear days",
+      "paras": [
+        "There is no reason to squeeze a monthly rental into a four hour gap. Block two days between tenants. On the first we wash bedding, clean and photograph each room. The second is yours, for the handyman, a missing pan or a new shower curtain. Keep a printed list of what belongs in the house, down to the number of forks. We check it against the shelves and mark what has gone. Meters, mail and the alarm code belong on the same page, since those change with each tenant and are the easiest things to forget."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can I rent my Calabasas guest house for a weekend?",
+      "a": "No, not for payment. City code sets 30 days as the shortest paid stay, and it applies to accessory units as well as main houses. Ask the city's planning division about any case you think is different before you put up a listing."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How long does it take to reset a house after a three month stay?",
+      "a": "Plan on a full day for a furnished house, and more if there were pets or the oven was used every night. Bedding takes the longest because of the drying. Tell us the number of beds and whether the washer in the house is free to use."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you also clean rentals across the line in Woodland Hills?",
+      "a": "Yes. That side is in the City of Los Angeles, which has its own home-sharing rules. If you hold a registration there, we can do guest turnovers between an 11 a.m. checkout and a 3 p.m. arrival. Send both addresses if you have one home in each city."
     }
   ]
 }

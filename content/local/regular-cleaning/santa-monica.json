@@ -1,39 +1,73 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO recurring house cleaning in Santa Monica",
-  "intro": [],
+  "description": "Weekly, biweekly or monthly house cleaning in Santa Monica, with a plan for permit parking and for the leaves and needles that street trees drop.",
+  "hero": "Repeat visits planned around your block: who may park there, and what the trees drop at the door.",
+  "heading": "Repeat Cleaning, Block by Block",
+  "intro": [
+    "For a one-bedroom in Santa Monica, a visit every other week is a sensible place to start. A house with children, a dog or a garden door that is open all day may do better with weekly.",
+    "Two things outside your walls affect the visit more than the floor plan does: where our car can stand, and which tree is over the front step. Sort those out once and the rest is routine."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Permit streets",
+      "paras": [
+        "In a permit zone, the city lets a household buy up to two visitor permits. If you keep one for friends, leave it by the door on cleaning day and we can put it on the dash. Read the hours on the sign as well. The zone approved for Larkin Place in June 2026 applies only from 8 p.m. to 6 a.m., so a morning visit there needs nothing. A carport or an alley space is simpler still, if yours is empty while you are at work."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "What the trees send indoors",
+      "paras": [
+        "City tree records from 2022 show these along the streets named here. If you live on one, the entry needs more than a quick sweep."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Tree",
+          "Where",
+          "What reaches your floor"
+        ],
+        "rows": [
+          [
+            "Southern magnolia",
+            "14th, 16th and 17th Streets",
+            "Stiff leaves and fuzzy cones"
+          ],
+          [
+            "Camphor",
+            "Arizona Avenue",
+            "Small leaves and dark berries"
+          ],
+          [
+            "Canary Island pine",
+            "Alta and Carlyle Avenues, 24th Street",
+            "Long needles that lodge in mats"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Keep the vacuum neighborly",
+      "paras": [
+        "In a building with thin floors, a vacuum at eight in the morning makes enemies. Tell us when the person below you works nights or has a baby asleep, and we start with the bathroom and the dusting. Hard floors can be done with a dust mop until later in the day."
+      ]
+    },
+    {
+      "h2": "After the first month",
+      "paras": [
+        "We begin with one deep clean, then settle into the shorter list. Around the third visit you know which room could have less attention and which needs more. Say so. Perhaps the guest bath can wait and the balcony door cannot. A list that never changes is a sign nobody is looking at it, and yours should follow the season: more at the entry when leaves drop, more at the windows in summer."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can your crew use my parking space?",
+      "a": "Please, if it is free that day. Send the space number, the gate code and the height of the garage beam, because a van may not clear an older carport. If the space is shared with a neighbor, let them know the hour so nobody is blocked in."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Is weekly cleaning too much for a small apartment?",
+      "a": "For one tidy person, probably. Weekly makes sense when you cook each night, work from the living room or share the place with a pet. You can also start every other week and ask for one extra visit before guests come to stay."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean the shared laundry room or the stairs?",
+      "a": "Not as part of your home visit. Those belong to the building, and its owner or manager arranges them. If your washer is in a closet inside the unit, we can wipe the lid, the shelf and the floor around it when that spot comes up on the list."
     }
   ]
 }

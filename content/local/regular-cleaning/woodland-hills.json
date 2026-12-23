@@ -1,39 +1,72 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO recurring house cleaning in Woodland Hills",
-  "intro": [],
+  "description": "Regular house cleaning in Woodland Hills with a list that shifts by season: vents and fans in the long hot summer, leaves and muddy floors later on.",
+  "hero": "Weekly, every two weeks or monthly, with a room list that changes when the weather does.",
+  "heading": "A Cleaning List That Follows the Weather",
+  "intro": [
+    "Regular cleaning in Woodland Hills has two halves, a hot one and a mild one. At the weather station on the Pierce College campus the average high in August is 97 degrees, and about 27 days of that month reach 90 or more.",
+    "From June into September most windows stay shut and the air conditioner does the breathing. Dust gathers at the vents and the family crowds into the cooler rooms. In autumn the doors open again and the yard comes in. Your list should not be the same in both."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "What we add, season by season",
+      "paras": [
+        "Kitchen, bathrooms and floors are on every visit. These are the extras we suggest on top."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Months",
+          "What builds up",
+          "Extra to add"
+        ],
+        "rows": [
+          [
+            "June to September",
+            "Dust at vents, prints on patio glass",
+            "Vent covers, ceiling fans, sliders"
+          ],
+          [
+            "October and November",
+            "Dry leaves and grit at the doors",
+            "Screens, thresholds, entry rug"
+          ],
+          [
+            "December to March",
+            "Mud and damp mats, the rainy months",
+            "Hall floors, window sills, shoe bench"
+          ],
+          [
+            "April and May",
+            "Pollen on every ledge",
+            "Blinds, sills, porch table"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Start early in July",
+      "paras": [
+        "We take appointments at any hour from Monday to Saturday, so there is no reason to vacuum an upstairs bedroom at three on a July afternoon. A start at seven or eight leaves the house quiet and cool for the rest of the day. If you go out while we work, leave the thermostat at a setting you would choose for yourself, and tell us if a window should stay closed for the dog."
+      ]
+    },
+    {
+      "h2": "The door to the pool",
+      "paras": [
+        "In a house with a pool, one door takes all the traffic. Wet feet, sunscreen on the glass, towels on the tile. We clean that door on both sides within reach, wipe the handle and wash the first few feet of floor each time. A basket for towels and a rough mat outside save more work than another hour of cleaning. Without a pool, the same is true of the door the dog uses. Tell us which one it is on the first visit, and we can start the floors there instead of at the front."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can we switch to an earlier time only for the summer?",
+      "a": "Yes, tell us a few weeks before so the mornings are still open. Many people like to go back to a midday visit in October. Put any new gate or alarm routine in writing when the time changes, since an early arrival may find the house still locked."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Is every two weeks enough with a dog and a pool?",
+      "a": "It can be if somebody sweeps the back door area in between. In the swimming months, weekly is more comfortable for kitchens and floors. Some households go weekly from June to September and return to every two weeks when the pool cools."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean ceiling fans on a normal visit?",
+      "a": "Yes, as one of the rotating extras. A fan that runs all summer collects dust on the front edge of each blade, so we suggest it monthly in the hot season. Switch it off before we arrive, and mention any fan that hangs over a stairwell."
     }
   ]
 }

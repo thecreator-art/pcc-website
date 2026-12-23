@@ -1,39 +1,57 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO condo and apartment cleaning in Sherman Oaks",
-  "intro": [],
+  "description": "Condo and apartment cleaning in Sherman Oaks, from two-story walk-ups over a carport to elevator buildings, with a plan for two-bedroom homes.",
+  "hero": "A walk-up over a carport and a condo with an elevator get dirty in different places.",
+  "heading": "Walk-Ups, Carports and Elevator Condos",
+  "intro": [
+    "The usual condo or apartment job in Sherman Oaks is a two-bedroom. In ZIP codes 91403 and 91423 there are about 12,300 homes of that size out of 29,800, more than any other, by Census figures.",
+    "What changes is the building around it. From the mid 1950s to the late 1960s builders lined the main streets of the Valley with plain stucco boxes, many with parking tucked underneath. Later ones have a lobby, an elevator and a garage below ground."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
+      "h2": "Two buildings, two routines",
       "paras": [],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["What to know", "Stucco walk-up", "Elevator building"],
+        "rows": [
+          ["Getting in", "Open stairs to your own door", "Lobby code, then a fob"],
+          ["Carrying gear", "By hand, in small loads", "One cart, one ride"],
+          ["Bedroom sill", "Exhaust dust from cars below", "Cleaner, with a sealed window"],
+          ["Bathroom", "Window, older tile", "No window, so the fan matters"],
+          ["Trash", "Bins in the alley or carport", "Chute or a room on each floor"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Bathrooms without a window",
+      "paras": [
+        "An inside bathroom stays damp long after a shower. The fan cover clogs with lint, then the ceiling corners go grey. We take the dust off the cover, wipe the corners and dry the track of the shower door. If the fan is loud or barely pulls a sheet of tissue against the grille, tell the manager. That is a repair, and cleaning only buys time."
+      ]
+    },
+    {
+      "h2": "Two bedrooms, two owners",
+      "paras": [
+        "Plenty of two-bedrooms are shared by people with different ideas of clean. Settle a few things before the first visit. Who picks the day? Is each bedroom included, or only the kitchen, bath and living room? Do we make the beds? A shared unit runs best with one person who writes to us and one list on the refrigerator door."
+      ]
+    },
+    {
+      "h2": "Doors that open onto a walkway",
+      "paras": [
+        "In a walk-up, the front door opens straight outside, so grit lands on your floor with no lobby to catch it. We finish at that door and leave the mat shaken out and flat. Buckets stay inside your unit. Neighbors use the same walkway, and nobody should have to step over a hose or a mop."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Do you need a parking space at my building?",
+      "a": "It helps, since the vacuum and supplies travel with us. If your spot is free while you are at work, let us use it and send the number. Without one, tell us which side of your street has no permit signs and how far it is from the gate."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean only the kitchen and bathroom?",
+      "a": "Yes, that is a sensible order for a small unit or a tight month. Those rooms gather grease and soap film, and they take the most effort to do yourself. Ask for the floors in between to be vacuumed too, because the crew has to cross them anyway."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean wood blinds and vertical blinds?",
+      "a": "Yes, by hand. Wood slats get a dry cloth or a barely damp one, and vinyl verticals can be wiped down one at a time. It is slow, so ask for it once every few visits. Old verticals can be brittle, and we show you any clip that is already cracked."
     }
   ]
 }

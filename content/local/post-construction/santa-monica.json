@@ -1,39 +1,74 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning after construction in Santa Monica",
-  "intro": [],
+  "description": "Post-construction cleaning in Santa Monica for remodels, additions and single units, planned around the city's weekday and Saturday building hours.",
+  "hero": "Rough, detail and touch-up visits that fit inside the hours posted at your job site.",
+  "heading": "Cleaning Around Santa Monica Building Hours",
+  "intro": [
+    "A remodel in Santa Monica tends to finish with people living close by: a condo above another condo, or a house with the next one a few steps away. We clear the dust in up to three visits, and each of them has to fit the hours the city gives your contractor.",
+    "Tell us first if the job was a whole house, an addition or one unit in a building. That changes which doors we seal, where the bags go and who else needs to know we are coming."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Read the sign at the entrance",
+      "paras": [
+        "Every permitted job in the city has to post its work times at the main entrance, in English and Spanish. The code bars construction on Sundays and on eight holidays, from New Year's Day to Christmas. Ask your contractor whether cleaning counts as construction activity while the permit is open. If it does, use this table to choose a date."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Day",
+          "City building hours",
+          "Good fit"
+        ],
+        "rows": [
+          [
+            "Monday to Friday",
+            "8 a.m. to 6 p.m.",
+            "The long detail visit"
+          ],
+          [
+            "Saturday",
+            "9 a.m. to 5 p.m.",
+            "A rough visit or a touch-up"
+          ],
+          [
+            "Sunday",
+            "None",
+            "We are closed as well"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Whose bin takes the bags",
+      "paras": [
+        "The city asks demolition projects for a waste plan that names the hauler and the recycling site. So before the rough visit, find out if scraps, film and cardboard from our crew may go in the contractor's bin, and if they have to be sorted. Your contractor answers for that paperwork, and a stranger's bag in the wrong bin is no help to anyone."
+      ]
+    },
+    {
+      "h2": "One unit, many neighbors",
+      "paras": [
+        "If you remodeled a single apartment, the trades left footprints past your door. Look at the hallway carpet, the elevator track and the laundry room, and ask your association which of them it expects you to clean. We can add those to the last visit.",
+        "Inside, we go from the tops of the doors to closet shelves, then vents, then floors. Window tracks get a dry brush and a vacuum before any damp cloth, since plaster dust turns to paste once it is wet."
+      ]
+    },
+    {
+      "h2": "An old house with one new room",
+      "paras": [
+        "Dust from an addition travels through the return vent into bedrooms nobody touched. Walk those rooms with a flashlight held low across the floor and write down what you see. We wipe them on the detail visit, and change the order if the family is still sleeping there."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a Santa Monica job site on a Saturday?",
+      "a": "Yes, we work Saturdays. If your contractor says the cleaning falls under the building permit, keep it between 9 a.m. and 5 p.m., which is the city's window for that day. After the permit is closed, the hour is something to settle with your neighbors and with us."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Should the cleaning come before or after the final inspection?",
+      "a": "Put the detail visit before it and the touch-up after. An inspection can send a trade back for a small correction, and that means more dust. A light last pass once everybody has gone is what gets the rooms ready for furniture."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "My neighbor remodeled and the dust is in my unit. Can you help?",
+      "a": "Yes. Ask for a detail visit for the rooms affected and send pictures of the vents, sills and soft furniture. Take them before we start, in case your association or the neighbor's contractor wants to see how the place looked."
     }
   ]
 }

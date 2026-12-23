@@ -1,39 +1,54 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO deep cleaning in Hollywood",
-  "intro": [],
+  "description": "Deep cleaning in Hollywood for one-story bungalows with built-ins and for hillside houses with walls of glass, each with its own list and order of work.",
+  "hero": "A bungalow and a glass house on a hill need different brushes, so we ask which one is yours.",
+  "heading": "Bungalow or Glass House on the Hill",
+  "intro": [
+    "A deep clean in Hollywood depends on which of two houses you live in. The bungalow in the flats has small rooms, trim and built-ins. The postwar house on the slope has long glass, open shelves and a deck.",
+    "Both take a full visit. In the first the time goes into edges, in the second into large surfaces that show each streak."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "One story, a hundred years of trim",
+      "paras": [
+        "Spaulding Square, just off Sunset Boulevard, is a good example of the first kind. It has about 160 houses, nearly all of one story, built from 1916 to 1926, and many buyers there designed their own. No two rooms are quite alike, so we look before we quote a day.",
+        "Dust collects where wood meets wall: above the picture rail, on door heads, in the grooves of a buffet. We go around each room at three heights, high, middle and floor."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "The house that is mostly window",
+      "paras": [
+        "After World War II, architects such as Richard Neutra and John Lautner built on open hillside lots here, and many other houses borrowed the look. Glass from floor to ceiling, flush cabinet doors and floating shelves leave nowhere for a fingerprint to hide. Dry brush and trails are close by, with Griffith Park alone covering about 4,100 acres, so door tracks and vents fill up between visits."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Part of the house", "Bungalow", "Hillside modern"],
+        "rows": [
+          ["Windows", "Small panes, sash channels", "Tall panes inside, slider tracks"],
+          ["Storage", "Buffet with glass doors", "Open shelves, flush fronts"],
+          ["Floor", "Narrow oak, edges by hand", "Cork, stone or terrazzo, product agreed first"],
+          ["Bath", "Hex tile, pedestal sink", "Mosaic tile, skylight well"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "What to do the evening before",
+      "paras": [
+        "Take books and records off the shelves you want washed, or tell us to dust around them. Close the windows on the canyon side. Put pets in the room we plan to do last. If there is a skylight or a beam you have never been able to reach, measure the height and send a photo, so the right ladder comes along.",
+        "Leave us a parking spot near the door as well. The heaviest thing we carry is the first thing in."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean floor-to-ceiling windows in a hillside house?",
+      "a": "We clean the inside, the frames and the tracks, plus any outside pane we can reach from a deck. Glass that hangs over the slope is a job for a window cleaner with the right equipment. We can work the same week so both sides match."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Does a deep clean help with dust from the trails?",
+      "a": "It clears what has already come in: tracks, vents, the tops of cabinets, rugs near the deck. New dust arrives with open doors and shoes. A mat on both sides of the slider and a closed door on dry, windy days make the result last longer."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean old hex tile with stained grout?",
+      "a": "We scrub it by hand with a brush and a mild cleaner, and it usually looks brighter. Stains that have soaked into old grout over decades may stay. We try one corner first and show you, so you can decide if the rest is worth the time."
     }
   ]
 }

@@ -1,39 +1,52 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO recurring house cleaning in Hollywood",
-  "intro": [],
+  "description": "Regular house cleaning in Hollywood, from Beachwood Canyon to the flats: permit signs, stairs to the door, and what the street trees drop on the mat.",
+  "hero": "A repeat visit planned around your parking sign, your stairs and the tree out front.",
+  "heading": "A Repeat Visit From Canyon to Flats",
+  "intro": [
+    "For regular cleaning in Hollywood, the first thing to settle is how the crew gets to your door. In the canyons that means permit signs and stairs. In the flats it means finding a space on a block with far more apartments than curb.",
+    "After that comes the rhythm. Weekly, every other week and monthly all work. Most people start with a deep clean, try two weeks and adjust after the third visit."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Read the sign in Beachwood Canyon",
+      "paras": [
+        "Parts of Beachwood, Ledgewood, Belden and Deronda drives belong to permit parking district 320, set up because so many people come to see the Hollywood Sign. Signs differ by block. Some bar cars without a permit from 8 a.m. to 6 p.m. on weekends and holidays, others on more days than that.",
+        "Send a photo of the sign nearest your house. A weekday visit avoids many of the limits, and a driveway or a guest permit solves the rest. If the way to your door uses the granite stairs laid out with the tract in 1923, tell us so we pack for a climb."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Your street tree decides the entry",
+      "paras": [
+        "The city's older street tree list shows these three, among many others. Each leaves something different on the doorstep, and it is the first thing to get tracked across a floor."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Tree and street", "What comes in", "What we add"],
+        "rows": [
+          ["Camphor, Bronson Avenue", "Small leaves, dark berries", "Shake the mat, spot-clean the step"],
+          ["Carob, Outpost Drive", "Pods and sticky bits", "Damp wipe by the door"],
+          ["Canary Island pine, Lanewood Avenue", "Long needles", "Vacuum the sill and door track"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Homes that keep late hours",
+      "paras": [
+        "Plenty of people here work nights, on sets or on stage. If you sleep until noon, say so, and we can come in the afternoon or begin at the far end of the house with the doors closed. Leave the vacuum question to us: we do the rugs once you are up. A standing afternoon slot from Monday to Saturday is easier to keep than a time that moves each week."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you come on Saturdays in Beachwood Canyon?",
+      "a": "We work Saturdays, but check your sign first. Some blocks in the permit district bar cars without a permit from 8 a.m. to 6 p.m. on weekends. With a driveway or a permit from you it is no trouble. Otherwise pick a weekday."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do I need to be awake when the cleaners arrive?",
+      "a": "No. Give us a code or a key and a note about which door stays closed. We start with the kitchen and the bath farthest from you, keep the radio off and send a text before we need your room. Say what time is safe for the vacuum."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can roommates split one cleaning visit?",
+      "a": "Yes. Agree on the shared rooms first: kitchen, bath, living room, hall. Bedrooms can be added one by one, and each person puts a note on the door for yes or no. One of you should be the contact for dates, keys and changes."
     }
   ]
 }

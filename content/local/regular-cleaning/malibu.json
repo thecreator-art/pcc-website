@@ -1,39 +1,51 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO recurring house cleaning in Malibu",
-  "intro": [],
+  "description": "Regular house cleaning in Malibu for full-time and part-time homes, with a plan for gates and garage doors on days when the power is shut off for wind.",
+  "hero": "Weekly, every two weeks or monthly visits that still work when the gate has no power.",
+  "heading": "A Cleaning Schedule That Allows for Wind Days",
+  "intro": [
+    "Regular cleaning in Malibu needs a routine and a backup. The routine is the easy half: kitchen, baths, dusting, floors and the ocean doors, on the same weekday. The backup is for the days when the electricity is off up and down your road.",
+    "Most homes start with one deep clean. After that you choose weekly, every two weeks or monthly."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "When Edison turns off the circuit",
+      "paras": [
+        "In dangerous fire weather, Southern California Edison can cut power to a whole circuit, and Malibu is split into eight. The city says Edison sends word at least 48 hours before a possible shutoff, and that electric gates and garage doors may not open during one. A vacuum does not run either. Sign up for the alerts, forward one to us when it comes, and we can bring the visit forward or move it back."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Day", "What to do", "What we can do"],
+        "rows": [
+          ["Notice arrives", "Tell us, find the manual gate key", "Offer an earlier day if there is one"],
+          ["Power is off", "Leave the gate open or unlocked", "Hand work only, by daylight"],
+          ["Power is back", "Check the refrigerator, reset clocks", "Wipe out the refrigerator, vacuum"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Homes used part of the year",
+      "paras": [
+        "A family that comes for weekends and August does not need the same visit in February. We can keep a monthly visit while the house is closed, to dust, run the taps, look at the sills and move the air, and go to weekly while you are there. Send your dates at the start of each season. A closed house also needs someone to notice things, so we message you if we see a leak, a dead bulb or a window left open."
+      ]
+    },
+    {
+      "h2": "The five minutes that save an hour",
+      "paras": [
+        "Put a brush and a bowl of water by the beach door, and a basket for sandals. Dry sand comes off feet and paws with one pass, and wet sand does not. The rest is ours: the mat, the track, the floor inside and the shower that everybody uses first. If the dog has a favorite chair, throw an old sheet over it and we wash the sheet each time."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can cleaners work during a power shutoff?",
+      "a": "In part. Dusting, bathrooms, counters and beds can be done by hand in daylight. Vacuuming, laundry and anything that needs hot water from an electric heater has to wait. If the gate is stuck or the road is under a fire warning, we reschedule."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you check on the house while we are away?",
+      "a": "We notice things as we clean and tell you about them, with a photo. We are not a security or property management service, so keep a neighbor or a manager on the list for alarms, storms and deliveries. Leave us the manager's number so we can call if something cannot wait."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What time of day do you come?",
+      "a": "Whatever suits the house, Monday through Saturday. Early starts avoid beach traffic on warm weekends. If you are on calls in the morning, choose the afternoon. Once we agree on a weekday and an hour, it stays the same until you ask to change it."
     }
   ]
 }

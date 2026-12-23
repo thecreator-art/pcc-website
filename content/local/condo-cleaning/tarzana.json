@@ -1,39 +1,77 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO condo and apartment cleaning in Tarzana",
-  "intro": [],
+  "description": "Apartment, condo and townhouse cleaning in Tarzana, from 1970s courtyard buildings to units on two or three floors, with stairs planned first.",
+  "hero": "For courtyard apartments, condos and townhouses where the stairs are half the workout.",
+  "heading": "Courtyard Apartments and Townhouses",
+  "intro": [
+    "Tarzana's shared buildings have an age you can almost guess from the walkway. In ZIP code 91356, the Census survey puts 4,947 of 12,719 homes in the 1970s, far more than in any other decade.",
+    "The city's own survey found courtyard apartments from the 1960s and 1970s grouped north of Ventura Boulevard, between Wilbur and White Oak avenues. In those, your front door opens to an outside walkway, so there may be no lobby, no desk and no elevator to book."
+  ],
   "sections": [
     {
-      "h2": "",
+      "h2": "What an open walkway changes",
       "paras": [],
-      "list": []
+      "list": [
+        "Dust and leaves blow straight to your threshold, so the door track and mat are on the list each time",
+        "The kitchen window often faces the courtyard, where neighbors see it first",
+        "Water runs to the unit below, so we wipe the walkway outside your door instead of washing it",
+        "Bags go down by hand, and we need to know which bin belongs to your building"
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Townhouses, one floor at a time",
+      "paras": [
+        "About 1,200 homes in the same ZIP code are attached houses. Most of the effort in one is carrying things between floors, so we go up once and work down."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Level",
+          "Order",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "Bedrooms and baths on top",
+            "First",
+            "Laundry on the stairs"
+          ],
+          [
+            "Kitchen and living room",
+            "Second",
+            "Breakfast bar stools, slider track"
+          ],
+          [
+            "Entry and garage at the bottom",
+            "Last",
+            "Shoes, bikes, the door to the car"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Older baths and a closet of a kitchen",
+      "paras": [
+        "A bathroom from the seventies may still have a one-piece tub surround, a sliding shower door and a fan that hums. The lower track of that door is where soap collects. We soak it, brush it and dry it. In a small kitchen, empty the counter and the top of the refrigerator before we arrive, because there is no second surface to move things to."
+      ]
+    },
+    {
+      "h2": "Tell the manager, and the person below",
+      "paras": [
+        "Most small buildings have no form for visitors. A text to the manager and a word to the neighbor downstairs is enough to explain a vacuum at ten in the morning."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean three-story townhouses in Tarzana?",
+      "a": "Yes. Tell us how many flights there are, whether the steps are carpet or wood and which floor has the washer. A vacuum on each level saves time, so if you own one and it stays upstairs, we are happy to use it for the bedrooms."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean mold in an older bathroom?",
+      "a": "We can clean surface spots on tile and tub sealant. Dark staining that comes back, soft drywall or a musty closet points to moisture behind the wall. Tell your landlord or association in writing, and have the leak found before you pay anyone to clean it."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "My unit has no parking space. Where do you park?",
+      "a": "On the street, within a walk that still makes sense with a vacuum and a bucket. Tell us the side street with the best chance of a space, and any hours on the signs. If a neighbor would lend a spot for the morning, even better."
     }
   ]
 }

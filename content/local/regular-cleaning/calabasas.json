@@ -1,39 +1,78 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO recurring house cleaning in Calabasas",
-  "intro": [],
+  "description": "Regular house cleaning in Calabasas for homes with four bedrooms or more: a rotation for the quiet rooms, oak leaves at the door, and a plan for busy weeks.",
+  "hero": "Busy rooms on every visit and the quiet ones in turn, so a large house stays even.",
+  "heading": "A Rotation for Four and Five Bedrooms",
+  "intro": [
+    "Regular cleaning in Calabasas is a question of rooms. Of about 9,400 homes in the city, some 4,150 have four bedrooms or more, by Census estimates. Few families use all of those rooms in one week.",
+    "So we split the house. The kitchen, the family room and the bathrooms people use are done every time. The guest suite, the loft and the dining room take turns."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "A rotation you can change",
+      "paras": [
+        "Here is a starting point for visits every two weeks. Swap any line."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Visit",
+          "Every time",
+          "Its turn"
+        ],
+        "rows": [
+          [
+            "First",
+            "Kitchen, family room, daily bathrooms",
+            "Guest suite and its bath"
+          ],
+          [
+            "Second",
+            "The same",
+            "Dining room, office, stair rail"
+          ],
+          [
+            "Third",
+            "The same",
+            "Loft, exercise room, laundry"
+          ],
+          [
+            "Fourth",
+            "The same",
+            "Blinds, door frames, light switches"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Oak trees stay, and so do their leaves",
+      "paras": [
+        "Calabasas protects its healthy oaks by city code, so the one over your front walk is likely to stay. So are the small stiff leaves that ride in on shoes and paws. We shake out the entry mat, vacuum the first few feet of floor slowly and wipe the sill of the front door. A boot tray by the garage entrance helps in the weeks when the acorns come down."
+      ]
+    },
+    {
+      "h2": "Fit us between the other people",
+      "paras": [
+        "A large house has a calendar of its own. If a gardener runs a blower on Thursday, Friday is a better day for floors. If the pool service comes through the side yard, tell us so nobody locks that gate. When a nanny or a house manager is home, name one person who can answer questions, and write down what they decide. For children's rooms, agree on a rule: toys on the bed get cleaned around, toys in the basket mean the floor is ours."
+      ]
+    },
+    {
+      "h2": "The first month is for adjusting",
+      "paras": [
+        "A house this size takes a few visits to learn. After the first one, tell us which room took time it did not deserve. After the second, tell us what you still wiped yourself. By the fourth visit the list should match the way the family lives, and we write it down so you can pull it up when something changes."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Should we clean closed guest rooms at all?",
+      "a": "Yes, about once a month. Dust still settles on a made bed, and a toilet that is never flushed gets a ring. A short turn is enough: dust, vacuum, run the taps and open the blinds. Before visitors come, ask us to move that room to the front of the list."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you change beds during a regular visit?",
+      "a": "Yes, if clean sheets are laid out on each bed. For a house with four or five bedrooms, tell us which ones to change so the time is planned. Leave used linens to us or to your own laundry day, whichever you prefer."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What happens to the rotation if we skip a visit?",
+      "a": "It picks up where it stopped. The next visit begins with the daily rooms, which need a bit longer after a gap, and then the room whose turn it was. If you are away for a month, we can use one visit for the slow jobs instead."
     }
   ]
 }

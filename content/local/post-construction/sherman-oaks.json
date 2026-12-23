@@ -1,39 +1,57 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning after construction in Sherman Oaks",
-  "intro": [],
+  "description": "Construction cleaning in Sherman Oaks for rear additions and new two-story houses on postwar lots, staged by floor with a walk-through before furniture.",
+  "hero": "A family room added at the back, or a whole new house on a 1940s lot. Each needs its own plan.",
+  "heading": "Additions and New Houses on Postwar Lots",
+  "intro": [
+    "Construction cleaning in Sherman Oaks tends to be one of two jobs. Either a one-story house grew a new room at the back, or the old house is gone and a taller one stands in its place. The first is a cleanup with a family living beside it. The second is an empty building with far more glass.",
+    "Both happen on the flat blocks north of Ventura Boulevard. The city's 2013 survey said many streets there had been changed by remodels or by demolition and new building. It picked out the blocks around Nagle and Varna avenues as a rare group still close to how it was built, from 1946 to 1954."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
+      "h2": "Which job is yours?",
       "paras": [],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["What differs", "Room added at the back", "New two-story house"],
+        "rows": [
+          ["Way in", "Side gate or through the kitchen", "Front door, once it is hung"],
+          ["Dust to expect", "New room plus the hall next to it", "Every surface, top to bottom"],
+          ["Slow part", "Protecting what you still use", "Tall windows and stair parts"],
+          ["Last step", "Old floor meets new floor", "Garage and front walk"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Upstairs first in a new house",
+      "paras": [
+        "We finish the second floor and close it before touching the first. Dust falls through a stairwell for as long as people walk above it. Labels come off the windows, closets are vacuumed from the shelf down, and the stair treads are the last thing on that level.",
+        "Protective film is peeled from appliances and tubs only when your builder says so. Some want it left on until the final walk-through."
+      ]
+    },
+    {
+      "h2": "The side yard is the hallway",
+      "paras": [
+        "Lots around Nagle Avenue average 58 feet wide and 129 feet deep. Everything for a rear addition goes down one narrow side, including us. Ask the crew to clear that strip of lumber and hoses the evening before. If it is still full, we need a route through the house and a runner to protect the floor."
+      ]
+    },
+    {
+      "h2": "Walk it with a flashlight",
+      "paras": [
+        "Hold a light flat against a wall, a counter and a cabinet door. It shows powder that a ceiling fixture hides. Do this with us before the furniture truck is booked, and put a strip of blue tape wherever you want another pass."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean just the new room and not the whole house?",
+      "a": "Yes. We would still suggest the hallway and the rooms that share a heating duct with it, because dust travels there first. Change the furnace filter at the same time. If the addition was sealed off well, one quick look may show that the rest is fine."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "When should the cleaners come if landscaping is not finished?",
+      "a": "Do the inside when the indoor trades are out, then keep a short visit for after the planting and paving. Fresh soil and sand come in on every shoe. Until the yard is done, use one door only and put a mat on both sides of it."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Who removes the leftover tile, paint and lumber?",
+      "a": "Your contractor, in most cases, and the contract should say so. We bag light debris and sweep. Heavy offcuts, wet paint and solvents are not part of a cleaning visit. Keep one box of each tile and a labeled can of each paint color for later repairs."
     }
   ]
 }

@@ -1,39 +1,68 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO condo and apartment cleaning in Brentwood",
-  "intro": [],
+  "description": "Condo cleaning in Brentwood for mid-size buildings between San Vicente and Wilshire: call boxes, shared laundry, tandem parking and flat aluminum windows.",
+  "hero": "For two and three story buildings with a call box, a courtyard and somebody else's car behind yours.",
+  "heading": "Condo Cleaning in Brentwood's Mid-Size Buildings",
+  "intro": [
+    "A condo in Brentwood is more likely to be on the second floor of a courtyard building than up in a tower. In the 90049 ZIP code, about 8,000 homes are in buildings of 5 to 49 units, against roughly 1,800 in buildings of 50 or more.",
+    "So the first question is a simple one: who opens the door? It may be a call box with your number in it, a manager who works mornings, or nobody at all."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Call boxes, stairs and tandem stalls",
+      "paras": [
+        "These buildings fill the blocks between San Vicente and Wilshire and the streets around Barrington. A crew that has to circle for a space starts late, so tell us about parking first. After that, send the name shown on the call box, not only the unit number, and say which gate leads to your stairs."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "If your building has",
+          "We plan for"
+        ],
+        "rows": [
+          [
+            "Stairs and no elevator",
+            "Fewer trips, with tools packed by floor"
+          ],
+          [
+            "Two stalls, one behind the other",
+            "The outer stall, left empty that morning"
+          ],
+          [
+            "A shared laundry room",
+            "Its hours, and a card or coins from you"
+          ],
+          [
+            "A manager on site in the mornings",
+            "A start time before they leave"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Garden buildings of the 1950s",
+      "paras": [
+        "One complex on South Barrington, put up in 1959 as a co-operative, shows the style of the period: flat roofs, stucco, aluminum windows set flush with the wall, and planting all around. Flush windows have shallow tracks that fill quickly, and a pool or a planter outside the door means wet leaves on the mat. We do the inside glass, the frame and the track in that order."
+      ]
+    },
+    {
+      "h2": "Where a small plan gets crowded",
+      "paras": [
+        "In a two bedroom unit there is seldom a spare surface to put things down. Clear the dining table before we come and we can use it for whatever is lifted off shelves and counters. We finish one room, close it and move on, so you can sit down somewhere while the rest is being done.",
+        "Closets deserve a mention. Many units of this age have mirrored sliding doors on a floor rail, and hair and lint pack into that rail. Slide the shoes back a foot and we can vacuum it from end to end."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you do our laundry in the shared laundry room?",
+      "a": "If the building allows it and a machine is free, yes, for sheets and towels. Leave the card or coins and the soap you like. We need the visit to be long enough for a full cycle, so mention laundry when you ask for the quote."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean the hallway outside my unit?",
+      "a": "No, that belongs to the association and whoever it hires. We wipe your side of the front door, the handle and the threshold. If the shared stairs or courtyard need attention, the board can ask us for a separate quote for the common areas."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Is a studio or one bedroom too small to book?",
+      "a": "No. Small units still have an oven, a shower and a closet full of dust. Visits every two weeks or once a month suit many of them. Tell us if you work from home, and we can plan the vacuuming around your calls."
     }
   ]
 }

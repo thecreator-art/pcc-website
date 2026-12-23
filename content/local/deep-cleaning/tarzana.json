@@ -1,39 +1,81 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO deep cleaning in Tarzana",
-  "intro": [],
+  "description": "Deep cleaning in Tarzana for 1950s ranch houses with diamond-pane windows, shutters and brick, on quiet streets like Shirley Court and Winifred Street.",
+  "hero": "A room by room clean for ranch houses where the windows have more corners than the kitchen.",
+  "heading": "Diamond Panes, Brick and Seventy-Year-Old Trim",
+  "intro": [
+    "Windows can set the length of a deep clean in Tarzana. Shirley Court and Winifred Street, two short dead ends south of Ventura Boulevard, were built in 1955 with one-story ranch houses, and the city's survey lists diamond-pane wood windows and shutters among their details.",
+    "A plain picture window has four corners. A diamond-pane sash may have dozens, each with its own pocket of dust. Count the panes in one window, count the windows, and send us both numbers with your request. That tells us more than the square footage does."
+  ],
   "sections": [
     {
-      "h2": "",
+      "h2": "How we clean a diamond-pane window",
       "paras": [],
-      "list": []
+      "list": [
+        "A dry brush along every strip, starting at the top",
+        "A cloth that is barely damp, one pane at a time",
+        "A cotton swab where two strips cross",
+        "A dry towel on the wood sill before we close the sash"
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Rooms by the hour they need",
+      "paras": [
+        "This is a rough order for a three bedroom ranch house that has not had a long clean this year. Your own list can turn it upside down."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Room",
+          "Why it takes time"
+        ],
+        "rows": [
+          [
+            "Kitchen",
+            "Hood, oven, cabinet fronts, the gap by the range"
+          ],
+          [
+            "Windows",
+            "Panes, sills, shutters, curtain rods"
+          ],
+          [
+            "Bathrooms",
+            "Tile corners, the fan cover, under the sink"
+          ],
+          [
+            "Den with a brick fireplace",
+            "Rough brick holds soot and cobwebs"
+          ],
+          [
+            "Bedrooms",
+            "Closet floors, under the bed, lamp shades"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Brick needs a vacuum before water",
+      "paras": [
+        "A brick hearth or inside wall is rough and thirsty. Water turns loose soot into a smear, so we go over it with a soft brush head first and test a damp sponge near the floor. Leave the ashes for a day after your last fire. We clean the outside of the hearth and the glass doors. The flue is for a chimney sweep."
+      ]
+    },
+    {
+      "h2": "Choose a season",
+      "paras": [
+        "Late spring makes sense here if you open the windows at night in summer: sills and screens are clean before the warm months. If you host in November, book for the week after Halloween, and ask us to leave the guest bath until last."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean leaded or diamond-pane glass safely?",
+      "a": "With a light hand, yes. We avoid pressing on the glass and keep water away from the strips and the wood. If a pane rattles, or a strip has come loose, point it out and we dust around it. That repair belongs with a window restorer."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you move the sofa and beds during a deep clean?",
+      "a": "We move what two people can slide without lifting: a sofa on glides, a bed on wheels, light chairs. Pianos, full bookcases and aquariums stay where they are, and we vacuum up to them. Clear the storage under the beds if you want that floor done."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Is one deep clean enough before guests arrive?",
+      "a": "For most visits, yes, if it is within a week or so of the date. Tell us which rooms the guests use and we give those the best hours. On the morning they come, you are left with fresh towels and the kitchen sink."
     }
   ]
 }

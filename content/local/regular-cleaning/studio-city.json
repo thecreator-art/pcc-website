@@ -1,39 +1,53 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO recurring house cleaning in Studio City",
-  "intro": [],
+  "description": "House cleaning in Studio City every week, two weeks or month, with a plan for narrow hill streets, Red Flag parking bans and oak leaves at the door.",
+  "hero": "Pick the day, hand over a key, and tell us where a car can stand on your hill.",
+  "heading": "Regular Cleaning on the Hill Streets",
+  "intro": [
+    "A repeat cleaning in Studio City needs a day, a key and a legal place to park. On the streets above Ventura Boulevard the third one is the hardest, so ask yourself where a car can stand for a few hours before you choose a weekday.",
+    "Visits run weekly, every two weeks or monthly, normally after one deep clean. A lockbox code or a smart lock works as well as a key, and you can be out the whole time."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "When a Red Flag Day is called",
+      "paras": [
+        "On dry, windy days the Los Angeles Fire Department can declare a Red Flag Day. Parking is then barred in posted spots on narrow hill roads, mostly at sharp curves, hairpin turns and key corners, and cars left there are towed. The department gives the trigger as wind of 25 miles an hour or more with humidity at 15 percent or less.",
+        "Walk your block once and look for the signs. If there is one outside your gate, plan on giving us a driveway space on those mornings. If you have none, we would sooner move the visit than leave a car in the way of a fire engine."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Oak season at the front door",
+      "paras": [
+        "A line of oaks planted around 1935 runs down the middle of Fryman Road, and the streets around it have no sidewalks. Coast live oaks shed old leaves while the new ones open, from February to April, and the catkins fall in March and April. In those weeks the mat, the entry floor and the track of the back door take the time that the guest room gets in summer."
+      ]
+    },
+    {
+      "h2": "Shape the list around the house",
+      "paras": [
+        "Two homes with the same number of rooms can need very different visits. Find the line closest to yours and tell us what to change."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["If you have", "Put this on the list"],
+        "rows": [
+          ["Three levels and stairs", "Treads by hand, rails and landings"],
+          ["A desk in the spare room", "That room first, then the door stays shut"],
+          ["A pool", "Wet bathroom, towels, glass slider"],
+          ["A dog that walks the canyon", "Entry floor and sofa cushions every visit"]
+        ]
       }
-    },
-    {
-      "h2": "",
-      "paras": []
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "How do I find out that it is a Red Flag Day?",
+      "a": "The Fire Department posts the status at lafd.org/redflag and lets residents sign up for alerts by text, phone or email. Fire stations also fly a red flag that day. A red flag warning on the radio may be for another area, so check the city's page before you move your car."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you come if my street has no sidewalk?",
+      "a": "Yes. We unload at your door in one or two trips and keep the vacuum and buckets off the road. Tell us which side of the street allows parking and whether the driveway is steep, so the crew knows where to set things down when they arrive."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Is every two weeks enough with a dog?",
+      "a": "For many homes with one dog, yes, if someone runs a vacuum over the main room in between. With two dogs, or one that sheds heavily, try weekly for the first month. Then look at the sofa and the corners on the day before we come and decide."
     }
   ]
 }

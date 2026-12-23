@@ -1,39 +1,69 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning after construction in Encino",
-  "intro": [],
+  "description": "Construction cleaning in Encino after a remodel or addition, planned around split levels, outside stairs and the steep streets south of Ventura Boulevard.",
+  "hero": "For hillside remodels and new rooms on the flats, cleaned from the top level down to the garage.",
+  "heading": "After the Remodel, Up the Encino Hill",
+  "intro": [
+    "Construction cleanup in Encino tends to be one of two jobs. North of Ventura Boulevard it is often a new room on a one-story house. South of it, in tracts such as Royal Woods, Royal Oaks and Castle in the Woods, it is a remodel on a slope, with every vacuum and ladder carried up steps.",
+    "The slope is what changes the plan, so tell us which side of the boulevard you are on when you ask for a quote."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Escalon Drive shows the pattern",
+      "paras": [
+        "Escalon Drive climbs for about half a mile into the hills. The city's survey describes its 1966 houses as split levels on narrow, deep lots: garage and living space at the street, a second level above, and stairs from the front walk to the door.",
+        "In a house like that the garage is our base. It is level, it is near the van, and it is the last room we clean, once the bags and hoses have come back down."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Part of a split level",
+          "What the work leaves there"
+        ],
+        "rows": [
+          [
+            "Half flights of stairs",
+            "Drywall dust in the corner of each tread"
+          ],
+          [
+            "Railings and ledges",
+            "Sanding dust on top and on the underside"
+          ],
+          [
+            "Glass on the view side",
+            "Labels, tape glue, specks of paint"
+          ],
+          [
+            "Garage used as a workshop",
+            "Sawdust on shelves and in the door track"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Three photos we ask for",
+      "paras": [
+        "Stand at the curb and take one looking up at the front door. Take one of the inside stairs, and one of the room with the most glass. Those three tell us how many people to send and whether the ladder has to turn a corner.",
+        "Then ask your builder two things: when the driveway is free of saws and pallets, and which stair treads have a new finish that needs shoe covers."
+      ]
+    },
+    {
+      "h2": "When the job is one new room",
+      "paras": [
+        "A family room added to a ranch house opens straight into rooms you never stopped using. The old half belongs on the list as well: closets near the new doorway, the tops of door frames, the return air grille in the hall. Tell us where the plastic sheeting hung. We count rooms from there."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can a hillside house be cleaned in one day after a remodel?",
+      "a": "Sometimes. It depends on the number of levels, how much glass faces the view and whether the trades have finished. A tall house may be better over two days, with the upper rooms first and the stairs, entry and garage on the second."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Where does your van park on a narrow Encino street?",
+      "a": "In your driveway, if the builder can clear it. On Hayvenhurst Drive, for one, a planted median splits the road into two one-way lanes, so a van at the curb takes up part of the only lane on that side. Send us a note about your street."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean only the addition if the rest was sealed off?",
+      "a": "Yes, if that is what you want. We still suggest a look at the nearest hallway and the air filter first. If those are clean, the job stays small. If they are grey, you can add the rooms that need it before we start."
     }
   ]
 }

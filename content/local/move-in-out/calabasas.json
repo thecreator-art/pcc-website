@@ -1,39 +1,78 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO move-in and move-out cleaning in Calabasas",
-  "intro": [],
+  "description": "Move-out and move-in cleaning in Calabasas for family houses that took decades to fill: what to clear first, bulky pickup limits, and a list for each side.",
+  "hero": "For sellers handing over a long-time family home and buyers who want bare shelves before the boxes.",
+  "heading": "Clearing the House, Then Cleaning It",
+  "intro": [
+    "Moving out of a house in Calabasas can mean emptying decades of storage. By Census estimates, nearly a third of the city's homeowners have lived in the same place since before 2000. The furniture goes in a day. The garage, the attic ladder and the hall closet take longer.",
+    "Book the cleaning for after the last pickup instead of the day the truck leaves. An empty house is quick to work through. A half empty one has to be cleaned around."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Three bulky pickups a year",
+      "paras": [
+        "WM collects household trash in the city. Its guide for Calabasas residents allows up to three bulky pickups in a calendar year, each limited to four large items or twenty bags. A long-time home can use all three, so ask for the first one weeks ahead and call WM for the current notice period. Set aside one pickup for the end, for the mattress you sleep on until the last night."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Same house, two different lists",
+      "paras": [
+        "Sellers clean for the walk-through. Buyers clean for themselves."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Room",
+          "If you are leaving",
+          "If you are arriving"
+        ],
+        "rows": [
+          [
+            "Kitchen",
+            "Oven, refrigerator, crumbs in drawers",
+            "Shelves wiped before dishes go in"
+          ],
+          [
+            "Closets",
+            "Hangers out, rods and floors wiped",
+            "Dust off the top shelf, door tracks"
+          ],
+          [
+            "Bathrooms",
+            "Cabinets emptied, glass cleared",
+            "Fresh pass on seats, taps and tubs"
+          ],
+          [
+            "Garage",
+            "Floor swept, hooks left or removed as agreed",
+            "Space for boxes along one wall"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Roads that a big truck may not like",
+      "paras": [
+        "A city plan describes the South Mulholland area as country in feeling, with narrow roads and hills. If that is where you live, ask the movers to look at the road before moving day. A shuttle with a smaller truck adds hours, and our start time moves with it. Give us the name of whoever is running the move and their number, so we hear about a delay from them and you can stay with the paperwork."
+      ]
+    },
+    {
+      "h2": "Leave these switched on",
+      "paras": [
+        "Water, power and gas should stay on until the day after we finish. Leave remotes, spare keys and appliance booklets in one kitchen drawer. We wipe that drawer first and close it, and everything the new owner needs is in one place."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "How soon before closing should the house be cleaned?",
+      "a": "A day or two before the final walk-through is comfortable. It leaves time to fix something the buyer points out. If a contractor still has repairs to finish, clean after them. Tell us the closing date and the walk-through hour when you ask for a quote."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean the new house while we wait for our furniture?",
+      "a": "Yes, and it is the easiest time to do it. With nothing on the floor we can reach every baseboard and the inside of each cabinet. Send us the listing photos if you do not have the keys yet. They show enough to plan the visit."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you take away things we leave in the garage?",
+      "a": "No, we clean and WM or your hauler takes the pieces. Put anything that is leaving in one corner with a note, so nobody wonders about it. Charities may collect good furniture if you call them well before the moving date."
     }
   ]
 }

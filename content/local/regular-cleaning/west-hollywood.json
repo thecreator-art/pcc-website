@@ -1,39 +1,68 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO recurring house cleaning in West Hollywood",
-  "intro": [],
+  "description": "Weekly, two-week or monthly cleaning in West Hollywood for small houses and apartments, with the crew's parking permit and a list that fits how you live.",
+  "hero": "Short, steady visits for small rooms that get used hard.",
+  "heading": "Small Rooms, Steady Visits",
+  "intro": [
+    "Regular cleaning in West Hollywood is mostly a question of what is on the counters. Rooms are small, so floors go fast and the things sitting out take the time. Ten minutes of tidying the night before buys you a cleaner bathroom.",
+    "Weekly suits a home with a dog or a roommate. Every two weeks is plenty for many people living alone. Once a month works if you wipe down the kitchen yourself in between. We normally start with one deep clean so the short visits have something to maintain."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "On the old railroad streets",
+      "paras": [
+        "Rangely, Ashcroft, Dorrington and Rosewood avenues kept the small lots of Sherman, the streetcar town that later took the name West Hollywood. Rail yard workers lived there first and film crews after them.",
+        "In a one-story house of that size the front room, the kitchen and the back door are a few steps apart. Grit from the walk reaches the bedroom by evening. We do the entry mat, the front sills and the hall each time and rotate everything else."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "A pass for the crew's car",
+      "paras": [
+        "Many blocks are in permit parking districts. Residents with a city parking account can get visitor permits at no charge, each good for up to five calendar days. Ask the parking office whether a cleaning crew counts as a visitor on your block. A free garage space is simpler still, if you tell us how low the entrance is. If your garage gate needs a remote, leave one with the desk or in a lockbox so nobody waits in the driveway."
+      ]
+    },
+    {
+      "h2": "Add the line that fits your home",
+      "paras": [
+        "The basic list is short: kitchen, bath, dust, floors, bins. These are the additions people ask about, and one or two are enough."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "If you have",
+          "Add this"
+        ],
+        "rows": [
+          [
+            "A dog on the sofa",
+            "Cushion seams and the corner by the water bowl"
+          ],
+          [
+            "A patio door",
+            "Its track, and the glass at hand height"
+          ],
+          [
+            "A desk in the bedroom",
+            "Chair base, cables, the shelf above the screen"
+          ],
+          [
+            "A workout corner",
+            "Mat, mirror and the floor under the bike"
+          ]
+        ]
       }
-    },
-    {
-      "h2": "",
-      "paras": []
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Is every two weeks enough for a one-bedroom?",
+      "a": "For one person without pets, usually. The bathroom is what decides it. If you wipe the sink and shower now and then, two weeks between visits is comfortable. With a dog, a partner who cooks or white floors, try weekly for a month and compare."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you come in the evening after I get home?",
+      "a": "Yes, on any day but Sunday. Think about the neighbors, though. In a building with thin floors we would run the vacuum first and leave the quiet jobs for later. Some people in shared buildings find an early morning visit easier to live with."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What if I am away for a month?",
+      "a": "Tell us the dates and we can pause, or come once near the end so you return to a clean place. If a friend waters the plants, let us know they have a key. Empty the refrigerator before you go and leave the door code with us."
     }
   ]
 }

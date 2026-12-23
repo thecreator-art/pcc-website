@@ -1,39 +1,59 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO recurring house cleaning in Sherman Oaks",
-  "intro": [],
+  "description": "House cleaning in Sherman Oaks on a weekly, two-week or monthly plan, with purple petals at the door in spring and an hour that fits school and work.",
+  "hero": "Petals on the mat in May, soccer shoes in October, and a clean kitchen in between.",
+  "heading": "A Repeat Visit for a Busy Family House",
+  "intro": [
+    "Regular cleaning in Sherman Oaks is mainly about the rooms a family wears out: the kitchen, the hall bathroom and the path from the back door to the refrigerator. We look after those every time and rotate through the rest.",
+    "Choose weekly, every two weeks or once a month. After one deep clean to start, the visits get shorter, since there is less to catch up on."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Purple petals, late May",
+      "paras": [
+        "Jacarandas and cedars planted in 1937 line Stansbury Avenue between Ventura and Valley Vista boulevards. In Los Angeles the jacaranda bloom usually comes in late May or early June. For a few weeks the petals stick to shoes, then to rugs, where they can leave a stain.",
+        "The fix is dull and it works. Put a stiff mat outside, a washable one inside, and a tray for shoes. On cleaning day we lift petals dry with the vacuum before any damp mop touches the floor. Cedar needles get the same treatment for the rest of the year."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Pick an hour, not only a day",
+      "paras": [
+        "The best slot depends on who is in the house and which room they need."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Arrival", "Suits you if"],
+        "rows": [
+          ["Before eight", "Everyone leaves early and the driveway empties"],
+          ["Mid morning", "Children are at school and someone works at home"],
+          ["Early afternoon", "A baby naps in the morning"],
+          ["Evening", "You want to meet the crew and lock up yourself"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Long lots, deep yards",
+      "paras": [
+        "Some of the older lots on Stansbury run back about 300 feet from the street. A yard like that puts a guest house, a gym or a pool bath a long walk from the kitchen. Decide if those buildings are part of each visit or only once a month, and leave their keys on the same ring."
+      ]
+    },
+    {
+      "h2": "Help from the children",
+      "paras": [
+        "Ten minutes the night before is worth more than an hour of ours spent sorting. Toys go in one basket and laundry goes in one hamper. Give each child a floor to clear. A floor we can see is a floor we can clean."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean around homework and naps?",
+      "a": "Yes. Tell us which room has to stay quiet and until what time. We run the vacuum at the other end of the house first and leave that door shut. When the nap or the video call is over, that room takes only a few minutes to finish."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Is once a month enough for a family of four?",
+      "a": "It can be, if somebody handles the kitchen and bathrooms each week in between. Without that, a monthly visit goes entirely to catching up. Many families do better with every two weeks through the school year and once a month in summer when they travel."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean a guest house or home gym too?",
+      "a": "Yes, when it is in the plan. List each building with its bathrooms and floors, and say whether anyone lives there. A gym needs the mats and mirrors done often. A guest house that stands empty can wait for the week before somebody comes to stay."
     }
   ]
 }

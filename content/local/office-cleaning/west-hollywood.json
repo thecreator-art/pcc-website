@@ -1,39 +1,59 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO office cleaning in West Hollywood",
-  "intro": [],
+  "description": "Office and showroom cleaning in West Hollywood after closing time, for Design District showrooms, salons, studios and production offices, Monday to Saturday.",
+  "hero": "Night and early visits for showrooms, salons and production offices that need to look ready at opening.",
+  "heading": "Showroom Floors Ready by Opening",
+  "intro": [
+    "A workplace in West Hollywood may be a fabric showroom, a hair salon or three rooms of editors, so we begin by asking what happens there. The common thread is that people judge the place by its floor, its front glass and its restroom.",
+    "We come after you close or before you open, from Monday through Saturday. Two evenings a week is a sensible trial for a small team. A salon or a gym usually needs every working day."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Around Melrose, Robertson and Beverly",
+      "paras": [
+        "The Design District runs from La Cienega Boulevard to Doheny Drive, and the city's visitor bureau counts more than 200 storefronts in it. Stock there can be a rug on the floor or a lamp nobody should touch. Walk the room with us once and put a colored dot on whatever is off limits.",
+        "Pale floors show each footprint under gallery lights. We vacuum toward the door, mop with very little water and look at the result with the display lights on, since that is how your visitors see it."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "One list for each kind of work",
+      "paras": [
+        "Pick the row closest to yours and change it."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Workplace", "Good time", "We leave alone"],
+        "rows": [
+          ["Furniture or fabric showroom", "Weekday, after closing", "Sample wings, tags, styled tables"],
+          ["Hair or nail salon", "After the last client", "Tools, color shelves, open bottles"],
+          ["Fitness studio", "Between last and first class", "Sound gear, cables"],
+          ["Production office", "Before the morning call", "Boards, scripts, taped floor marks"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Film work on the east side",
+      "paras": [
+        "A studio opened at Santa Monica Boulevard and Formosa Avenue in 1919, and the site is still a studio lot. Offices that serve productions grow and empty with each show. If your headcount doubles for eight weeks, say so. The kitchen and restrooms need extra visits then, and the plan can shrink again when the show wraps. Studio lots also have a gate, so put our plate number on the list."
+      ]
+    },
+    {
+      "h2": "When people live upstairs",
+      "paras": [
+        "Plenty of shops have apartments overhead. In that case we do the vacuuming at the start and save dusting, glass and bins for the late part of the visit. Show us where the trash enclosure is and which lid must stay locked."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a Design District showroom without moving the pieces?",
+      "a": "Yes. We clean the floor around them, the front glass from inside, counters and restrooms. If you want the space under a sofa or a table done, have one of your staff shift it, or book a time when someone who knows the pieces is there."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do salons need cleaning every day?",
+      "a": "Most do better with it. Hair gets into chair bases and drains, and color drips dry fast. Your own staff can sweep between clients while we take the floors, mirrors, basins and restroom at night. Licensing rules for tools and stations remain with the salon."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can we change the schedule for one production?",
+      "a": "Yes, tell us the start and wrap dates and the number of people. We can go from two evenings to five for that stretch and back again. A short note on the door with the crew count is enough to keep supplies in step."
     }
   ]
 }

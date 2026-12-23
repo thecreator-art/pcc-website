@@ -1,39 +1,50 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO move-in and move-out cleaning in Hollywood",
-  "intro": [],
+  "description": "Move-in and move-out cleaning in Hollywood, where nearly every home changes hands between renters: walk-ups, new towers and award season street closures.",
+  "hero": "An empty apartment, one clear afternoon and a street that is open to your truck.",
+  "heading": "From One Tenant to the Next",
+  "intro": [
+    "Move cleaning in central Hollywood is apartment work. In ZIP code 90028 about 97 percent of households rent, so there is usually one tenant leaving, another arriving and a manager who wants the unit ready in between.",
+    "Ask the manager for the gap between the two leases. A single free afternoon is enough for a studio. A two-bedroom with a balcony is better with a whole day and nobody painting in the next room."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Prewar walk-up or last decade's tower",
+      "paras": [
+        "The same ZIP code has about 5,700 homes from before 1940 and about 5,000 built since 2010. The walk-up has no elevator, so tell us the floor. Its closets are painted shut or missing a shelf, the kitchen drawers stick, and the bathroom window sill has seen many coats of paint.",
+        "The tower is easier to carry into and has more to wipe: glossy cabinet fronts, a wine fridge, a washer and dryer, glass shower walls. Lint behind the dryer and crumbs in the dishwasher seal are the two things the last tenant missed."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
-      "table": {
-        "head": [],
-        "rows": []
-      }
+      "h2": "March is a hard month for a truck",
+      "paras": [
+        "The Academy Awards shut part of Hollywood Boulevard. In 2026 it was closed between Orange Drive and Highland Avenue from March 5 until the morning of March 18, with side streets closing for shorter periods. The Academy posts maps on its own site. If your lease turns over around then, look at them before you hire movers."
+      ],
+      "list": [
+        "Ask the mover which way the truck comes in and where it turns",
+        "Give the manager both arrival times, theirs and ours",
+        "Choose a morning, before crowds gather near the theaters",
+        "Keep a second date in reserve"
+      ]
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Our last ten minutes in the unit",
+      "paras": [
+        "We check the inside of the oven door, the top of the refrigerator and the track of each closet, then turn the lights off and look at the floor from the side with the front door open. After that the keys go wherever you told us: the lockbox, the leasing office or your hand."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a third floor walk-up?",
+      "a": "Yes. Tell us the floor and how wide the stairs are, since vacuums, buckets and a ladder all go up by hand. If there is a rear stair by the parking, that is often the shorter way. We leave the stairwell as we found it."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can a building manager book several units in one week?",
+      "a": "Yes. Send unit numbers, sizes, the date each is empty and which ones still need paint or repairs. We put the painted units last. One set of keys and one contact for the whole week keeps it simple, and photos of each unit help with the quote."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean furnished rentals between tenants?",
+      "a": "Yes, and they take longer than empty ones. Mattresses, sofa seams, lamps and every dish in the cupboard are part of it. Send the inventory so we can tell you what is missing, and say whether linens should be washed there or replaced."
     }
   ]
 }

@@ -1,39 +1,73 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning between rental guests in Santa Monica",
-  "intro": [],
+  "description": "Short-term rental cleaning in Santa Monica for hosts who live on site: guest room, shared bath and kitchen reset between 11 a.m. and 3 p.m.",
+  "hero": "Guest room, bath and shared kitchen made ready while you are at home.",
+  "heading": "Cleaning a Home You Share With Guests",
+  "intro": [
+    "Santa Monica allows a stay of 30 days or less only as home-sharing. You live in the home, and you are there for the whole visit. Renting out an empty house or apartment for a weekend is barred.",
+    "So a turnover here is a bedroom and a bath, with you making lunch down the hall. We reset the guest side on checkout day and leave your side to its own schedule, or do both at once if you prefer."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "What the city asks of a host",
+      "paras": [
+        "These points come from the 2015 ordinance and its 2019 update, as reported by the Santa Monica Daily Press and by Airbnb's page for the city. We read them in December 2026. Check the city's own text before you list."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Subject",
+          "Rule in short"
+        ],
+        "rows": [
+          [
+            "Who is home",
+            "You, for the full stay"
+          ],
+          [
+            "Paperwork",
+            "A home-sharing permit and a business license"
+          ],
+          [
+            "Listings",
+            "One home-share per host, two bookings at a time at most"
+          ],
+          [
+            "Guests",
+            "Two in each bedroom, not counting children, and ten in the home"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Shared rooms are part of the stay",
+      "paras": [
+        "A guest who sleeps well still notices the kettle, the hallway and the refrigerator shelf. After the bedroom and bath we wipe the counter, the table and the handles everybody touches, then the entry floor. Set aside one shelf and one towel rail for visitors and label them. It is easier to clean a line that both of you can see."
+      ]
+    },
+    {
+      "h2": "Laundry when the washer is yours too",
+      "paras": [
+        "One or two beds is a small load, and the four hours between an 11 a.m. checkout and a 3 p.m. arrival usually cover it. Keep your own washing out of the machine that morning. If your building has a shared laundry room, tell us, because a queue there can eat the afternoon. In that case we can take the linens away and make the bed from a spare set."
+      ]
+    },
+    {
+      "h2": "Days we cannot cover",
+      "paras": [
+        "We are closed on Sunday. If a guest leaves that day, strip the bed yourself, open the window and we do the room on Monday. Since you live there, you can also block the night and use the time to air the mattress."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can I rent out my whole apartment while I travel?",
+      "a": "Not for 30 days or less. The city treats that as a vacation rental, which it does not allow in homes. A hosted stay, with you sleeping there, is the legal kind. If you plan to be away for months, ask the city, since its lease rules cover that case."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean during a longer stay?",
+      "a": "Yes. For a guest who is with you two or three weeks, a light visit in the middle works well. We change towels and sheets, empty the bins and wipe the bath, and leave luggage and papers alone. Tell your guest the hour in advance."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "My guest and I use the same bathroom. How do you handle that?",
+      "a": "Clear your own things from the shower and the shelf first, or put them in a basket. We then clean it as a guest bath: fixtures, mirror, floor, fresh towels and new soap. Your basket can go back when we are finished."
     }
   ]
 }

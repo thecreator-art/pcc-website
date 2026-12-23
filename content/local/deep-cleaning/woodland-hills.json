@@ -1,39 +1,67 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO deep cleaning in Woodland Hills",
-  "intro": [],
+  "description": "Deep cleaning in Woodland Hills for ranch houses with beamed ceilings, wood paneling and built-in vanities, with the order we suggest for one long visit.",
+  "hero": "One long visit for the wood, the bathrooms and the corners a weekly wipe skips.",
+  "heading": "Beams, Paneling and Built-In Vanities",
+  "intro": [
+    "In Woodland Hills a deep clean is often a day spent on wood. Ranch houses here can still have their ceiling beams, wall paneling, shutters and first cabinets, and each of those has edges that a quick dusting misses.",
+    "Take Kingswood, the tract off Valley Circle Boulevard around Wilhelmina and El Canon Avenues, built from 1963 to 1965. According to a city survey, its houses were advertised with beamed ceilings, paneled walls, more than one shower and a dressing room with a vanity built in. If yours kept those things, this page is for you."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Wood first, and nearly dry",
+      "paras": [
+        "We go over beams with a brush head on the vacuum and follow with a cloth that is barely damp. Paneling is wiped along the grain. Cabinets near the range need a cleaner that cuts cooking grease and suits a finished surface, and the pulls get extra time because every hand lands there. Let us know if any wood was waxed, oiled or painted over."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Period feature",
+          "How it gets cleaned"
+        ],
+        "rows": [
+          [
+            "Ceiling beams",
+            "Top edge vacuumed, sides wiped"
+          ],
+          [
+            "Wood paneling",
+            "Dusted dry, then wiped with the grain"
+          ],
+          [
+            "Dressing room vanity",
+            "Empty drawers washed, mirror and lights polished"
+          ],
+          [
+            "Wall intercom",
+            "Soft dry brush, no spray"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "The bathroom nobody uses",
+      "paras": [
+        "Many of these houses have one busy bathroom and one that sees guests twice a year. The busy one needs time on grout, the door track and the floor behind the toilet. The quiet one needs dust off the light bar, the tub rinsed and the tap run for a minute. We ask which is which so the hours go to the right door."
+      ]
+    },
+    {
+      "h2": "If the day runs short",
+      "paras": [
+        "Choose an order before we arrive. For a one-story house we suggest the kitchen, the main bathroom, the living room ceiling, then bedrooms along the hall. If you want the inside of the oven and the refrigerator done, empty both the night before and tell us which shelves come out. Carpets get a slow vacuum along the baseboards, where the machine you use each week does not quite reach."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean beams on a high ceiling?",
+      "a": "Yes, where a ladder or a pole reaches them safely. Send a photo and the height at the tallest point. We dust and wipe. Staining, sealing or repairing old wood is work for a painter or carpenter, and it goes better after the cleaning than before it."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Is one visit enough for a house we just inherited?",
+      "a": "It depends on what is still inside. A house full of belongings has to be sorted first, because shelves and closets cannot be cleaned around boxes. Once the rooms are mostly clear, one long visit covers a typical ranch house. Send photos of the kitchen and each bathroom."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What should we put away beforehand?",
+      "a": "Clear the vanity, the dresser tops and anything fragile on open shelves. If you display a collection, decide whether you want it dusted in place or set on a bed for the day. Pets are happiest in a room that has already been finished."
     }
   ]
 }

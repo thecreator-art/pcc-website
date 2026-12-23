@@ -1,39 +1,53 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO deep cleaning in Sherman Oaks",
-  "intro": [],
+  "description": "Deep cleaning in Sherman Oaks timed to the seasons: after the February rain, before guests in fall, with extra care for homes beside the canyons.",
+  "hero": "Rain, pollen, dry wind. Choose the month and we choose where to spend the hours.",
+  "heading": "Time a Deep Clean by the Season",
+  "intro": [
+    "The best time for a deep clean in Sherman Oaks is just after the rain stops. A gauge in the neighborhood averages about 16.6 inches a year, and 4.6 of them come in February alone. By April the mud has been walked in, the windows have been shut for weeks, and the bathrooms have had a damp winter.",
+    "A second good moment is late fall, once the dry winds have pushed dust through every gap and before relatives arrive."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Four seasons indoors",
+      "paras": [
+        "This is how the weight of the work moves through the year. Book the row that bothers you most."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Time of year", "What has built up", "Where we spend longer"],
+        "rows": [
+          ["March and April", "Mud, damp, closed rooms", "Entry, shower corners, closet floors"],
+          ["May and June", "Pollen on sills", "Window tracks, screens, blinds"],
+          ["August", "Fans and coolers running", "Fan blades, vents, return grille"],
+          ["November", "Dust from dry wind", "Shelves, lamp tops, under beds"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Houses beside the trees",
+      "paras": [
+        "Dixie Canyon Park is 20 acres of black walnut and live oak with a stream that runs all year. Homes on the streets near a canyon like that get what lives in it. Expect webs at the ceiling line, small leaves in the slider track, and a trail of ants when the ground gets dry.",
+        "For these houses we begin at the edges of each room, where wall meets ceiling and floor meets glass. Webs come down with a long duster before anything below is wiped. If you have an ant problem, have it treated first and tell us what was used, so we do not wash it away."
+      ]
+    },
+    {
+      "h2": "Decide what gets opened",
+      "paras": [
+        "A deep clean can include the inside of the oven, the refrigerator, the kitchen cabinets and the closets. Each adds time, and each has to be empty or nearly so. Choose two if the visit is a single day. Eat down the freezer in the week before, stack the pans on the table, and leave everything else shut. We clean the outside of what stays closed."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Should I deep clean before or after the windows are washed?",
+      "a": "Before, if you can pick. Dusting blinds, screens and tracks sends dirt onto the glass, so clean panes would need a second wipe. If the window company is already booked, tell us the date and we leave the inside glass alone on our visit."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you get cobwebs from a vaulted ceiling?",
+      "a": "In many rooms, yes, with a duster on a pole from the floor or from a ladder on level ground. Send a photo with something in it for scale, such as a door. Over a staircase the safe reach is shorter, and we tell you which spot has to be left."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What if I only have half a day?",
+      "a": "Pick one zone and do it properly. A kitchen with the oven and the refrigerator is a good half day. Two bathrooms with the hall between them is another. Spread over three or four visits, the whole house gets the same attention without a day of upheaval."
     }
   ]
 }

@@ -1,39 +1,59 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning between rental guests in Studio City",
-  "intro": [],
+  "description": "Rental turnovers in Studio City for registered home-sharing hosts: wet towels and takeout after park days, tight hill streets, linens and a stocked shelf.",
+  "hero": "Your guests spend the day at the park and leave at eleven. We take the hours in between.",
+  "heading": "Turnovers for Guests Who Came for the Studios",
+  "intro": [
+    "Studio City is part of Los Angeles, so the city's home-sharing rules apply here, and a turnover starts with a host who is registered. After that the work depends on why people stay. Universal Studios is next door, and so is the Metro station that shares the neighborhood's name, so plan for theme park families.",
+    "Guests like that are out all day and tired at night. What they leave is easy to predict, and that makes four hours between checkout at 11 a.m. and arrival at 3 p.m. easier to plan."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "What a park day leaves behind",
+      "paras": [
+        "The kitchen may be barely touched. These places are not."
+      ],
+      "list": [
+        "Towels, more of them than you put out, some still wet on a bed",
+        "Takeout boxes and drink cups filling the kitchen bin",
+        "Sunscreen on light switches, faucet handles and pillowcases",
+        "Popcorn and glitter down the side of the sofa",
+        "Wheel marks from strollers and suitcases in the entry"
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "The street outside your listing",
+      "paras": [
+        "Parking decides whether a turnover starts on time, so we ask for the block as well as the address."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Where the rental is", "What to arrange"],
+        "rows": [
+          ["Upper Wrightwood Drive and the hill", "Houses sit at the street with no sidewalk. Keep the driveway free from 11 a.m."],
+          ["Flat blocks north of Ventura Boulevard", "A street space usually works. Send the posted hours."],
+          ["An apartment near the station", "Guest space, gate code and the trash room key"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Two shelves, one photo",
+      "paras": [
+        "Keep a guest shelf and a crew shelf. The first holds what visitors use, such as coffee, paper goods and soap. The second holds the refills, spare bulbs and a full second set of sheets for every bed. Tape a photo of the stocked shelf to the inside of the door. We fill to match it and send you a note when something is nearly gone.",
+        "Linens can be washed at the house or taken away. For a hill house with one small dryer, taking them away is often the better plan, because towels from four people do not dry in time."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you turn over my rental on a Sunday?",
+      "a": "No, Sunday is our day off. Set your calendar so a stay ends on Saturday or runs through to Monday, or block Sunday night. If a guest has to leave on a Sunday, we can come on Monday morning, so make the next arrival Monday afternoon."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What if guests leave damage or a missing item?",
+      "a": "We take photos before we move anything and send them to you with the room and the time. The decision and the claim are yours. Leave us a short list of what should be in the house, such as remotes, keys and beach towels, so a missing one is noticed that day."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you store my things away from guests?",
+      "a": "We can move what you point out into a closet or cabinet that locks, and put it back after the stay. Pack papers, medicine and jewelry yourself before the first guest. A labeled bin for each room makes the swap quick and shows us where everything belongs."
     }
   ]
 }

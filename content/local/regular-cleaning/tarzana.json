@@ -1,39 +1,78 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO recurring house cleaning in Tarzana",
-  "intro": [],
+  "description": "Regular house cleaning in Tarzana for homes on quiet lanes without curbs, with a seasonal list for dust, mud, pollen and holiday guests.",
+  "hero": "A steady cleaning day for homes where the outdoors starts at the back step.",
+  "heading": "House Cleaning Where the Street Has No Curb",
+  "intro": [
+    "How much dirt walks into a Tarzana house depends a good deal on what lies between the car and the door. On a street with sidewalks it is a few leaves. In Melody Acres it can be bare ground.",
+    "That pocket, between Topham Street and the 101, has no curbs, sidewalks or gutters. When the city surveyed the area in 2013, it noted that residents maintain the inner streets themselves. A home like that wants more time at the doors and a little less in the formal rooms."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "The first ten feet inside each door",
+      "paras": [
+        "We treat that strip as its own room on every visit. Mats go outside to be shaken, the floor is vacuumed in two directions, and the baseboard gets a wipe because shoes scuff it. If you can only do one thing between visits, sweep there. A second mat outside the kitchen door does more good than a new vacuum."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "The list changes with the season",
+      "paras": [
+        "Kitchen, baths and floors stay the same all year. These extras move in and out."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Time of year",
+          "What shows up indoors",
+          "What we add"
+        ],
+        "rows": [
+          [
+            "January to March",
+            "Mud after rain",
+            "Entry mats, boot shelf, lower door panels"
+          ],
+          [
+            "April and May",
+            "Pollen and blossom",
+            "Window sills, screens, bedroom dusting"
+          ],
+          [
+            "June to October",
+            "Fine dry dust",
+            "Fan blades, vent covers, electronics"
+          ],
+          [
+            "November and December",
+            "Visitors",
+            "Guest bath, dining chairs, oven door"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Several generations, several clocks",
+      "paras": [
+        "A house with grandparents, teenagers and someone on a night shift has no single quiet hour. Give us a door order instead of a time: this bedroom after eleven, that bathroom only when it is free, the television room last. Tape it inside a kitchen cabinet, and change it whenever school starts or ends."
+      ]
+    },
+    {
+      "h2": "Parking off the pavement",
+      "paras": [
+        "Where the edge of the road is soil or gravel, tell us where a van can stop without sinking or blocking a neighbor's gate. In wet weeks we may ask for a spot on your concrete. A light by the gate helps too if you want an evening visit in winter."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Which visit schedule suits a home with animals?",
+      "a": "Weekly is the easier one if dogs or cats come and go all day. Hair and soil build up at the doors faster than in the bedrooms. If weekly is too much, try every two weeks and run a vacuum by the back door yourself in between."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you skip a visit when we are away?",
+      "a": "Yes. Tell us a few days ahead so the crew can be booked elsewhere. Some people keep the visit and use it for jobs that are easier in an empty house, such as beds pulled out from the wall or the inside of the pantry."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean a barn, stable or tack room?",
+      "a": "Stalls and animal waste are not part of house cleaning. A tack room or a workshop with a finished floor may be possible, so send photos. We would vacuum, dust the shelves and wipe the sink, and leave saddles, leather and feed to you."
     }
   ]
 }

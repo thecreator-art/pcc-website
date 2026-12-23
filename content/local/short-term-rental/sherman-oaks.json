@@ -1,39 +1,56 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning between rental guests in Sherman Oaks",
-  "intro": [],
+  "description": "Rental turnovers in Sherman Oaks for registered hosts: hillside homes with canyon glass and decks, one-night stays or two-week visits, linens and photos.",
+  "hero": "Canyon views sell the listing. Clean glass and an empty trash can keep the promise.",
+  "heading": "Turnovers at a House With a View",
+  "intro": [
+    "Los Angeles home-sharing rules cover Sherman Oaks, so have your registration in order before you ask for a turnover. Then tell us how long people stay. A house that takes one-night guests and a house that takes visiting grandparents for two weeks need different work, even with the same number of beds.",
+    "The view matters as well. If a photo of the window sells your listing, that window is the first thing a guest walks up to and touches."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
+      "h2": "Match the visit to the stay",
       "paras": [],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Length of stay", "What the turnover needs"],
+        "rows": [
+          ["One or two nights", "Beds, bath, bins, floors, quick kitchen check"],
+          ["Three to six nights", "All of that, plus the refrigerator and the stove top"],
+          ["A week or longer", "Oven, laundry area, under beds, and a visit halfway"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Glass on the canyon side",
+      "paras": [
+        "On Oakfield Drive, near Mulholland, the city's survey lists 17 houses from 1962 to 1966 that stand on steel supports over the slope. They are plain toward the street, with large banks of windows toward the canyon. A living room like that shows a handprint from the front door.",
+        "We clean the inside of view windows after the beds are made and the floors are vacuumed, so no lint lands on wet glass. Then we check it from the sofa, where your guest is going to sit. Send us the listing photo and we set the chairs and blinds to match."
+      ]
+    },
+    {
+      "h2": "Decks and railings",
+      "paras": [
+        "A deck over a hillside gets wine rings, ash and crumbs. We wipe the table and the rail, sweep inward, and carry everything out through the house. Nothing gets shaken or swept over the edge, since somebody's yard is below. In dry months, put a lidded metal can outside for cigarette ends, or better, a sign that says no smoking."
+      ]
+    },
+    {
+      "h2": "Bins on a steep street",
+      "paras": [
+        "Guests do not know your collection day. Leave a note with the day and the spot where carts stand, and tell us too. If the truck comes the morning after a checkout, we roll them out on our way to the car."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean in the middle of a long stay?",
+      "a": "Yes, with the guest's agreement and a set time. A midway visit covers sheets, towels, bathrooms, kitchen and trash, and personal things stay where they are. Offer it in your welcome message, so the guest picks an hour and is not surprised by a knock."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How many sets of linen should I keep?",
+      "a": "Three per bed works well for a hillside house: one on the bed, one in the wash and one on the shelf. With two you depend on the dryer finishing before three o'clock. Buy one plain white style for every room, so any sheet fits the next bed."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What should I lock away before guests arrive?",
+      "a": "Medicine, papers, jewelry, spare keys and anything you would hate to replace. Use one closet with a real lock and leave us a note that it stays shut. Garden tools, pool chemicals and barbecue fuel belong in there or in the garage as well, above all when children are coming."
     }
   ]
 }

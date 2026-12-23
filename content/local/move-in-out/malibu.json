@@ -1,39 +1,51 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO move-in and move-out cleaning in Malibu",
-  "intro": [],
+  "description": "Move-in and move-out cleaning in Malibu, with the right trash hauler for your address, a safe spot for the truck and an empty house ready for its keys.",
+  "hero": "A clean set between the moving truck and the keys, with the trash carts sorted out early.",
+  "heading": "Moving Out of Malibu, or Into It",
+  "intro": [
+    "An empty house is a short list: inside every cupboard, the oven and refrigerator, the baths, the closets, then the floors on the way out. In Malibu the harder part is what surrounds it, such as where a truck can stand and who takes what you leave behind.",
+    "About three in four households here own their home, so many of our questions are about a sale: the agent's lockbox, the buyer's walk, the day the power moves to a new name."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Your trash company depends on your address",
+      "paras": [
+        "The city is split between two services. Call yours as soon as you have a moving date and ask what it takes besides the regular carts, and how much warning it needs."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Where the house is", "Who collects"],
+        "rows": [
+          ["Eastern city limit to John Tyler, and Malibu Road", "County garbage district, through Universal Waste Systems"],
+          ["The rest of the city", "Waste Management"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Carts have hours",
+      "paras": [
+        "Carts go out no earlier than 5:30 p.m. on the day before collection and have to be back out of sight by 8 p.m. on the day. If you hand over the keys before then, ask a neighbor or your agent to bring them in. We can wipe the carts and roll them to the side yard, but we cannot wait around for the truck."
+      ]
+    },
+    {
+      "h2": "Where the moving truck should not stand",
+      "paras": [
+        "The city tells owners to keep vehicles off a septic tank and its drainfield, because the weight can harm the pipes below. A loaded moving truck is about the heaviest thing your yard may ever see. Find the tank lid and the field on your plans, mark them with cones or chairs, and show the movers and us the same line.",
+        "Once the truck has gone, open the windows and leave the house to air for an hour. We come in behind it, start at the far bedroom and finish at the front door, so the last footprints are ours."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a house that sat empty all winter?",
+      "a": "Yes. Look for damp in the closets first and tell us if you find any. We wash shelves, tracks and sills, run the taps and wipe out the refrigerator. If anything looks like mold, have a specialist look at it before we start, because cleaning is not the fix for that."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Does a furnished house take longer than an empty one?",
+      "a": "Yes, by a good margin. Every drawer that stays has to be emptied or worked around, and mattresses and sofas are vacuumed too. Send photos of each room and say what is included in the sale. We price the visit from those and not from the floor area alone."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What should I leave behind for the new owner?",
+      "a": "The gate and garage remotes, the septic plans and last inspection, the name of the trash company and its collection day, and any leftover paint with the room written on the lid. Put them in one kitchen drawer. We clean that drawer first and leave it alone afterward."
     }
   ]
 }

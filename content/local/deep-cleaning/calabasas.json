@@ -1,39 +1,79 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO deep cleaning in Calabasas",
-  "intro": [],
+  "description": "Deep cleaning in Calabasas for houses of the 1980s: original tile counters or new stone, and what water at 8 grains leaves on shower glass.",
+  "hero": "A long visit planned by which rooms are original and which have been redone.",
+  "heading": "Deep Cleaning the Houses of the Eighties",
+  "intro": [
+    "A deep clean in Calabasas often takes place in a house about forty years old. Some 3,200 of the city's 9,400 homes were built in the 1980s, more than in any other decade.",
+    "So our first question is simple: which rooms are original? A tiled counter from 1986 and a stone island from last spring need different products and a different amount of time."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Original room or new one",
+      "paras": [
+        "Walk through with this list and note which side each room falls on."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Surface",
+          "If it is original",
+          "If it was redone"
+        ],
+        "rows": [
+          [
+            "Kitchen counter",
+            "Tile, with grout lines to scrub",
+            "Stone, mild cleaner only"
+          ],
+          [
+            "Shower",
+            "Framed door and metal track",
+            "Clear panel, hinges and seals"
+          ],
+          [
+            "Bathtub",
+            "Wide tiled deck around it",
+            "Open floor behind it"
+          ],
+          [
+            "Cabinets",
+            "Raised panels that hold grease",
+            "Flat fronts that show fingerprints"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "What the water leaves behind",
+      "paras": [
+        "Las Virgenes Municipal Water District brings in all of its drinking water from outside the area. Its 2025 report puts hardness at 142 milligrams per liter on average, a little over 8 grains per gallon. That is enough to spot a faucet and to cloud a shower door that nobody dries.",
+        "If your house has a softener, look at the salt before we come. Fresh spots in a bathroom that used to stay clear can mean the tank is empty. Cleaning the glass is only half of the fix in that case."
+      ]
+    },
+    {
+      "h2": "Two days can be better than one",
+      "paras": [
+        "In a large house, one crew day covers the kitchen, the bathrooms and the rooms you use. Bedrooms, blinds, closets and the laundry room can go to a second date a week later. You get the smell of a clean kitchen first, and nobody rushes the slow jobs. Tell us if you would rather finish it all at once, and we can quote a longer visit. For the first day, clear the counters and strip any bed you want made up again."
+      ]
+    },
+    {
+      "h2": "Ovens, hoods and the desk in the kitchen",
+      "paras": [
+        "Kitchens of that decade often have a double wall oven, a hood that vents over the range and a small desk with cubbyholes. Leave the ovens empty and cold. If one has a self-cleaning cycle, do not run it the night before, since we need the racks cool enough to soak. Clear the desk and we can do the cubbies too."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "How do you clean grout on an old tile counter?",
+      "a": "With a small brush, a cleaner made for grout and several rinses. We begin with one square foot so you can see how much lighter it gets. Grout that is worn, cracked or stained through needs a tile setter, and we point those spots out to you."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean plantation shutters and tall blinds?",
+      "a": "Yes. Shutters are dusted louver by louver and wiped where hands touch them. Count the windows and tell us how high the top ones are, because a wall of shutters can take as long as a bathroom. Fabric shades get a soft vacuum brush and stay dry."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you deep clean only the kitchen and bathrooms?",
+      "a": "Yes. In many houses that is the best use of one visit. List the ovens, refrigerators and showers, since a house with two of each needs more time. Add the laundry room if you have the hours, because lint settles behind the machines and along the shelf."
     }
   ]
 }

@@ -1,39 +1,57 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO office cleaning in Studio City",
-  "intro": [],
+  "description": "Office cleaning in Studio City for storefronts, salons, therapy rooms and small production offices, before you open or after you lock up, Monday to Saturday.",
+  "hero": "For one-room shops and small offices where the front window is the first thing anyone sees.",
+  "heading": "Storefronts Cleaned Before You Open",
+  "intro": [
+    "Office cleaning in Studio City is often a storefront job: a front room, a back room, one restroom and a wide window on the sidewalk. We come after you lock up or before you open, at any hour from Monday through Saturday.",
+    "Tujunga Village sets the pattern. In 2013 the city recorded 14 low buildings from 1937 to 1954 along one block of Tujunga Avenue, between Moorpark and Woodbridge streets. They stand right at the sidewalk with large display windows and limited parking."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Start with the glass",
+      "paras": [
+        "A customer reads your window before your sign. We clean the inside of the glass, the door on both sides around the handle, and the ledge where dust and dead flies gather behind a display. If stock sits on that ledge, choose one of two ways: you clear it the night before, or we take a photo, lift each piece and set it back to match."
+      ]
     },
     {
-      "h2": "",
+      "h2": "What each kind of business asks for",
       "paras": [],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Your place", "Where the time goes"],
+        "rows": [
+          ["Hair or nail salon", "Hair under chair bases, sinks, mirrors"],
+          ["Pilates or yoga room", "Mirrors, floor, equipment frames"],
+          ["Therapist or acupuncturist", "Waiting chairs, door handles, restroom"],
+          ["Clothing or gift shop", "Display ledge, fitting room, counter"],
+          ["Production office", "Kitchenette, trash, meeting table"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "A restaurant next door changes the hour",
+      "paras": [
+        "On a block with dinner tables outside, eight in the evening is a poor time to carry a vacuum across the sidewalk. Tell us when your neighbors close and whether there is a rear door. Early morning often suits a shopping block better, because the curb is open and nobody is eating beside your entrance."
+      ]
+    },
+    {
+      "h2": "Keys, alarm and the back room",
+      "paras": [
+        "Small places run on one key and one alarm code. Put both in writing with the name of a person who answers at night. Walk the back room with us once as well. Shelves with stock, a safe, a sink full of brushes: point at what stays untouched and we write it on the list the crew carries."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean between classes or appointments?",
+      "a": "Yes, if the gap is long enough to dry a floor. An hour in the middle of the day covers a restroom, the entry and the mirrors. Leave the full floor and the back room for before opening or after the last booking, when nobody has to step around a wet patch."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How often does a small shop need cleaning?",
+      "a": "Once a week is a fair start for a shop with light foot traffic, with a second visit for the restroom and front glass if people come in all day. A salon or a fitness room needs more, since hair and sweat build up daily. Rain weeks can add a floor visit too."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a production office with work in progress?",
+      "a": "Yes. Lock up scripts, drives and contracts, and turn boards to the wall or cover them. Mark any room we should skip with a note on the door. We empty bins and clean clear surfaces only, and a desk with papers on it is left the way it was."
     }
   ]
 }

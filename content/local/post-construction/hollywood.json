@@ -1,39 +1,54 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning after construction in Hollywood",
-  "intro": [],
+  "description": "Post-construction cleaning in Hollywood for older houses with new kitchens, historic district homes with original glass, and remodels on canyon stairs.",
+  "hero": "Quick on the new tile, slow on the old glass, and careful on the stairs between them.",
+  "heading": "Cleanup for Old Houses Made New",
+  "intro": [
+    "A remodel in Hollywood often puts a new kitchen into a house from the 1920s while the original windows, doors and plaster stay. That gives the cleaning two speeds: brisk on whatever was just installed, gentle on whatever was there first.",
+    "We come in as many as three times, for rough dust, for detail and for a last touch-up. Walk us through at the start and point out which surfaces are original. After a good paint job it is not easy to see."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "If the house is in a historic district",
+      "paras": [
+        "Whitley Heights, Melrose Hill and Spaulding Square are among the city's historic preservation zones. City Planning says most exterior changes there need its approval, including painting and swapping a single pane of glass. Original windows are therefore worth protecting during the cleanup.",
+        "We photograph cracked panes and loose putty before touching them. Splashes on old glass are softened with water first, and blades stay in the box unless you and the contractor agree on them."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Surface", "Where we begin"],
+        "rows": [
+          ["Original window glass", "Water, a soft cloth and time"],
+          ["New window with stickers on", "The maker's care sheet"],
+          ["Old plaster", "Dry dusting only"],
+          ["New tile", "A haze check once it has dried"],
+          ["Oak floor that was kept", "Brush vacuum, then a barely damp pad if it is sealed"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Dust hides in the odd little doors",
+      "paras": [
+        "Houses of that age have niches a new house does not: a cupboard for the ironing board, a shelf in the hall for the telephone, a hatch to the attic, a grille in the floor. Sanding dust finds all of them. We open each one, vacuum it and wipe the frame. If a floor furnace is still in use, have it off and cold that day."
+      ]
+    },
+    {
+      "h2": "Working down a canyon stair",
+      "paras": [
+        "On hillside jobs the debris bin sits at the street and the rooms may be a floor or two away. We pack light, use small bags and clean from the lowest level up to the door. Ask your contractor to leave one working outlet on each floor and to keep the stair rail in place until we have finished."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Do I need city approval to have old windows cleaned in Whitley Heights?",
+      "a": "City Planning's guidance is about alterations such as painting, landscaping and replacing glass. Washing a window is not one of its examples. If your contractor wants to strip, sand or replace anything outside, write to the planner for your zone before work begins."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you take old paint off hinges and latches during cleanup?",
+      "a": "No, that is restoration work and belongs with your painter or a hardware specialist. We wipe the metal, clear dust from the moving parts and remove fresh specks that have not hardened. Tell us about hardware that was just refinished so we use a dry cloth on it."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How many visits does a kitchen and bath remodel need?",
+      "a": "Two is common when you are living in the house: a detail visit after the last trade, and a touch-up about a week later when the fine dust has settled. If walls came down, add a rough pass before the painter starts."
     }
   ]
 }

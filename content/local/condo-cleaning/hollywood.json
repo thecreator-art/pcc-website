@@ -1,39 +1,54 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO condo and apartment cleaning in Hollywood",
-  "intro": [],
+  "description": "Condo and apartment cleaning in Hollywood: large buildings near the boulevards, balcony grit, and what to clear before a city rental inspection.",
+  "hero": "For homes in big buildings above busy streets, whether you own the unit or rent it.",
+  "heading": "Living Above the Boulevard",
+  "intro": [
+    "In ZIP code 90028, the center of Hollywood, about 44 percent of homes are in buildings with 50 units or more. Cleaning one is a job of small rooms, hard floors and a balcony that faces traffic.",
+    "Many are open studios or one-bedrooms where the bed, the desk and the stove share one space. We treat that space as three zones and finish one before starting the next, so you can sit down somewhere while we work."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "The side that faces the street",
+      "paras": [
+        "A balcony over Sunset, Vine or Highland picks up a dark film that a dry cloth only smears. We vacuum first, then wipe the rail, the door frame and the sill with a damp cloth that gets changed often. Inside, the wall by the slider and the top of the blinds usually need the same.",
+        "If you keep the door open at night, ask for the bedroom fan and the headboard too."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "When the city inspects a rental building",
+      "paras": [
+        "The Los Angeles Housing Department looks at each multi-family rental property once every four years, and owners get 30 days' written notice before a routine visit. If you rent, or you manage units, a cleaning a few days ahead makes it easy to see everything. The inspector's list covers repairs and safety as well as sanitation, so cleaning is only part of getting ready."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Spot", "Have it like this"],
+        "rows": [
+          ["Smoke and carbon monoxide alarms", "In reach, not covered"],
+          ["Under the sinks", "Cleared, so pipes can be seen"],
+          ["Water heater closet", "Nothing stored in front"],
+          ["Windows", "Screens in, sills free of clutter"],
+          ["Bath", "Mildew wiped, fan running"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Shared floors, separate rules",
+      "paras": [
+        "Newer buildings often have a roof deck, a gym and a package room. Those are the building's to clean, and yours starts at the front door. What we do need from downstairs is a way in: a fob, a code that works on the elevator, and the floor number. If guests have to be walked up, plan to meet us in the lobby for the first visit."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Does the four year inspection apply to a condo I own and live in?",
+      "a": "The program is written for multi-family rental property, so a home you own and live in is not its target. If you rent your condo out, ask the Housing Department how your unit is listed. It takes questions through its website."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How do you clean a studio with the bed in the main room?",
+      "a": "We strip or cover the bed first, then dust from the top down and do the kitchen while that settles. The floor comes last, starting at the window. Leave clean sheets on a chair if you want the bed made again before we go."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a unit on a noisy street at night?",
+      "a": "Yes, but ask your building about quiet hours, because the noise that bothers neighbors is ours and not the street's. Early evening usually suits people on both sides of the wall. We can do the vacuuming before eight and finish with the kitchen and bath."
     }
   ]
 }

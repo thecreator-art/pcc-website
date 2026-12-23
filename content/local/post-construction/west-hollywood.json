@@ -1,39 +1,52 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning after construction in West Hollywood",
-  "intro": [],
+  "description": "Post-construction cleaning in West Hollywood, planned around the city's 8 to 7 weekday building hours and its indoors-only Saturdays, for condos and houses.",
+  "hero": "Dust out of the closets, film off the glass, and dates that respect the city's building hours.",
+  "heading": "After the Remodel, Inside City Hours",
+  "intro": [
+    "A remodel in West Hollywood tends to have a neighbor on the other side of a wall or a driveway. Cleaning up after one comes down to three things: fine dust, a short path to the street, and the city's clock.",
+    "We use up to three visits. The rough pass takes scraps and heavy dust. The detail visit covers each cabinet, fixture and pane. The touch-up picks up whatever the last trades leave behind."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "What the city allows on which day",
+      "paras": [
+        "West Hollywood sets its own building hours, separate from those of Los Angeles across the street. The city counts repair, maintenance and demolition as construction when the job needs a building permit. Ask your contractor whether final cleaning falls under yours.",
+        "On Saturdays, indoors has a strict meaning: a roof, walls, and all doors and windows in place and closed. A room still waiting for its slider does not count. Work outside these hours takes an extended-hours permit, and the city wants that application at least three business days ahead."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Day", "City building hours", "What suits it"],
+        "rows": [
+          ["Monday to Friday", "8 a.m. to 7 p.m.", "Rough pass, bags carried to the bin"],
+          ["Saturday", "8 a.m. to 7 p.m., indoors only", "Detail visit with everything shut"],
+          ["Sunday, holidays", "None", "No visit"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "A condo remodel has a hallway too",
+      "paras": [
+        "Neighbors notice the corridor long before they see your new kitchen. Tell us who laid the floor covering out there, which elevator the trades have been using and where bags may go. We begin in the back bedroom and come forward, and the strip of hall outside your door can be the last thing we vacuum."
+      ]
+    },
+    {
+      "h2": "At a small house, count the vans",
+      "paras": [
+        "On a compact lot the debris bin, the painter and our crew can all want the same driveway. Send us the date the bin leaves. If the side yard is too narrow for equipment, everything comes through the front door, so keep the paper on the floors until we start the detail visit. Dust lands on porches and outside sills as well. Say so if you want those wiped."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can construction cleaning be done on a Saturday in West Hollywood?",
+      "a": "Yes, when it is fully indoors with doors and windows closed. That is how the city describes Saturday construction, from 8 a.m. to 7 p.m. Cleaning that is not part of permitted work may be treated differently, so check with your contractor or City Hall if you are unsure."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How do I know my condo is ready for the detail visit?",
+      "a": "The paint is dry, the counters are in and the water runs. Walk through and look for sanding still to be done, because that puts dust back in the air. One trade returning for an hour is fine. We place the touch-up after them."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What happens to leftover tile and paint?",
+      "a": "We stack it where you point. Keep a few tiles, the grout name and the paint colors for later repairs. Rubble and wet paint go with your contractor's hauler. We bag light waste such as tape, film and packaging, and put it where the building allows."
     }
   ]
 }

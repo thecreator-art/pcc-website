@@ -1,39 +1,74 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO condo and apartment cleaning in Venice",
-  "intro": [],
+  "description": "Condo and apartment cleaning in Venice for bungalow courts, duplexes and small buildings where the path, the gate and the stairs are shared.",
+  "hero": "For courts, duplexes and small buildings where your front door faces a neighbor's.",
+  "heading": "Bungalow Courts and Small Buildings",
+  "intro": [
+    "Apartment cleaning in Venice mostly means small buildings. In ZIP code 90291 about 5,300 homes are in buildings of two to nine units, against roughly 4,100 in anything larger.",
+    "The rooms are small too, and they do several jobs. A living room holds the desk, the bike and the guest bed. We clean around how you use the place, so tell us what a normal Tuesday looks like in there."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Homes around a garden path",
+      "paras": [
+        "City surveyors listed a number of bungalow courts here from the 1920s. One, at 654 California Avenue, was built in 1922 as six separate bungalows around a planted court, with garages at the back. In a court the front doors look at each other and sound carries.",
+        "We bring everything inside before we start, keep the door shut for the vacuum and take trash out by the rear. If your windows open onto the path, we wipe the sills from within and leave the plants as they are."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Three rooms, and what to clear",
+      "paras": [
+        "Ten minutes from you the evening before is worth more than an extra person on the day."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Room",
+          "You clear",
+          "We clean"
+        ],
+        "rows": [
+          [
+            "Narrow kitchen",
+            "Dish rack and counter",
+            "Hood, range front, sink, floor"
+          ],
+          [
+            "Bath with no window",
+            "Shelf and hamper",
+            "Tile, fan cover, mirror, door"
+          ],
+          [
+            "Main room of a studio",
+            "Bed and desk",
+            "Floor edges, sills, lamp tops"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Condos on two or three levels",
+      "paras": [
+        "Newer condos in Venice can be tall and thin, with bedrooms below and the kitchen on top. We go down through the unit, not up, and do the stairs last. The inside glass, the frames and the deck door track are part of the visit. If the roof deck is shared by the building, ask who looks after it before you add it to the list."
+      ]
+    },
+    {
+      "h2": "Duplexes and the wall in the middle",
+      "paras": [
+        "With one other household, there is no manager and there are no posted rules. A text to them the day before does the job. Tell us whose hose, whose bin and whose step it is, and we keep to your side of all three."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Do I have to tell my landlord that a cleaner is coming?",
+      "a": "Read your lease for a line on visitors or vendors. If the building shares one gate code, the owner may not want it passed on. Meet us at the gate the first time, and ask for a separate code if you plan on repeat visits."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can two neighbors book the same morning?",
+      "a": "Yes, and it saves carrying the gear in twice. Each home gets its own list and its own quote. Agree on who goes first, and leave the second door reachable by phone in case the first unit is finished early."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "My studio is tiny. What takes the time?",
+      "a": "The kitchen and the bath, which are as dirty as those in a bigger home. Floors go quickly. Anything under the bed or stacked on the refrigerator adds minutes, so decide beforehand if we should move it or clean around it."
     }
   ]
 }

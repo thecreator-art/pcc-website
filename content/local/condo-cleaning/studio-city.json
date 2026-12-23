@@ -1,39 +1,65 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO condo and apartment cleaning in Studio City",
-  "intro": [],
+  "description": "Condo cleaning in Studio City for mid-size buildings with a gate code and no front desk, with notes on access, traffic dust and shared laundry rooms.",
+  "hero": "No concierge, one elevator and a call box: here is what to send us before the first visit.",
+  "heading": "Condos With a Call Box and No Front Desk",
+  "intro": [
+    "Cleaning a condo or apartment in Studio City usually starts at a call box. In ZIP code 91604, about 5,100 of 16,100 homes are in buildings of 10 to 49 units, by Census figures. That is big enough for a gate and a garage, and often too small for anyone at a desk.",
+    "So the instructions come from you. Get them right once and every later visit is simple."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Your unit, in five lines",
+      "paras": [
+        "Copy this into your request and fill it in."
+      ],
+      "list": [
+        "Name or number to press on the call box, and who answers",
+        "Which gate or side door locks after dark",
+        "A guest space number, or the nearest legal street parking",
+        "Floor, and whether the elevator needs a fob",
+        "Where trash and recycling go, and which key opens that room"
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "What the window faces decides the dust",
+      "paras": [
+        "Two units on one floor can get dirty in different ways. Slide a window open and look in the track. What you find there tells us how much time the glass and sills need."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Your window faces", "What gathers", "What we add"],
+        "rows": [
+          ["Ventura Boulevard or the 101", "Fine dark dust", "Sills and tracks each visit"],
+          ["The courtyard or pool", "Water spots, leaves", "Slider glass and the threshold"],
+          ["Trees or the hillside", "Pollen and webs", "Screens brushed from inside"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Shared laundry, shared walls",
+      "paras": [
+        "If the washers are down the hall, tell us whether you want linens done during the visit. We would need the card or app, and a dryer that is free at that hour. Many people leave folded clean sheets on the bed for us to put on, which is quicker.",
+        "The vacuum is the loudest thing we bring. Name the neighbor who works nights or has a baby and we run it in the middle of the visit, away from that wall. The rest of the work is close to silent."
+      ]
+    },
+    {
+      "h2": "Ask the manager one question",
+      "paras": [
+        "Before we come, ask the building manager or the board what insurance paperwork they want from a cleaning company, and who receives it. Some want nothing for work inside a unit. Better to hear that by email than at the gate."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Our elevator is out of order. Can you still come?",
+      "a": "Yes in most cases. Tell us the floor and how many flights there are, so the crew can pack lighter and plan the trips. If the repair has a date and your visit can wait a day or two, moving it is often the easier choice for everyone."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean my storage locker or parking space?",
+      "a": "Ask for it in the quote, because a normal visit covers the unit only. Lockers need to be opened and mostly emptied by you. For the parking space, check the building's rules first. Some do not allow water or soap on the garage floor."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean my condo before a new tenant sees it?",
+      "a": "Yes, and an occupied unit can be made ready for showings too. We focus on what a visitor opens or stands in: kitchen, bathroom, closets and the balcony door. Give the current tenant proper notice of the visit and tell us which of their things to leave alone."
     }
   ]
 }

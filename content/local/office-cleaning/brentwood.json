@@ -1,39 +1,52 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO office cleaning in Brentwood",
-  "intro": [],
+  "description": "Office cleaning in Brentwood for suites on Wilshire, practices and studios on San Vicente and small shops in the village, done after the last person leaves.",
+  "hero": "Evening and early visits for medical suites, small firms and shops from Wilshire to Sunset.",
+  "heading": "After Hours on Wilshire, San Vicente and Barrington",
+  "intro": [
+    "Where your office is in Brentwood decides how the night goes. A suite in a Wilshire building has a loading area, a guard and an elevator. A second-floor practice on San Vicente may have one staircase and a door straight onto the sidewalk.",
+    "We come at any hour from Monday through Saturday, in the evening or before you open. Tell us the address first and the square footage second."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Three business districts, three ways in",
+      "paras": [
+        "The Wilshire side is all commercial, and most of its buildings date from the later 20th century. The oldest shops on San Vicente, by Gorham Avenue, were built in 1928 right at the sidewalk with no parking of their own. Brentwood Village sits around two small parking lots off Barrington, with a walking lane behind."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["District", "Settle this before the first night"],
+        "rows": [
+          ["Wilshire", "After-hours badge, freight elevator, garage closing time"],
+          ["San Vicente", "Where to unload, which stair, who sets the alarm"],
+          ["Brentwood Village", "Lot rules after dark, shared trash area, back door key"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Shops around a courtyard",
+      "paras": [
+        "The Country Mart on 26th Street opened in 1948, with its stores set around two open courtyards. A shop that opens onto a yard like that picks up grit and food crumbs from the tables outside. For places of this kind we plan on the door mat, the glass, the lower shelves and the fitting room mirror each visit, and leave stock where it is."
+      ]
+    },
+    {
+      "h2": "Therapists, dentists and small firms",
+      "paras": [
+        "Waiting rooms show wear before anything else does: chair arms, the magazine table, the water cooler, the light switch by the door. We give those a line of their own. In treatment rooms, your staff handles instruments, medical waste and anything with a patient's name on it. We take the floor, the sink, the door handles and the empty counters.",
+        "If sessions run into the evening, give us the hour the last one ends and add fifteen minutes, so nobody meets a vacuum in the corridor."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a therapy office between evening sessions?",
+      "a": "It is better to come after the last one. A vacuum carries through a thin wall, and clients should not meet a crew in the waiting room. We can start late or come before the first morning session, any day from Monday through Saturday."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Is twice a week enough for a small practice?",
+      "a": "For a few rooms and one restroom, often yes. Choose the evenings after your busiest days. If the restroom is shared with other suites, find out who already cleans it, since the building may cover that along with the hallway and stairs."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What does our building manager need from you?",
+      "a": "Usually a contact name, the evenings we are coming and the car's plate for the garage. Some managers want insurance paperwork as well. Ask for their vendor form when you request the quote and forward it to us, so access is ready by the first evening."
     }
   ]
 }

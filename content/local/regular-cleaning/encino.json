@@ -1,39 +1,84 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO recurring house cleaning in Encino",
-  "intro": [],
+  "description": "Weekly or two-week house cleaning in Encino for large family homes, with a room rotation, gate and dog notes, and pool rooms added in summer.",
+  "hero": "Repeat visits for big houses, with a rotation so the far bedrooms get their turn too.",
+  "heading": "Keeping Up With a Large Encino House",
+  "intro": [
+    "In a large Encino house the question is seldom whether to have regular cleaning. It is how to share the hours among rooms people use daily and rooms nobody has entered since Thanksgiving.",
+    "The land explains the size. When the Amestoy ranch became Encino Acres, between Balboa and White Oak, lots ran from 2 to 20 acres. They were cut up later, and some of the first houses still sit in the middle of a block, behind their newer neighbors."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "From the gate to the kitchen door",
+      "paras": [
+        "A house set back like that needs arrival notes as well as a room list. Send these before the first visit, and again if one of them changes."
+      ],
+      "list": [
+        "The gate code, and who to call if the motor sticks",
+        "Which side of the drive leaves the garage clear",
+        "The door to use, and the one the dog waits behind",
+        "The hour the sprinklers run along the path"
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "A rotation in place of one long list",
+      "paras": [
+        "Every visit covers the kitchen, the bathrooms in use and the floors between them. The rest takes turns, so nothing waits longer than a month on a two-week plan."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Area",
+          "First visit",
+          "Next visit"
+        ],
+        "rows": [
+          [
+            "Bedroom wing",
+            "Beds, dusting, floors",
+            "Floors only"
+          ],
+          [
+            "Living and dining rooms",
+            "Quick dust",
+            "Full dust, sofas vacuumed"
+          ],
+          [
+            "Home office",
+            "Bins and floor",
+            "Shelves and window sill"
+          ],
+          [
+            "Laundry and back hall",
+            "Floor",
+            "Machine tops, sink, cabinet doors"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Rooms outside the house",
+      "paras": [
+        "A pool bath, a gym over the garage or a guest suite can be on the list all year or only for a season. In July a pool bath gets wet feet, sunscreen and towels every day. In January it needs a look once a month. Tell us when the pool opens and closes for your family, and the time moves with it."
+      ]
+    },
+    {
+      "h2": "After the garden crew",
+      "paras": [
+        "Clippings and blown leaves land on the patio and then on your floor. Give us the day after your gardener comes, or at least the afternoon. Patio doors, their tracks and the mat inside are quicker to clean once the blowers have stopped."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Is every two weeks enough for a five bedroom house?",
+      "a": "It can be, if two or three of the bedrooms are empty most of the time. Children at home, a big dog or a lot of cooking usually point to weekly visits. Start with two weeks, look at the kitchen floor on day ten, and decide from there."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you work around our nanny or housekeeper?",
+      "a": "Yes. Give each person a written share. Your housekeeper may do laundry, dishes and beds during the week, and we can take showers, floors, high dusting and the stove. One phone number for both sides helps when a room is off limits that day."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What should we do with the dogs on cleaning day?",
+      "a": "Put them where they are calm, with water and a closed door or gate, and tell us which room that is. A vacuum worries many dogs. If yours sheds, ask for the sofa and the stairs or rugs they like best to be on every visit."
     }
   ]
 }

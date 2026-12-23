@@ -1,39 +1,55 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO deep cleaning in West Hollywood",
-  "intro": [],
+  "description": "Deep cleaning in West Hollywood for prewar apartments with plaster arches and small tile, and for homes on either of the city's two water suppliers.",
+  "hero": "Slow handwork for arches, ledges, small tile and the film that builds up in a compact kitchen.",
+  "heading": "Arches, Small Tile and Two Kinds of Water",
+  "intro": [
+    "A deep clean in West Hollywood is often a single apartment, and the older the building, the more of the day goes into trim and tile. About 4,450 homes here date from 1939 or earlier, roughly one in six.",
+    "Many of the grander ones stand between Sunset Boulevard and Fountain Avenue, from Sweetzer to Fairfax. The city's own history of its apartments describes Spanish, French chateau and Art Deco designs there. Curved plaster and carved ledges look wonderful and hold dust all year."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Where the hours go in a prewar apartment",
+      "paras": [
+        "We work with soft brushes and barely damp cloths before anything wetter. If paint is chipping, show us the spot and we leave it alone."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Detail", "What we do"],
+        "rows": [
+          ["Arches and ledges", "Brushed from the top, then wiped once"],
+          ["Small floor tile", "Grout lines scrubbed by hand"],
+          ["Cast iron tub", "Cream cleaner and a soft pad"],
+          ["Steel casements", "Hinges, latches and the lower channel"],
+          ["Wall heater", "Grille vacuumed once it is off and cool"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Check whose name is on the water bill",
+      "paras": [
+        "This small city has two suppliers. By the city's account, the Los Angeles Department of Water and Power serves most of it, and Beverly Hills serves certain areas on the west side. Going by what each one publishes, the Beverly Hills supply is the harder of the two.",
+        "It shows on shower doors, black faucets and the inside of a kettle. Tell us which bill you get. On the harder side we give the bathroom a bigger share of the day and dry each pane before judging it."
+      ]
+    },
+    {
+      "h2": "Give the crew one empty closet",
+      "paras": [
+        "A one-bedroom fills up quickly once a vacuum, a ladder and buckets are inside. Clear the tub, the kitchen counter and the floor of one closet the evening before. We park things there while we go from room to room. Take the magnets off the refrigerator, move plants from the sills, and put away anything you would not want a stranger to lift.",
+        "In an open kitchen, tell us about the shelves over the stove. Glasses kept there usually need washing, and that is quick work if the sink is free."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "How can I tell which water supplier my apartment has?",
+      "a": "Look at the name on the water bill. If water is part of your rent, ask the manager, who pays it. The answer matters for a deep clean because it hints at how much mineral film to expect on glass and chrome, and which product we bring in first."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can I stay home during a deep clean?",
+      "a": "Yes. In a small apartment it helps to pick one room and stay there until it is that room's turn. We can finish the bedroom first and move you over. A dog or cat is calmer behind a closed door or at a friend's place."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean inside original built-in cabinets?",
+      "a": "Yes, when they are empty. Old drawers can be stiff or lined with paper that has been there for decades, so tell us whether to lift it or leave it. We use a cloth that is only just damp on raw wood and let the doors stand open to dry."
     }
   ]
 }

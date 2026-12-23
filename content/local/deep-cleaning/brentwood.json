@@ -1,39 +1,55 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO deep cleaning in Brentwood",
-  "intro": [],
+  "description": "Deep cleaning in Brentwood for the small 1930s houses of Brentwood Glen and larger homes north of Sunset: old windows, tight corners and high ledges.",
+  "hero": "One long visit for the sills, corners and high ledges that a weekly routine never gets to.",
+  "heading": "Old Sills in the Glen, High Ledges Up the Hill",
+  "intro": [
+    "A deep clean in Brentwood depends on which side of Sunset you live. Down in Brentwood Glen the rooms are small, the trim is old and most of the work is close up. In the bigger houses to the north, the time goes into reaching things.",
+    "Tell us which one is yours, plus the number of bathrooms and whether anyone is home during the day. We bring different tools for each."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Brentwood Glen, beside the 405",
+      "paras": [
+        "Most houses in the Glen went up between 1935 and 1942, set closer together than in other parts of the neighborhood. The freeway was built along its edge between 1954 and 1960. On a visit there we start with the sills and tracks that face it.",
+        "Original wood windows have narrow ledges, cords and old putty. They get a dry brush first and a wrung-out cloth after. If a sash is painted shut or a pane is loose, mark it with tape and we leave it where it is."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Small rooms call for hand tools",
+      "paras": [
+        "A mop head is too wide for a 1930s bathroom. This is where the time goes in a house that size."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Spot", "What we use"],
+        "rows": [
+          ["Small floor tile and old grout", "Hand brush, then a towel to lift the water"],
+          ["Gap beside a built-in tub", "Narrow brush and a crevice nozzle"],
+          ["Glass or painted door knobs", "Cloth wrapped around the plate, no spray"],
+          ["Floor grilles", "Lifted out, washed and dried, if the screws turn"],
+          ["Telephone nook or built-in shelf", "Emptied by you, wiped by us"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Taller houses north of Sunset",
+      "paras": [
+        "Here the list changes to stair rails, beams, the tops of wardrobes and the ledge above the front door that nobody has seen since the lights were hung. Tell us the highest thing you want dusted and what stands under it. A piano or a glass table has to move before a ladder can go up.",
+        "A large house can be split over two days, sleeping rooms on the first and the rest on the second. Any two days from Monday through Saturday work. That way you still have a kitchen to cook in on the first evening."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "How long does a deep clean take in an older house?",
+      "a": "It depends on the bathrooms, the shelves and how long it has been since the last one. Send photos of the oven, the main shower and one window track. Those three say more than square footage, and we can give you a realistic length for the visit from them."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do I have to empty the cabinets?",
+      "a": "Only the ones you want cleaned inside. Set the dishes on the dining table the night before and leave a note on each door you emptied. We wipe the outside of all the others. Medicine cabinets and desk drawers stay shut unless you ask for them."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What helps with dust on the freeway side of the house?",
+      "a": "Keep the windows on that side shut at busy hours, and run a vacuum nozzle along the tracks every couple of weeks. Wash or replace the filter in your heating system on its schedule. When we come, ask us to begin with those rooms and move away from them."
     }
   ]
 }

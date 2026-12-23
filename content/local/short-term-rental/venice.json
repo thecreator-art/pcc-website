@@ -1,39 +1,78 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning between rental guests in Venice",
-  "intro": [],
+  "description": "Short-term rental cleaning in Venice near the beach: sand, wet towels, laundry and a ready door for guests who arrive on foot, by 3 p.m.",
+  "hero": "Beds, baths, towels and sand, handled between an 11 a.m. checkout and a 3 p.m. arrival.",
+  "heading": "Turnovers a Few Blocks From the Sand",
+  "intro": [
+    "Venice is part of Los Angeles, so the city's home-sharing rules apply here. What sets a Venice turnover apart is the beach: grit in the shower, wet towels on the rail and guests who walk the last stretch with their bags.",
+    "Four hours covers it when the linens are planned. A second set for each bed and a stack of beach towels in a closed cabinet let us make up the rooms while the first load is still turning."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "How the four hours run",
+      "paras": [
+        "This is the order for a two-bedroom place. Tell us what you would move."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Time",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "11 a.m.",
+            "Windows open, beds stripped, first wash on"
+          ],
+          [
+            "Noon",
+            "Kitchen, refrigerator, coffee corner"
+          ],
+          [
+            "1 p.m.",
+            "Baths, then the shower drain cover"
+          ],
+          [
+            "2 p.m.",
+            "Beds, towels, last pass on the floors"
+          ],
+          [
+            "Before 3 p.m.",
+            "Photos and a message to you"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Sand has an order of its own",
+      "paras": [
+        "Rugs are shaken outside, floors are vacuumed before anything gets wet, and the strip beside each bed is done a second time at the end. Leave a basket near the back door for boards, chairs and a dark set of towels. It keeps your white ones for the bath, and guests understand it without a sign."
+      ]
+    },
+    {
+      "h2": "Arriving at a door no car can reach",
+      "paras": [
+        "If your listing is on a walk street, a driver who follows the map stops at a footpath. Put the name of the alley in your message, with a photo of the gate. We can send you a fresh one after the clean, with the porch light on and the key box in the frame.",
+        "Guests also ask where to leave a car. The county beach lots at Rose Avenue, Venice Boulevard and Washington Boulevard are open from 6 a.m. to 10 p.m., which suits a beach day and not an overnight stay. Say that in the house notes if you have no garage."
+      ]
+    },
+    {
+      "h2": "Which days we can do",
+      "paras": [
+        "Monday through Saturday. When a stay ends on a Sunday, we clean on Monday, so leave that night open or let the weekend run one day longer."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "How many towels should a beach rental have?",
+      "a": "Two bath towels and one beach towel for each guest, plus a full spare set, is a sensible start. Sandy towels need a good shake and a longer wash. With a spare set in the cabinet, the bathroom is ready before the dryer is finished."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What happens to things guests leave behind?",
+      "a": "We photograph them, put them in one place you have picked and send you a message. Boards, coolers and half a bag of charcoal are common near a beach. Tell us what to keep, what to throw out and how long to hold the rest."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can guests drop their bags before the clean is done?",
+      "a": "If you tell us in advance, yes. A garage, a shed or one closet works, because nobody has to cross a wet floor. Give them an hour after noon, and remind them that the rooms are ready at three."
     }
   ]
 }

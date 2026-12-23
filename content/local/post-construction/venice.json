@@ -1,39 +1,73 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning after construction in Venice",
-  "intro": [],
+  "description": "Post-construction cleaning in Venice for tall new houses on small lots and cottage additions, worked from the roof deck down to the garage.",
+  "hero": "From the roof deck to the garage slab, on lots where the only way in is the alley.",
+  "heading": "After the Build on a Narrow Venice Lot",
+  "intro": [
+    "New houses in Venice go up because they cannot go out. In the walk street blocks most parcels are smaller than a tenth of an acre, so the rooms are stacked over two or three floors and the last flight may end at a roof deck.",
+    "Cleaning follows the same line. An open stairwell carries dust to each level, so we finish the top floor, close it off and work down."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "One floor at a time",
+      "paras": [
+        "Walk the house from the top with your contractor and tick these off before the detail visit."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Level",
+          "What we clear there"
+        ],
+        "rows": [
+          [
+            "Roof deck",
+            "Screws and sealant tubes, grit around the drain cover"
+          ],
+          [
+            "Top floor",
+            "Vents, skylight ledges, closet shelves"
+          ],
+          [
+            "Middle floor",
+            "Inside kitchen cabinets, film on appliances, glass rail"
+          ],
+          [
+            "Ground floor and garage",
+            "Stair dust, tile haze, sawdust on the slab"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Everything arrives by the alley",
+      "paras": [
+        "On a walk street, only emergency vehicles may drive in, and city planning rules send garages and driveways to the alley side. The lumber truck, the bin and our van all need the same few yards. Ask your contractor which morning the alley is free. A rough visit goes best once the drywall crew has packed up and before the cabinets are delivered."
+      ]
+    },
+    {
+      "h2": "High windows under a 28 foot limit",
+      "paras": [
+        "The city's Venice plan caps houses that face a walk street at 28 feet. Rooms at the top sit close under the roof, and a skylight or stair window can end up where a ladder has no flat floor to stand on. Show us those on the first walk. We also need the glass maker's care sheet, because coated panes have their own instructions for removing paint and label glue."
+      ]
+    },
+    {
+      "h2": "Old front rooms, new back half",
+      "paras": [
+        "Some owners keep the cottage at the front and build behind it. Ask for plastic over the opening until the sanding is done. On the detail visit we vacuum the gaps between the old floorboards, the tops of the door casings and the window seats before a damp cloth goes near them. New rooms and old ones are cleaned with separate cloths, so drywall dust stays on its own side."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Where do you park for a job on a walk street?",
+      "a": "On the alley side if there is a space, or on the nearest street where parking is legal, and we carry the equipment in. Send the garage code or the gate key ahead of time. If a construction fence is still up, ask the contractor who has the lock."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How soon before moving in should the last visit be?",
+      "a": "A day or two. In a narrow house the movers fill each room quickly, and baseboards and closet floors are out of reach after that. If the furniture date slips, move the touch-up with it instead of leaving a clean house open to more trades."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a new roof deck?",
+      "a": "Yes, once the railing and the stairs are finished. We sweep up, wipe the rail and pick screws and sawdust out of the drain cover. We work from a bucket up there, so dirty water does not run down the new siding or into the alley."
     }
   ]
 }

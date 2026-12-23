@@ -1,39 +1,73 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO condo and apartment cleaning in Calabasas",
-  "intro": [],
+  "description": "Condo and town house cleaning in Calabasas: stairs instead of elevators, homes by the lake, shared halls, and what to do about smoke from a past owner.",
+  "hero": "For town houses near the lake and flats in small buildings, one floor at a time.",
+  "heading": "Town Houses, Small Buildings and Many Stairs",
+  "intro": [
+    "Condo cleaning in Calabasas usually means stairs. By Census estimates the city has about 1,500 homes in buildings of 5 to 19 units, and only some 640 in anything larger. Another 900 or so are attached houses with a wall in common.",
+    "That changes the visit. There is seldom a front desk or a freight elevator. There is a numbered parking space, a path between buildings and a flight of steps with a vacuum in one hand."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Around the lake",
+      "paras": [
+        "The condominiums and town houses by the 21 acre lake in Calabasas Park date from 1974 onward and were drawn in a Spanish Colonial Revival style. Homes of that type often have narrow stairs, a small patio and deep window ledges. We dust ledges before glass, use a brush on rough plaster, and vacuum each stair from the top down. Tell us if your association limits where a work van can stop."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "One level at a time",
+      "paras": [
+        "A town house goes faster when each floor is finished before the next."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Level",
+          "What we do there",
+          "What helps us"
+        ],
+        "rows": [
+          [
+            "Top",
+            "Bedrooms, baths, then the stairs down",
+            "Laundry off the floor"
+          ],
+          [
+            "Middle",
+            "Kitchen, living room, balcony door",
+            "Counters clear"
+          ],
+          [
+            "Ground",
+            "Entry, half bath, door to the garage",
+            "A parking space we can use"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "If the last owner smoked",
+      "paras": [
+        "The city's smoking ordinance covers shared halls, laundry rooms and pool areas. Inside a condo the choice is left to the owner or the association. If someone smoked in yours before you bought it, mention it. The film settles on cabinet tops, door frames, blinds and the inside of windows, and it calls for a cleaner that cuts grease. Soft things, such as carpet and drapes, may need a specialist. We can tell you after the first visit what changed and what did not."
+      ]
+    },
+    {
+      "h2": "A second set of hands on the landing",
+      "paras": [
+        "Neighbors share the landing, so we keep hoses and buckets inside your door and carry trash straight down. If the bins are across the property, send a photo of the enclosure and the code for it."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean the outside landing and stairs?",
+      "a": "We sweep the area right at your door if you ask. Shared stairs and paths normally belong to the association and its own vendor. When the landing stays dirty, a note to the manager works better than paying twice for the same few steps."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Is there a best day for a condo with little parking?",
+      "a": "A weekday morning, once the neighbors have left for work. Tell us which spaces are for guests and how long a van may stay there. If you can move your own car for the visit, your space is the closest one and saves several trips with equipment."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean only two floors of a town house?",
+      "a": "Yes. Some owners skip the ground level because it is mostly garage, or the top floor when children are away. Tell us which levels to do and whether the stairs between them are included. We can add the skipped floor every second or third visit."
     }
   ]
 }

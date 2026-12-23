@@ -1,39 +1,75 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO move-in and move-out cleaning in Brentwood",
-  "intro": [],
+  "description": "Move-out and move-in cleaning in Brentwood for apartments near Wilshire and houses with garages and guest rooms set apart, timed around keys and photos.",
+  "hero": "Empty rooms, bare shelves and the garage out back, cleaned between one set of keys and the next.",
+  "heading": "Cleaning an Empty Home South or North of San Vicente",
+  "intro": [
+    "There are two kinds of move in Brentwood. One is a renter leaving an apartment, with a walk-through at the end of the week. The other is a family selling or buying a house, with an agent, a photographer and a closing date. We clean for both, and the lists have little in common.",
+    "Close to half of the households in the 90049 ZIP code rent, about 47 percent by Census estimate. So let's take the apartments first."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Leaving an apartment",
+      "paras": [
+        "The apartment buildings are mostly between San Vicente and Wilshire and along Barrington. In a unit there, the kitchen and bath get most of our time, then blinds, closet rails and the marks where a bed frame met the wall. Check your lease for the things people forget: a storage cage, a parking stall with an oil spot, a balcony, the mailbox key.",
+        "If you kept photos from the day you moved in, send them. They show what the place looked like then, which is a better guide than anyone's memory. Mention nail holes and paint touch-ups too, so the patching happens before we clean and not after."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Handing over a house",
+      "paras": [
+        "In Brentwood Park, houses from the 1920s through the 1950s stand beside much larger ones built since the 1980s, and the garages are set apart from the house. Read what your agreement says about those outbuildings, then walk the lot with us or send photos of each one."
+      ],
+      "list": [
+        "Garage: shelves, floor, the inside of the door",
+        "Guest room or office over it, with its bathroom",
+        "Pool bath and changing room",
+        "Laundry room, including behind the machines if they are leaving",
+        "Side yard cupboards and the meter closet"
+      ]
+    },
+    {
+      "h2": "Which day to give us",
+      "paras": [
+        "The right day depends on who sees the rooms next."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Who comes next",
+          "Best time for us"
+        ],
+        "rows": [
+          [
+            "Listing photographer",
+            "The day before, after any staging is in"
+          ],
+          [
+            "Building manager",
+            "Same day, once the last box is out"
+          ],
+          [
+            "Buyer's final walk",
+            "After repairs, one day ahead"
+          ],
+          [
+            "Your own movers",
+            "Two days ahead, so shelves and floors dry"
+          ]
+        ]
       }
-    },
-    {
-      "h2": "",
-      "paras": []
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean around staging furniture?",
+      "a": "Yes. We dust and vacuum around it and leave each piece where the stager put it. Ask the staging company if its rugs or sofas have rules about products. Bathrooms, kitchen and glass matter most in photographs, so we do those last, while the light is good for checking."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "The house I bought has been repainted. Is it ready to move into?",
+      "a": "Not quite. Painters leave a fine dust on closet shelves, door tops and vent covers, and tape glue on hardware. Ask them when the paint can be wiped, then book us for the day after. Shelves and drawers come first, so your boxes have somewhere to go."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What if the tenant before me left the place dirty?",
+      "a": "Photograph it before anything is touched and send the pictures to your landlord. Once that is settled, we can clean ahead of your furniture. Tell us about smells, pets or grease in particular. They change which rooms we begin with and how long we plan to stay."
     }
   ]
 }

@@ -1,39 +1,59 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning between rental guests in Hollywood",
-  "intro": [],
+  "description": "Short-term rental turnovers in Hollywood for registered hosts: Bowl night street closures, late guests, makeup on towels and the 11 to 3 window.",
+  "hero": "Turnovers finished before check-in, and before the traffic for tonight's show.",
+  "heading": "Turnovers Before the Evening Show",
+  "intro": [
+    "The city's home-sharing rules apply here, so this page is for hosts who are registered under them. Hollywood guests come for a concert, a premiere or a photo of the Sign. They get in late, sleep late and leave in a hurry.",
+    "That puts pressure on the hours in the middle of the day. With checkout at 11 a.m. and arrival at 3 p.m., the crew starts with beds and laundry, then does the bath, the kitchen and the floors."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Plan around the Hollywood Bowl",
+      "paras": [
+        "The Bowl's 2027 season opens on June 5. The venue says streets may be closed at Milner and Camrose on its busier nights. If your place is on the hill nearby, both your cleaner and your next guest have to be in before that."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Time on a busy Bowl day", "What happens"],
+        "rows": [
+          ["11 a.m.", "Guests leave, the crew comes in"],
+          ["3 p.m.", "Next guests can arrive while roads are open"],
+          ["About two hours before the show", "Closures may begin"],
+          ["About one hour after the show", "Closures end"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "What a night out leaves behind",
+      "paras": [
+        "Expect makeup on the pillowcases, glitter in the bath mat and takeout boxes on the balcony. A stack of dark washcloths next to the sink saves many white towels. We treat what we can before the wash and set aside the pieces that did not come clean, with a photo for you.",
+        "Glitter gets its own step. We lift it with a damp cloth before vacuuming, and we check the shower drain."
+      ]
+    },
+    {
+      "h2": "Small notes that prevent a midnight call",
+      "paras": [
+        "Guests who arrive in the dark need the light switch, the lock code and the place to put trash. Leave a card with those three things by the door and we check at each turnover that it is still there. In a bungalow court, add the cottage number and ask people to keep their voices down on the shared path. The neighbors' windows are a few steps away."
+      ]
+    },
+    {
+      "h2": "A restock shelf that can be counted",
+      "paras": [
+        "Keep coffee, paper, soap and trash bags on one shelf with a written number beside each. We fill the apartment from it and tell you what fell under the number. Before a run of concert weekends, double it."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can guests park near the Hollywood Bowl during a concert?",
+      "a": "Tell them not to count on street parking. The Bowl asks its visitors to stay out of the surrounding neighborhoods and warns of parking tickets. Offer your own space if you have one, or point guests to the train at Hollywood and Highland and the shuttle from there."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How do you get makeup out of white towels?",
+      "a": "We rub the spot with a little soap and wash it warm before it goes in the dryer, since heat sets the stain. Lipstick and self-tanner do not come out every time. Keep a few spare towels on the shelf so one bad load does not hold up a check-in."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you do a turnover when guests leave late in the afternoon?",
+      "a": "Yes, if a crew is free and the next arrival is moved. On a show night, think about how your guest gets through the closed streets. Ask them to arrive after the concert traffic clears, and send us the new time as soon as they agree."
     }
   ]
 }

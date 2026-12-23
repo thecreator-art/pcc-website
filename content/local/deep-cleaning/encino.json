@@ -1,39 +1,74 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO deep cleaning in Encino",
-  "intro": [],
+  "description": "Deep cleaning in Encino for small ranch houses from around 1950: slatted shutters, painted wood, tile counters and the hall heater, done by hand.",
+  "hero": "A long day of handwork for shutters, painted trim and kitchens that have seen seventy years of dinners.",
+  "heading": "Deep Cleaning a 1950 Ranch House",
+  "intro": [
+    "A deep clean in the older parts of Encino is close work in a small house. Ceilings are low and there are no stairs, so the time goes into wood, tile and paint instead of reaching and carrying.",
+    "Encino Woods is a good example. Its 109 houses, next to Libbet Park, went up between 1947 and 1952 in a walnut grove. They are one story, with wood shutters, brick or board fronts and a curved drive to the garage."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Old details, one at a time",
+      "paras": [
+        "Not every house still has these. Walk through yours, tick what is left, and send us the list with a photo of each."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "If you still have",
+          "What we do with it"
+        ],
+        "rows": [
+          [
+            "Slatted wood shutters",
+            "Dust each slat from the top, then one damp wipe"
+          ],
+          [
+            "A tile kitchen counter",
+            "Brush the grout lines, rinse, dry with a towel"
+          ],
+          [
+            "A wall or floor heater",
+            "Vacuum the grille with the heater off and cold"
+          ],
+          [
+            "Wood window frames",
+            "Vacuum the sill and corners before any water"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Paint from before 1978",
+      "paras": [
+        "The Environmental Protection Agency says a home built before 1978 is more likely to have lead paint, and it names doors and window sills as places where paint wears. Sound paint can be wiped gently. We do not sand, scrape or scrub it.",
+        "If a sill is peeling, leave it off our list and have it tested. Tell us which rooms small children sleep in, so we know where to be most careful."
+      ]
+    },
+    {
+      "h2": "A new kitchen beside an old hallway",
+      "paras": [
+        "Many owners have opened the kitchen and left the bedrooms as they were. That makes two different jobs under one roof. The new side has flat cabinet fronts, a hood and a wide sink. The old side has narrow closets, layered baseboard and a linen cupboard with deep shelves. Empty the linen cupboard the night before if you want it washed inside."
+      ]
+    },
+    {
+      "h2": "The walnut tree out front",
+      "paras": [
+        "The lots were advertised with a grown walnut tree on each one. If yours is still standing, look at the front step in fall. Husks leave a dark brown stain on concrete and on pale thresholds, and it may lighten without going away. Sweep the walk that morning and we can keep the grit out of the hall."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Do you take wood shutters down to clean them?",
+      "a": "No, they stay on their hinges. We open them, dust both faces and wipe the slats by hand. Old tilt rods can be fragile, so show us any that are cracked or already loose. For a full wash and repaint, a shutter shop is the better call."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a sprayed popcorn ceiling?",
+      "a": "We leave the surface alone, because old sprayed texture can contain asbestos and should not be disturbed until it has been tested. We can vacuum the vent covers and wipe the light fixtures. If the ceiling is flaking, call a testing company before you book any cleaning."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How long does a three bedroom ranch house take?",
+      "a": "Plan on most of a day for a crew when it has been a year or more. Shutters in every room and an original kitchen push it longer. An empty sink, clear counters and a cold oven at the start save more time than anything else you can do."
     }
   ]
 }

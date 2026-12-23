@@ -1,39 +1,53 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO condo and apartment cleaning in Malibu",
-  "intro": [],
+  "description": "Condo cleaning in Malibu for units above the beach and near the Civic Center: balconies cleaned without a hose, stairs, shared gates and salty door tracks.",
+  "hero": "For units with an ocean balcony, a shared gate and neighbors on the other side of the wall.",
+  "heading": "Condos in a City of Houses",
+  "intro": [
+    "Condos are the exception in Malibu. Only about 980 of the city's 6,400 or so homes are in buildings with five units or more, by Census estimate. Many of the rules are written with houses in mind, so for a condo it is the association's rulebook that we ask to see.",
+    "Inside, a unit by the ocean is a small space with one very hard-working door. That door is where we start."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Balconies stay dry",
+      "paras": [
+        "The city does not let residents send water off their property, since it can reach the street or a storm drain and then the ocean. On a balcony there is also somebody living below. So we clean one with a brush, a vacuum and a wrung-out cloth. The rail comes first, then the furniture, then the floor from the outer edge back to the door."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Part of the balcony", "Tool", "Ask the association"],
+        "rows": [
+          ["Glass or metal rail", "Damp cloth, dry cloth", "Who does the outer face"],
+          ["Deck boards or tile", "Vacuum, then a damp mop", "Any coating to protect"],
+          ["Drain opening", "Gloved hand and a bag", "Who to call if it is slow"],
+          ["Ceiling and light", "Dry duster on a pole", "If birds are nesting there"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Getting in from the highway",
+      "paras": [
+        "A shared gate often has a single code for everyone and a few guest spaces that are gone by mid morning on a warm day. Reserve one if you can, or let us stop in your own stall. Tell us how many steps there are from the parking level to your door, and whether the elevator takes a cart. Vendors may have to be on a list, so add our name when you book."
+      ]
+    },
+    {
+      "h2": "What the sea air does to a small unit",
+      "paras": [
+        "With the slider open all day, a film settles on the television, the glass table and the inside of the front window. It smears when wiped dry. We go over those surfaces with a damp cloth and then a dry one, and leave the slider for last so the track is clean when it shuts.",
+        "Closed units have the opposite trouble. If yours is empty for weeks, leave closet doors ajar and drawers open an inch, and give us the code so somebody can air it before you come back."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you rinse my balcony with a bucket of water?",
+      "a": "No. It would run to the unit below or off the building, and the city does not allow runoff from a property. A damp mop, changed often, takes up salt and dust well enough. If the deck needs a real wash, the association can hire a company that collects the water."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean the outside of ocean-facing windows?",
+      "a": "Only where they open onto a balcony we can stand on safely. Fixed panes over the beach or the bluff belong to the association's window contractor. We do the inside, the frames and the tracks each time, and those are what you notice in the evening light."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Our association wants a list of vendors. What do we send?",
+      "a": "Send the company name, the day and hour, and the plate of the vehicle, which we give you when you book. If the board wants insurance paperwork, forward its exact wording with your quote request. Ask as well about quiet hours and where a cleaner may load."
     }
   ]
 }

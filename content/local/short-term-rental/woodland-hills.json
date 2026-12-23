@@ -1,39 +1,71 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning between rental guests in Woodland Hills",
-  "intro": [],
+  "description": "Short-term rental cleaning in Woodland Hills for hillside houses and small cabins: linens up the stairs, a four hour window, and damage photos for the host.",
+  "hero": "Turnovers for hill houses, from the first photo at checkout to the porch light before arrival.",
+  "heading": "Turnovers in the Old Cabin Hills",
+  "intro": [
+    "A rental turnover in Woodland Hills is often a small house on a slope, with steps up from the street and a deck to sweep. The city's home-sharing rules apply here, so have your registration in order before you open the calendar.",
+    "Some houses in these hills started out as places for a weekend. In the 1920s about 400 acres south of Ventura Boulevard were divided for what the seller called mountain cabins. A city survey pictures two, from 1925 and 1926, on Rios Street and Elzevir Road. Rooms that size clean fast. Carrying the laundry up to them takes longer."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Four hours, in this order",
+      "paras": [
+        "Checkout is at 11 a.m. and the next guests can walk in from 3 p.m. In a two-bedroom house the time goes roughly like this."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Clock",
+          "Task"
+        ],
+        "rows": [
+          [
+            "11:00",
+            "Photos of each room, windows open, first load in the washer"
+          ],
+          [
+            "11:30",
+            "Dishes, kitchen, refrigerator check"
+          ],
+          [
+            "12:30",
+            "Bathrooms, then beds with the second linen set"
+          ],
+          [
+            "2:00",
+            "Deck, steps, trash and recycling"
+          ],
+          [
+            "2:30",
+            "Restock from your shelf, last look, lights set"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Keep the second set upstairs",
+      "paras": [
+        "One small washer cannot turn over three beds before mid afternoon. Store a full spare set at the house, in a dry closet near the bedrooms, and the wash can finish after the beds are made. We can also take linens away and bring them back clean. Label the shelves by bed size. Queen and full sheets look alike when someone is in a hurry."
+      ]
+    },
+    {
+      "h2": "Write directions for a stranger",
+      "paras": [
+        "Hill streets confuse first-time visitors, and that includes a new cleaner. Write down where to park, which steps are yours, where the bins go and what the lockbox looks like at night. Then give the same page to guests. On the deck, leaves drop all year from the big trees, so keep a broom outside. We sweep the steps last, just before the final photos, and send you a picture of anything broken or missing the same way."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "What happens when guests check out on a Sunday?",
+      "a": "We are closed on Sunday, so block Sunday night or plan the next arrival for Monday at 3 p.m. Hosts who take weekend bookings often set checkout for Monday morning. If you need a Sunday reset, line up a second cleaner for those dates."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How many sets of linens should I own?",
+      "a": "Three for each bed is a comfortable number: one on the bed, one clean in the closet and one in the wash. Buy the same plain white set each time so a stained pillowcase can be swapped without breaking up a pattern."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a hot tub or grill after a stay?",
+      "a": "We wipe the outside of both, clear the area and tell you what we saw. Water balance in a hot tub belongs with a pool service. A greasy grill takes extra time, so add it to the request if you want the grates cleaned between guests."
     }
   ]
 }

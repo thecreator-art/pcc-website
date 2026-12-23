@@ -1,39 +1,78 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO office cleaning in Calabasas",
-  "intro": [],
+  "description": "Office cleaning in Calabasas for low business buildings, clinics and Old Town shops, with evening visits once the commuters have left the parking lot.",
+  "hero": "After-hours cleaning for two-story offices, small practices and shops on Calabasas Road.",
+  "heading": "Low Buildings, Early Evenings",
+  "intro": [
+    "Offices in Calabasas tend to be low. The city describes business complexes of two and three stories along the north side of Calabasas Road, and banks and shops nearby that are mostly one story. Places like that often have outside stairs and a separate entrance for each tenant.",
+    "Most of the people who work in the city live somewhere else, according to a city planning report. Once they have driven home the lots are quiet, and an evening visit disturbs nobody."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Behind the boardwalk in Old Town",
+      "paras": [
+        "The sidewalks through Old Town are raised boardwalks, made of composite planks with gaps that let water through. They look right for the street, and they send grit indoors on every shoe. For a shop there, the first ten feet matter most: a mat that is shaken out, clean door glass and a floor that gets vacuumed before it is mopped. The street was planted with Chinese pistache, which drops its leaves in fall, so add a sweep at the threshold in those weeks."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "What people notice first",
+      "paras": [
+        "Match the visit to the kind of place you run."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Kind of place",
+          "What shows first",
+          "A good time"
+        ],
+        "rows": [
+          [
+            "Shop on the boardwalk",
+            "Grit at the door, prints on glass",
+            "After closing"
+          ],
+          [
+            "Dental or medical suite",
+            "Waiting room chairs, sink, mirror",
+            "After the last patient"
+          ],
+          [
+            "Upstairs office",
+            "Coffee area and stair landing",
+            "Early evening"
+          ],
+          [
+            "Fitness or dance studio",
+            "Mirrors and floor edges",
+            "Before the first class"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Your door, your alarm",
+      "paras": [
+        "In a building with outside entrances there is no lobby guard to call. The crew needs a key, the alarm steps and the name of someone who answers at eight at night. Tell us which lights run on a timer. Walk the route from the door to the trash enclosure once in daylight and send a photo of it, because gates around the bins often have their own lock."
+      ]
+    },
+    {
+      "h2": "Small teams, short lists",
+      "paras": [
+        "A four person office does not need a nightly crew. One evening a week for floors, restroom and kitchen is a fair start, with desks left alone unless they are clear. Write the three things that annoy you most at the top of the list."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a clinic between the last patient and closing time?",
+      "a": "We can work in the waiting room and offices while staff finish, then do the treatment rooms once they are empty. Your team handles instruments and medical waste. Tell us which disinfectant your practice uses and how long it has to stay wet, and we follow that sheet."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Our office shares a restroom with the next suite. Who cleans it?",
+      "a": "Your lease or the property manager can tell you. If the job falls to the tenants, agree with your neighbor on the days and split the supplies. We can put it on one invoice or two, as long as both of you approve the schedule in writing."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you come once a month for the bigger tasks only?",
+      "a": "Yes. Some offices handle trash and dishes themselves and want help with floors, inside glass, blinds and the refrigerator. Pick a week when nobody has a deadline, and ask the staff to clear their desks the night before so the surfaces can be wiped."
     }
   ]
 }

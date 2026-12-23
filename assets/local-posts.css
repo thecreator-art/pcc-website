@@ -1,0 +1,25 @@
+/* Question posts in /blog, written by spec/local-posts/build.mjs */
+.pcc-post .post-date { margin:0 0 14px; font-size:13px; font-weight:700; color:#5b6878 }
+.pcc-post .post-answer { margin:0 0 24px }
+.pcc-post .post-answer strong { display:block; margin-bottom:6px; font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:#ad0c26 }
+.pcc-post .post-answer p { margin:0; font-size:17px; line-height:1.65; color:#0a1d37 }
+.pcc-post .post-toc { margin:0 0 26px; padding:16px 20px; border:1px solid #dce3ea; border-radius:6px }
+.pcc-post .post-toc strong { font-size:15px }
+.pcc-post .post-toc ol { margin:8px 0 0 }
+.pcc-post .post-toc li { margin:4px 0; font-size:15px; line-height:1.55 }
+.pcc-post h2 { scroll-margin-top:110px }
+.pcc-post ul li, .pcc-post ol li { font-size:15px; line-height:1.7; color:#444 }
+.pcc-post figure { margin:22px 0 }
+.pcc-post figure img { margin:0; aspect-ratio:auto; height:auto }
+.pcc-post figcaption { margin-top:8px; font-size:13px; line-height:1.5; color:#5b6878 }
+.pcc-post tbody th { width:auto }
+.pcc-post .post-sources li { font-size:13px; line-height:1.6 }
+@media(max-width:700px) {
+  .pcc-post table, .pcc-post tbody, .pcc-post tr, .pcc-post td, .pcc-post tbody th { display:block; width:auto }
+  .pcc-post thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+  .pcc-post table { font-size:15px }
+  .pcc-post tr { margin:0 0 14px; border:1px solid #dce3ea; border-radius:6px; overflow:hidden }
+  .pcc-post tbody th { padding:11px 14px; border:0; background:#0a1d37; color:#fff }
+  .pcc-post td { padding:9px 14px; border:0; border-top:1px solid #e6ebf0 }
+  .pcc-post td::before { content:attr(data-label); display:block; font-size:12px; font-weight:800; color:#ad0c26 }
+}

@@ -1,39 +1,73 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO condo and apartment cleaning in Woodland Hills",
-  "intro": [],
+  "description": "Condo and apartment cleaning in Woodland Hills, for garden complexes with courtyards and carports as well as newer elevator buildings near Warner Center.",
+  "hero": "For upstairs units around a lawn and for fob-entry buildings with a leasing office.",
+  "heading": "Garden Courtyards and Elevator Buildings",
+  "intro": [
+    "Condo cleaning in Woodland Hills starts with a question about the walk from the van to your door. By Census estimates about 8,600 of the 20,900 homes in ZIP code 91367 are in buildings with 50 units or more, and those have garages, lobbies and elevators.",
+    "The other kind is older and lower: two stories around a lawn, outside stairs, a carport at the back. Cleaning the rooms is similar. Reaching them is not."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Across the courtyard on foot",
+      "paras": [
+        "Fountain Park shows how the garden type works. A city survey describes 16 two-story buildings from 1964 between Oxnard and Calvert Streets, with 221 homes that open onto courtyards while separate service driveways run to the carports. In a layout like that, the van is behind the building and your front door faces the grass.",
+        "So we pack light and make one trip. Send the building number along with the unit number, the gate code, and which service driveway is closest. A photo of your stairs from the path helps more than a map pin."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Two buildings, two routines",
+      "paras": [
+        "Tell us which column you live in."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Part of the visit",
+          "Garden complex",
+          "Elevator building"
+        ],
+        "rows": [
+          [
+            "Parking",
+            "Service driveway or the street",
+            "Guest space, garage height checked"
+          ],
+          [
+            "Entry",
+            "Gate code and outside stairs",
+            "Fob, front desk, elevator"
+          ],
+          [
+            "Trash",
+            "Shared bins by the carports",
+            "Chute or trash room"
+          ],
+          [
+            "Dirt at the door",
+            "Grass, leaves, sprinkler spots",
+            "Hall carpet lint, garage dust"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Shallow balconies and shared walls",
+      "paras": [
+        "Some of these units have a balcony barely deeper than the door. The rail, the sill and the track are the whole job, and a hand brush does it better than a mop. Indoors we keep the vacuum for the middle of the visit, when a neighbor on the other side of the wall is likely to be up. If someone downstairs works nights, tell us and we can use dust mops in the bedrooms. If your front door opens to the outside, ask us to wipe the door and its light too, because spiders like that corner."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean carports and storage lockers?",
+      "a": "We can sweep your own space and wipe the locker shelves if you add them to the request. The shared drive belongs to the association. Take out anything you want kept dry, and leave the locker key with the unit key."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How early can you start in an upstairs unit?",
+      "a": "As early as your association allows noise. We can be there at any hour, but the rules on vacuums and hard shoes come from the building. A quiet start with kitchen and bathroom work, then floors after nine, suits most neighbors."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can my tenant book the cleaning for a condo I own?",
+      "a": "Yes. Tell us who approves the work and who gets the invoice. If it is a visit between tenants, the owner usually books. For repeat visits while somebody lives there, it is simpler when the tenant gives us the access details directly."
     }
   ]
 }

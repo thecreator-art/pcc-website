@@ -1,39 +1,78 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO office cleaning in Tarzana",
-  "intro": [],
+  "description": "Office cleaning in Tarzana for medical suites near the hospital on Clark Street and shops on Ventura Boulevard, with a clear line at clinical waste.",
+  "hero": "Evening cleaning for waiting rooms, front desks, staff rooms and shop floors.",
+  "heading": "Medical Suites Around Clark Street",
+  "intro": [
+    "Many of the offices we would clean in Tarzana have a waiting room. Providence Cedars-Sinai Tarzana Medical Center is on Clark Street, and medical suites fill buildings nearby on Clark and on Burbank Boulevard. The hospital's five-story Friese Family Tower opened in October 2023.",
+    "A suite like that needs two lists: what a cleaning crew may touch, and what only your own staff may touch."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Draw the line room by room",
+      "paras": [
+        "Go through this with your office manager and change anything that does not match your practice. A colored dot on each door frame makes it easy to follow at night."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Room",
+          "Our crew",
+          "Your staff"
+        ],
+        "rows": [
+          [
+            "Waiting room",
+            "Chairs, tables, glass, floor",
+            "Magazines, toys, brochures"
+          ],
+          [
+            "Front desk",
+            "Counter, phone, bins",
+            "Charts and screens, locked away"
+          ],
+          [
+            "Exam room",
+            "Floor, sink, light switches",
+            "Table, instruments, sharps, red bags"
+          ],
+          [
+            "Break room",
+            "Counters, sink, microwave, floor",
+            "Food with names on it"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Start with the chairs",
+      "paras": [
+        "Patients sit, wait and touch things. The arms of the chairs, the pen at the desk, the door plate and the restroom handle see more hands in a morning than your own office does in a week. Tell us which product your infection control plan names and how long it has to stay wet. If you have none on file, ask the person who runs compliance before we begin."
+      ]
+    },
+    {
+      "h2": "Shops and studios on the boulevard",
+      "paras": [
+        "A shop on Ventura Boulevard wants its front glass, floor and fitting rooms ready at opening. A fitness or dance studio cares about mirrors and the edge of the mat area. For either, an hour before you open can work as well as an evening. Stock, tills and window displays stay in your hands."
+      ]
+    },
+    {
+      "h2": "One walk, five minutes",
+      "paras": [
+        "Meet us at closing time once. Show us the breaker for the hall lights, the closet with the paper, the alarm pad and the room that must stay shut. Then name one person in the practice or the shop who answers a text at nine at night."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Do you handle sharps or red bag waste?",
+      "a": "No. Those containers stay with your trained staff and your medical waste company, and we clean around them. If a bag is in the way or a container looks too full, we leave it, lock the room and send your contact a message that evening."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean between the last patient and the late shift?",
+      "a": "Yes, if the gap is long enough for floors to dry. Give us the hours by weekday, since many practices close early on Friday. The waiting room and restroom can be done first, and the exam rooms as each one is released to us."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Does Saturday cleaning suit a Tarzana practice?",
+      "a": "Yes, if you close at noon or do not open that day. Saturday is a good slot for slow jobs such as chair bases, blinds and the staff refrigerator. We are closed on Sunday, so a practice open that day needs a Monday or late Saturday visit."
     }
   ]
 }

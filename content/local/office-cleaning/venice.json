@@ -1,39 +1,73 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO office cleaning in Venice",
-  "intro": [],
+  "description": "Office and shop cleaning in Venice for Abbot Kinney storefronts, studios and courtyard suites, with more visits to the entry than to the back room.",
+  "hero": "For storefronts, studios and small suites in buildings that were often something else first.",
+  "heading": "Shops and Studios in Old Venice Buildings",
+  "intro": [
+    "A workplace in Venice may have started out as somebody's house. On Abbot Kinney Boulevard, cottages from the 1910s and 1920s stand beside brick shop buildings, and city surveyors found the street almost entirely in business use.",
+    "Cleaning there after closing means small rooms, old floors and a front door that opens straight onto the sidewalk. We come on any night from Monday to Saturday, or before you open."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Split the schedule by distance from the door",
+      "paras": [
+        "These buildings sit at the sidewalk with no yard in between, so the street walks in with each customer. The first few steps of floor, the threshold and the door glass wear daily. A back office with two desks does not. Plan more visits at the front and fewer behind it."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Space",
+          "Each visit",
+          "Once a week"
+        ],
+        "rows": [
+          [
+            "Boutique or gallery",
+            "Entry floor, door glass, fitting room mirror",
+            "Shelf edges, stock room"
+          ],
+          [
+            "Design or film studio",
+            "Kitchen, restroom, walkways",
+            "Brick sills, ledges, switches"
+          ],
+          [
+            "Suite on a courtyard",
+            "Trash, restroom, floor",
+            "Window frames, door hardware"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Suites around a court",
+      "paras": [
+        "Gingerbread Court, at 517 to 519 Ocean Front Walk, went up in 1922 with 21 apartments and later filled with shops and offices. A suite in a place like that shares a paved court, and perhaps a restroom and a trash corner. Ask the landlord which parts are yours. Then give us the way in from the back, since a boardwalk full of people is no place to roll a vacuum."
+      ]
+    },
+    {
+      "h2": "Brick, art and unfinished work",
+      "paras": [
+        "Exposed brick is brushed or vacuumed and stays dry. Around paintings, instruments and half-built samples we clean to a line you choose. Blue tape on the floor is enough to mark it. Leave a note when something moves, and take a photo of the table if the order of things on it matters."
+      ]
+    },
+    {
+      "h2": "Wood floors that have seen a century",
+      "paras": [
+        "We dust mop, then go over marks with a pad that is close to dry, and keep water out of the gaps. If a floor is due for sanding, no cleaning hides that, and we tell you so. A wide mat inside the door does more for it than an extra visit."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Where does the crew park near Abbot Kinney at night?",
+      "a": "Behind your building if you have a space, or on a side street with the gear carried over. Send the back door code and say which gate locks after hours. If a neighbor shares the space, a word with them beforehand avoids a knock at eleven."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean up after an opening or a private event?",
+      "a": "Yes, when a crew is free that night. Give us the guest count, the end time and what was served. Have one of your staff stay until we have walked the room together, and decide beforehand who takes the bottles and the rented glasses."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "We are three people in one room. Is that too small?",
+      "a": "No. A small studio may need a single evening a week: restroom, kitchen corner, floor and trash. Put it next to a day when clients visit. If you share the restroom with another tenant, agree on who orders it cleaned so it is not done twice."
     }
   ]
 }

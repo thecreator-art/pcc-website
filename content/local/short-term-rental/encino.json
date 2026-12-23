@@ -1,39 +1,78 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning between rental guests in Encino",
-  "intro": [],
+  "description": "Rental turnovers in Encino for hosts near the Sepulveda Basin: sports guests, wet towels, the patio by the pool and planning ahead for summer 2028.",
+  "hero": "Turnovers for guests who come for a tournament, a round of golf or the pool behind the house.",
+  "heading": "Turnovers Near the Sepulveda Basin",
+  "intro": [
+    "The city's home-sharing rules apply in Encino, so have your registration in order before you book cleaners. Our Los Angeles page has the details.",
+    "What sets an Encino turnover apart is who stays. The Sepulveda Basin, just north of the 101, has three golf courses, a velodrome, archery ranges, cricket fields and ball diamonds. Guests who came to play bring the field back with them."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Read the guest, then set the list",
+      "paras": [
+        "One line in the booking message, such as \"here for the tournament\", tells us what to look for."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Who stayed",
+          "What they leave",
+          "Where we spend the time"
+        ],
+        "rows": [
+          [
+            "Golfers",
+            "Grass and sand by the door",
+            "Entry floor, shower drain"
+          ],
+          [
+            "A team family",
+            "Many towels, sticky table",
+            "Second linen set, dining chairs"
+          ],
+          [
+            "Cyclists",
+            "Chain grease",
+            "Hall wall, door frames, dark towels"
+          ],
+          [
+            "Pool weekend",
+            "Sunscreen on everything",
+            "Patio table, sofa arms, bath floor"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Summer 2028 is worth a plan now",
+      "paras": [
+        "The Olympic organizers, LA28, list BMX, skateboarding, 3x3 basketball and modern pentathlon for the Valley, with venues in the basin. If you hope to host then, sort out the slow things early: a third set of linens for each bed, a second key, and a rule about parking. We are closed on Sundays, so mark those checkouts first."
+      ]
+    },
+    {
+      "h2": "The yard counts as a room",
+      "paras": [
+        "Where there is a pool, guests live on the patio from breakfast until dark. We can wipe the table and chairs, gather cups, shake the mats and check that the pool gate has latched. Water, chemicals and filters stay with your pool service. Ask that company to come on a day with no checkout, so wet hoses are not lying where we carry linens."
+      ]
+    },
+    {
+      "h2": "A shelf for used gear",
+      "paras": [
+        "Put a bench, a boot tray and four hooks by the back door, with a stack of old dark towels and a note saying what they are for. Guests tend to use what they see. It keeps cleats off the bedroom carpet, and it gives your white towels a longer life."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you turn over an Encino guest suite while I am home?",
+      "a": "Yes, and it often makes the day easier. You can say what the guests mentioned, open the laundry room and look at the suite with us at the end. Tell us which door is yours and which is theirs, so nobody walks into your kitchen."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Who cleans the barbecue between guests?",
+      "a": "Decide that before the season starts. We can brush the grate and wipe the lid once it is cold, if you add it to the list. A grill with a full grease tray needs a longer visit. Gas lines and tanks are for you or a service company."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "What if one group leaves and the next arrives the same day?",
+      "a": "That is the usual case. Checkout at 11 a.m. and arrival at 3 p.m. give us the middle of the day. For a large house with several beds and a patio, keep one free night after big groups, or ask for more people on the crew."
     }
   ]
 }

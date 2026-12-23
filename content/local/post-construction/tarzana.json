@@ -1,39 +1,78 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning after construction in Tarzana",
-  "intro": [],
+  "description": "Construction cleaning in Tarzana for backyard units and home additions, including the side yard, the main house nearby and the first-tenant clean.",
+  "hero": "For a new backyard unit, and for the house beside it that lived through the build.",
+  "heading": "Cleaning a New Backyard Unit",
+  "intro": [
+    "In Tarzana, a cleanup after building work may be for a second home behind the first. Los Angeles issued 7,439 permits for accessory units in 2025, according to state figures reported by the Los Angeles Business Journal, and a deep lot is an easy place to put one.",
+    "The unit itself is small. A kitchen, a bath, one or two rooms, and every surface is new. The work is in the details and in the path you share with the builder."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Small rooms, new everything",
+      "paras": [
+        "A compact unit has nearly as many fixtures as a house, set closer together. These are the spots we check twice before a tenant or a parent moves in."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "In the unit",
+          "Look for"
+        ],
+        "rows": [
+          [
+            "Wall air conditioner",
+            "Film on the cover, dust on top of the case"
+          ],
+          [
+            "Kitchen drawers",
+            "Screws, wood curls and pencil marks"
+          ],
+          [
+            "Shower pan",
+            "Grout haze, sticker glue, a taped drain"
+          ],
+          [
+            "Closet with the water heater",
+            "Pipe scraps and packing straps"
+          ],
+          [
+            "Entry step",
+            "Mortar crumbs that scratch a new floor"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "One side yard for everyone",
+      "paras": [
+        "Everything for the unit went down the side of your house: lumber, tile, wet boots. So did the dust. Add the windows on that side, the gate, the bins and the laundry room door to the job, or you could have a spotless unit and a grey hallway.",
+        "Measure the narrowest point of the path and tell us. A vacuum on wheels and a folding ladder need about as much room as a trash bin."
+      ]
+    },
+    {
+      "h2": "Water, power and the last trade",
+      "paras": [
+        "A new unit can stand finished for weeks before its meter or breaker is switched on. We need running water and light, or a hose and a cord from the main house. Let us know which trade is still due back. If the countertop installer has yet to seal the stone, book the kitchen after that visit and let us start with the bath."
+      ]
+    },
+    {
+      "h2": "If family is moving in",
+      "paras": [
+        "For a parent or an adult child, think past the dust. We can wipe closet shelves, wash the inside of a refrigerator that arrived in foam and leave the bathroom ready for towels. Tell us about asthma or strong reactions to scent, and we can choose plain products."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean a backyard unit and the main house on one day?",
+      "a": "Often, yes. We would do the unit first, then walk back through the side yard and finish indoors at the house. Tell us which rooms of the house face the building work, since those carry most of the dust, and how many people live there now."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "When is a new unit ready to be cleaned?",
+      "a": "When paint is dry, floors are down and the last cabinets are hung. If an inspector is still due, ask your builder whether that visit means opening a wall or a panel again. A touch-up a few days later can catch what the final repairs leave."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you remove leftover tile, paint and lumber?",
+      "a": "No. Leftover material goes with your builder, or stays in the garage if you want spares. Keep a box of tile and a labelled can of each paint. We sweep the area, bag small scraps and wipe the shelf the spares go back on."
     }
   ]
 }

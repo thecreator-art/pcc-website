@@ -1,39 +1,78 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO deep cleaning in Santa Monica",
-  "intro": [],
+  "description": "Deep cleaning in Santa Monica for prewar houses and 1970s apartments, with the hours spent on grease, grout, old paint and sliding door tracks.",
+  "hero": "One long visit for the tile, cabinets, vents and door tracks that a quick wipe never reaches.",
+  "heading": "Deep Cleaning Older Santa Monica Homes",
+  "intro": [
+    "A deep clean in Santa Monica is mostly kitchen and bathroom time. The city softens its own well water, which goes easier on shower glass, so the hours move to grease, grout and the corners of old woodwork.",
+    "Some 7,190 homes here were built before 1940. They have small tiled baths, deep sills and cabinets that have been painted many times. A 1970s apartment has other trouble spots, and we plan the day by which of the two you have."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Where the hours go",
+      "paras": [
+        "Use this to mark what bothers you most. We begin there and work outward."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Room",
+          "Prewar house",
+          "1970s apartment"
+        ],
+        "rows": [
+          [
+            "Kitchen",
+            "Painted cabinets, tile counter, old wall fan",
+            "Hood filter, laminate doors, gap beside the range"
+          ],
+          [
+            "Bath",
+            "Small floor tile, tub feet, medicine chest",
+            "Shower door track, exhaust fan, vanity base"
+          ],
+          [
+            "Windows",
+            "Wood sashes and deep sills",
+            "Sliding tracks full of grit"
+          ],
+          [
+            "Floors",
+            "Gaps between boards",
+            "Carpet edges under the baseboard"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Cloudy glass may only be soap",
+      "paras": [
+        "Water leaving the city's Arcadia plant averaged 106 parts per million of hardness in its 2025 report. The imported water the city also uses tested at about 270. That is why we try a mild cleaner on the shower door first. If the haze lifts, it was soap and body oil. If a rough white line stays along the bottom edge, that strip is mineral and gets a scale remover of its own."
+      ]
+    },
+    {
+      "h2": "Old paint is handled gently",
+      "paras": [
+        "Paint in homes from before 1978 may contain lead. We clean sound painted wood with a damp cloth and a soft brush, and we do not sand, scrape or scrub paint that is already lifting. Point out any flaking sill or cupboard when we arrive so we can leave it for a painter who is trained for that work."
+      ]
+    },
+    {
+      "h2": "Moving heavy things over a neighbor's ceiling",
+      "paras": [
+        "Pulling out a refrigerator or a bed is loud in the unit below. Give us the quiet hours from your lease and we put those jobs in the middle of the day. Look behind the range too. A freestanding one can often roll forward if the gas line is long enough, while a built-in one stays where it is and we reach what we can from the sides."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Why is my shower door hazy if the city softens its water?",
+      "a": "Soap and body oil leave a film of their own, and softened water still carries some mineral. The film comes away with a mild cleaner and a soft pad. We dry the glass before judging it, because wet glass looks clear even when it is not."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you deep clean an apartment I have lived in for twenty years?",
+      "a": "Yes, and two shorter dates may suit you better than one very long one. Do the kitchen and bath first, then closets and windows. Tell us which furniture is too heavy to shift, and show us anything your landlord still has to repair."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean inside built-in cabinets?",
+      "a": "Yes, once they are empty. We vacuum the corners, wipe the shelves with a barely damp cloth and leave the doors open to dry. Shelf paper that is glued down stays put unless you ask us to lift a corner and look underneath."
     }
   ]
 }

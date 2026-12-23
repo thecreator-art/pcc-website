@@ -1,39 +1,74 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO condo and apartment cleaning in Encino",
-  "intro": [],
+  "description": "Condo and apartment cleaning in Encino, from small walk-ups to large buildings in 91316, with notes on intercoms, balconies and full rooms.",
+  "hero": "For units in Encino's mid-size and large buildings, and for owners who traded a house for two bedrooms.",
+  "heading": "Two Encino ZIP Codes, Two Kinds of Home",
+  "intro": [
+    "Condo cleaning in Encino is mostly a 91316 job. In that ZIP code, 7,378 of 13,724 homes are in buildings with five or more units, a little over half. Next door in 91436, where many of the houses climb the hill, it is about one home in six.",
+    "The size of your building decides how we get in, how far we carry the vacuum and how much warning the manager wants."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Find your building's size",
+      "paras": [
+        "These are Census survey estimates for 91316, published for the years 2020 to 2024. The last column is what we ask about first."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Units in the building",
+          "Homes in 91316",
+          "What we ask first"
+        ],
+        "rows": [
+          [
+            "5 to 19",
+            "730",
+            "Stairs or elevator, and where visitors park"
+          ],
+          [
+            "20 to 49",
+            "2,779",
+            "Intercom name, and who answers it"
+          ],
+          [
+            "50 or more",
+            "3,869",
+            "Sign-in desk, garage level, elevator hours"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "When a house was packed into a condo",
+      "paras": [
+        "Some owners stay in Encino after the children leave and give up the big house for something easier. The furniture often comes along. A dining table for ten in a room made for six leaves little floor to reach, so we ask which pieces may be moved and by whom.",
+        "Glass cabinets and framed photos take longer than the floor in homes like these. We dust frames where they hang. Pieces with real value stay in place unless you are there to lift them."
+      ]
+    },
+    {
+      "h2": "The balcony and the laundry closet",
+      "paras": [
+        "Two spots get missed in a unit. The balcony door track packs down with leaf dust, and the closet with the stacked washer collects lint on the floor behind it. Open both before we come. If plants stand on the balcony, move them off the track, and check that your building lets water run off the edge before you ask us to wash the floor out there."
+      ]
+    },
+    {
+      "h2": "If a parent lives there",
+      "paras": [
+        "You can book for someone else. Give us their name, the best time of day for them and anything that should stay within reach: glasses, medicine, the phone, a walker. We clean around those things and put nothing away without asking."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean my mother's Encino condo while I live elsewhere?",
+      "a": "Yes. You arrange the visit and we let ourselves in through the front desk, a lockbox or your parent. Tell us how they like to be greeted and which rooms they rest in. We can send you a message with photos when the work is done."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How long does a two bedroom condo take?",
+      "a": "A regular visit is a part of a day, and the first one is longer. Two full bathrooms, a glass shower and a lot of furniture add time. A nearly empty rental with one bath is at the short end. Send photos of the kitchen and showers with your request."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean the storage cage or parking space?",
+      "a": "Only if you ask, and only light work: sweeping, webs and dust on the shelves. Check whether your association allows it, because some garages do not permit hoses or open power outlets. Boxes should be moved out first, since we do not sort or carry stored things."
     }
   ]
 }

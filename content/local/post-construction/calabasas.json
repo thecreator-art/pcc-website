@@ -1,39 +1,67 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning after construction in Calabasas",
-  "intro": [],
+  "description": "Post construction cleaning in Calabasas, planned around the city code on working hours, street space in the older hill tracts, and rooms full of tile dust.",
+  "hero": "Daytime cleanup visits that fit the hours the city sets for building work.",
+  "heading": "Cleanup Hours Count on a Calabasas Permit",
+  "intro": [
+    "Post construction cleaning in Calabasas has a clock on it. City code allows building work from 7 a.m. to 6 p.m. on weekdays and from 8 a.m. to 5 p.m. on Saturday, with none on Sundays or federal holidays. The city's sheet on permit hours counts clean up as construction activity.",
+    "So we plan rough and detail visits as daytime work, and we tell you early when a house needs a second day. Ask the building division how your permit treats the last indoor clean, then pass the answer on to us."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "Street space in the older tracts",
+      "paras": [
+        "In the Calabasas Highlands, Old Topanga and Park Moderne, a major project needs an encroachment permit from public works before the building permit is issued. It covers use of the road for access, storage and staging. Ask your contractor what yours allows, so our van is not parked where the lumber truck is due."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Area",
+          "What the street is like",
+          "What to arrange"
+        ],
+        "rows": [
+          [
+            "Park Moderne",
+            "Small, winding, no sidewalks or streetlights",
+            "One van, arrival in daylight"
+          ],
+          [
+            "Calabasas Highlands",
+            "Straight streets on hilly ground, small lots",
+            "A place in the driveway"
+          ],
+          [
+            "South Mulholland area",
+            "Narrow roads on hilly land",
+            "Water and power confirmed on site"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Tile, arches and textured walls",
+      "paras": [
+        "Many houses here borrow from Spanish styles, and a remodel tends to keep the look. Clay tile and its wide joints hold grout haze and sawdust. Rough plaster catches drywall dust on every ridge, so we brush and vacuum it before any damp cloth comes near. Arched windows collect dust on the curve at the top, where nobody thinks to look from the floor. Tell us whether new tile has been sealed yet. If the sealer goes on next week, we plan the wet work around it."
+      ]
+    },
+    {
+      "h2": "A big house with a small project",
+      "paras": [
+        "A new kitchen may touch only a fifth of the house, but the air system reaches all of it. Walk the far rooms with your contractor and mark the ones with dust on the shelves. We can clean the kitchen in detail and give those rooms a lighter pass. If you moved out for the work, leave closets and drawers open on the day so we can see which ones need wiping before clothes go back."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you do the final clean on a Sunday before we move in?",
+      "a": "No. City code bars construction activity on Sundays, and we are closed that day too. Saturday works if we start in the morning, since the permitted hours end at 5 p.m. For a Monday move, Friday is the safer choice because it leaves Saturday for anything missed."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can the crew come in the evening, after the trades leave?",
+      "a": "Check your permit first. Building work has to stop at 6 p.m. on weekdays, and the city lists clean up with it. When the job has passed its final inspection and is a normal home again, an evening visit is a different matter. Ask the building division if you are unsure."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Who takes away the leftover tile and lumber?",
+      "a": "Your contractor does, or the hauler they hired. We sweep, bag small scraps and put them where the site lead asks. Keep a few spare tiles and the grout color name before the bin leaves. Owners often wish later that they had saved a box."
     }
   ]
 }

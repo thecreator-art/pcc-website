@@ -1,39 +1,73 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO move-in and move-out cleaning in Santa Monica",
-  "intro": [],
+  "description": "Move-in and move-out cleaning in Santa Monica for one and two bedroom apartments that are leased unfurnished, with the insides of cupboards done first.",
+  "hero": "For the day between the last box down the stairs and the walk-through with the manager.",
+  "heading": "Small Units, Long Leases, Empty Rooms",
+  "intro": [
+    "A move-out in Santa Monica is usually an apartment with one or two bedrooms, emptied down a flight of stairs in a single day. Nearly eight in ten homes in the city have two bedrooms or fewer. That keeps the clean short, provided the last box is gone before we begin.",
+    "The kitchen takes the most time in a place that size, then the bath. Bedrooms are quick once the closets are bare."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Rented bare, so cleaned bare",
+      "paras": [
+        "City rules adopted in 2020 say most rentals must be leased unfurnished, for at least a year, to a person who makes it their main home. So the next tenant walks into empty rooms, and nothing hides the outline of your bookcase. We wipe the wall where furniture stood, vacuum along the carpet edge and wash out each cupboard, because those are the first things a new renter opens."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "What gets missed in each kind of home",
+      "paras": [
+        "Photograph these spots before you leave. They are the ones people forget when they are tired and the truck is waiting."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Home",
+          "Start with",
+          "Easy to miss"
+        ],
+        "rows": [
+          [
+            "Upstairs one-bedroom",
+            "Oven and refrigerator",
+            "Wall heater grille, balcony door track"
+          ],
+          [
+            "Two-bedroom shared by roommates",
+            "Both closets and the bath",
+            "Shelf over the washer, hall light"
+          ],
+          [
+            "House with a yard",
+            "Bedrooms, back to front",
+            "Garage sink, side door, mail slot"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Old mattresses and electronics",
+      "paras": [
+        "The city runs a free recycling event for residents every quarter. The notice for August 2025 listed mattresses and electronics, asked for proof of address and turned away appliances. Look up the next date on the day you give notice, since it may not match your last week. If a mattress is still in the bedroom when we get there, we clean around it."
+      ]
+    },
+    {
+      "h2": "If you are the one arriving",
+      "paras": [
+        "Ask for the keys a day before the furniture. Shelves, drawers and the inside of the refrigerator are far easier to reach with nothing in them, and you can put dishes away the same evening. We work any hour from Monday to Saturday, so a Friday handover and a Saturday truck can still leave room for us in between. Tell us if the power is not in your name yet."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can roommates leave on different days and share one cleaning?",
+      "a": "Yes. Book it for the day after the last person goes. A room cleaned on Tuesday gets footprints again when a couch passes through on Thursday. If one bedroom has to be handed over early, we can do that room first and return for the rest."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "How long does an empty one-bedroom take?",
+      "a": "The oven, the refrigerator and the years since they were last cleaned decide it more than the floor space. Send a photo of each with your request, plus one of the shower. The quote can then give you a time you can plan the walk-through around."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Should I leave the curtains and blinds?",
+      "a": "Leave what belonged to the unit when you moved in. We dust blinds in place and wipe the slats that need it. Take your own curtains and rods down before we come, because the wall behind them often needs a cloth as well."
     }
   ]
 }

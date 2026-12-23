@@ -1,0 +1,103 @@
+const CENSUS = (t) => `https://censusreporter.org/data/table/?table=${t}&geo_ids=16000US0684410`;
+const GUIDE = "https://www.dre.ca.gov/publications/ResourceGuidebook/2026_Landlord_Tenant_Guide.pdf";
+export default {
+  slug: "what-does-move-out-cleaning-include-west-hollywood",
+  crumb: "Move-Out Cleaning in West Hollywood",
+  title: "What Does Move-Out Cleaning Include in West Hollywood, CA?",
+  h1: ["What Does Move-Out Cleaning Include in", "West Hollywood, CA?"],
+  description: "An empty apartment cleaned to its move-in state: oven, refrigerator, cabinets, bath, inside windows and floors. Paint, carpet and hauling are separate.",
+  sub: "The list for an empty apartment, what counts as wear instead of dirt, and the two weeks before you hand back the keys.",
+  card: "What gets cleaned, what is wear and not yours to scrub, and why the east and west sides of town have different water.",
+  hero: "/assets/town/white-kitchen.webp",
+  form: ["Move-Out Cleaning Quote", "Tell us the day the last box leaves."],
+  answer: "Move-out cleaning in West Hollywood means an empty apartment cleaned from the top shelf to the floor: inside the oven, refrigerator, cabinets and closets, the whole bathroom, doors, baseboards, inside glass and window tracks. The aim is the condition you found on your first day. Painting, new carpet, repairs and hauling furniture are not cleaning and are priced elsewhere.",
+  intro: [
+    "Most people leaving an apartment here want one thing from the cleaning, which is no argument about the deposit. So this post covers the work itself, then the part that saves the most scrubbing: knowing what is not yours to fix.",
+  ],
+  sections: [
+    { h2: "The list for an empty apartment", blocks: [
+      { table: { head: ["Where", "What gets done", "The spot people miss"], rows: [
+        ["Oven and hood", "Racks, walls, door glass, burners, filter", "The drawer under the oven"],
+        ["Refrigerator", "Shelves and bins out, washed and dried, door seal wiped", "The drip tray and the top"],
+        ["Cabinets and closets", "Shelves, corners, rods, handles, both sides of the doors", "Shelf liner glue"],
+        ["Bathroom", "Tub, tile, toilet, vanity inside and out, mirror, exhaust cover", "The floor behind the toilet"],
+        ["Shower glass", "Mineral film treated, then dried", "The bottom rail and roller track"],
+        ["Windows", "Inside glass, sills, tracks, blinds dusted", "The lock and the screen frame"],
+        ["Walls and doors", "Handprints, light switches, spot marks that wipe off", "The top edge of the front door"],
+        ["Balcony or patio", "Swept, rail wiped, door track vacuumed", "Planter rings"],
+      ] } },
+      { photo: { src: "/assets/town/white-kitchen.webp", alt: "An empty white kitchen with a long counter, a gas range and a window over the sink", cap: "With the room empty, the inside of each cabinet is on view." } },
+      `Our <a href="/services/move-in-out">move-out service page</a> has the general version. Nail holes, paint and broken blinds are repairs, so sort those out before the cleaning day and not after.`,
+    ] },
+    { h2: "Dirt, wear or damage: who deals with it", blocks: [
+      "California publishes a guide for tenants and landlords, and it separates three things that get mixed up at every walkthrough. Read this before you spend an evening on a kitchen floor that was dull when you moved in.",
+      { table: { head: ["What you see", "How the state guide treats it", "What to do"], rows: [
+        ["Grease in the oven", "Cleaning, if it was clean when you moved in", "Clean it or have it cleaned"],
+        ["Mildew in the bathroom", "Cleaning, unless it was there at the start", "Treat it early, then keep the fan on"],
+        ["Stickers and decals on a wall", "Cleaning", "Peel them warm, then wash the glue off"],
+        ["Kitchen floor dull from years of wax", "Wear", "Wash it once and leave it"],
+        ["Carpet flattened, light spots", "Wear", "Vacuum it slowly, both directions"],
+        ["Large rips or stains that stay", "Damage", "Photograph it and talk to the owner first"],
+      ] } },
+      "The same guide says an owner cannot charge every tenant for carpets, drapes, walls or windows as a routine. The question is whether you left the place less clean than you found it.",
+    ] },
+    { h2: "Two newer state rules that help you", blocks: [
+      "<strong>Professional cleaning is not automatic.</strong> Since January 1, 2025, an owner cannot use the deposit for professional carpet or other professional cleaning unless it is needed to bring the unit back to its first-day condition, apart from normal wear. If your lease says you must hire a company, ask how that clause fits the rule.",
+      "<strong>There have to be photos.</strong> Since April 1, 2025, an owner has to photograph the unit after you leave and before any cleaning or repair they plan to deduct, then again when it is done. Take your own set on the last day, in the same light, from the doorway of each room. Email them to yourself so they carry a date.",
+      "This is general information and not legal advice. A tenant group or a lawyer can look at your own lease.",
+    ] },
+    { h2: "What is different in West Hollywood", blocks: [
+      "<strong>Your water depends on your side of town.</strong> A city environmental document puts the eastern part of West Hollywood on Los Angeles water and the western part on Beverly Hills water. The Los Angeles utility's 2026 report shows averages of 103 and 116 milligrams per liter for the sources that serve its central area, while Beverly Hills reports about 290. White film on a shower door near Beverly Hills can take a second round, so start on it a week before the move.",
+      "<strong>The apartments are small.</strong> Of the city's 26,079 homes, 15,350 are studios or one-bedrooms, about 59 percent. In a unit that size, most of the hours go to one kitchen and one bathroom, and a kitchen used every day for years can take as long as everything else together.",
+      "<strong>Many people have been here a long time.</strong> About a quarter of the city's renter households moved in before 2010. After that many years, a good share of what looks bad is age. The wear table above is worth more to you than to somebody leaving after one lease.",
+      "<strong>Most older rentals come under city rules.</strong> In 2020 the city counted about 15,334 of its 17,442 multi-family rentals under its rent stabilization law, which sets maintenance standards for owners. Before you pay anybody to shampoo an old carpet, call the city's rent stabilization office and ask what the owner has to provide in your building.",
+      { photo: { src: "/assets/town/grey-bathroom.webp", alt: "A grey bathroom with a white vanity, a toilet and a glass shower", cap: "Glass showers show mineral film first. Look at yours from the side, with the light on." } },
+    ] },
+    { h2: "The last two weeks, day by day", blocks: [
+      { ol: [
+        "<strong>Two weeks out:</strong> ask in writing for the first inspection. The state guide says it can take place in the last two weeks of the tenancy, and you get a list of what to clean or fix.",
+        "<strong>Ten days out:</strong> ask your manager or Athens Services for a bulky item pickup. In West Hollywood they take furniture and large appliances on request only, and nothing bulky may go in the trash containers.",
+        "<strong>One week out:</strong> book the elevator if the building has one, and ask when movers may use it. Start on the shower glass and the oven.",
+        "<strong>Three days out:</strong> eat what is left in the refrigerator, then defrost the freezer.",
+        "<strong>Moving day:</strong> everything out, bulbs working, nails out of the walls.",
+        "<strong>The day after:</strong> cleaning, with water and power still on in your name.",
+        "<strong>Last:</strong> photos of each room, a photo of the keys, then hand them over.",
+      ] },
+      "The gap between moving day and cleaning day is the part that gets squeezed. Even half a day helps. Cleaning around a mover's dolly means doing the hall twice.",
+    ] },
+    { h2: "Doing it yourself, and when that is enough", blocks: [
+      "A studio you have kept clean for a year is a Saturday's work for two people. Go in this order: oven spray first, then the refrigerator, cabinets, bathroom, windows, and floors last. Buy a new sponge for each room and a scraper for the oven glass.",
+      { ul: [
+        "<strong>Do it yourself</strong> if the oven was used lightly, the shower has a curtain and no glass, and you have a free day after the movers go.",
+        "<strong>Hire help</strong> if you fly out the next morning, the kitchen has years of cooking in it, or two roommates cannot agree on who cleans what.",
+        "<strong>Split it</strong> if money is short. Do the closets, walls and floors, and pay for the kitchen and bathroom only.",
+        "<strong>Skip it</strong> if the owner has told you in writing that the unit is about to be gutted. Broom it, take photos and go.",
+      ] },
+      `The mistakes that cost people time are in our <a href="/blog/move-out-cleaning-los-angeles">Los Angeles move-out post</a>, so we have not repeated them here.`,
+      { photo: { src: "/assets/town/wiping-kitchen-counter.webp", alt: "A crew member in purple gloves wipes a white kitchen counter with a red cloth", cap: "Counters are quick. The time goes into what is under and behind them." } },
+    ] },
+    { h2: "What sets the price", blocks: [
+      `Bathrooms, the state of the oven, glass showers and stairs with no elevator. A one-bedroom that was cleaned every two weeks and a one-bedroom that was not are different jobs, even on the same floor plan. Send a photo of the open oven, the open refrigerator and the shower door with your request, and the <a href="/#quote">free quote</a> can be a firm one. Details about buildings and parking are on our <a href="/move-in-out/west-hollywood">West Hollywood move-out page</a>.`,
+    ] },
+  ],
+  faqTitle: "Move-out questions from West Hollywood renters",
+  faqs: [
+    ["Do I have to hire a professional cleaner when I move out?", "In general, no. The state guide measures the unit against its condition on your first day, not against a receipt. You can do the work yourself. A paid visit makes sense when you have no time or the kitchen and shower are beyond a normal scrub. Keep the invoice either way, along with your photos."],
+    ["Does move-out cleaning include carpet shampoo?", "Not as a rule. Carpets are vacuumed, edges included. Shampooing needs another machine and drying time, so ask about it as its own item. First check how old the carpet is. If it was worn when you moved in, the state guide treats flattened pile and light spotting as normal wear."],
+    ["Can the cleaners come on the same day as the movers?", "They can if the movers finish by midday and the building lets both use the elevator. We would rather come once the last box is out, because every trip through the door brings in more dirt. If the days have to overlap, have the movers empty the bathroom and kitchen first so we can begin there."],
+    ["What if my last day falls on a Sunday?", "We are closed on Sunday, so plan the cleaning for Saturday or earlier. Move your furniture out by Friday night, let us clean on Saturday, and use Sunday for photos and keys. If the lease ends on a holiday weekend, ask the owner whether you may hand over the keys on the next working day."],
+    ["Can you clean after I have already given back the keys?", "Only if the owner lets us in, because by then it is their unit. Some owners agree to it when the list is short. Ask by email, name the day, and say who is coming. It is simpler to keep one key until the cleaning is done, so set your handover for the day after."],
+    ["Is move-in cleaning the same list?", "Nearly. The rooms are the same, but the reason is different. When you move in, the inside of cabinets, the refrigerator and the bathroom matter most, since your food and towels go there first. Photograph everything before the cleaning, so the marks left by the last tenant are on record and not in your deposit."],
+  ],
+  cta: `Give us the date the last box leaves and the date the keys go back. <a href="/#quote">Ask for a free quote</a> and we can tell you if the days between are enough.`,
+  sources: [
+    ["California Department of Real Estate: guide for tenants and landlords, 2026 edition (pages 36 and 78 to 84)", GUIDE],
+    ["California state housing department: West Hollywood housing element, adopted 2023 (rent stabilized units, water suppliers)", "https://www.hcd.ca.gov/housing-elements/docs/WestHollywood-6th-Adopted-022723.pdf"],
+    ["Los Angeles Department of Water and Power: 2026 water quality report (service areas and hardness)", "https://www.ladwp.com/sites/default/files/2026-07/2026_DWQR_Print_Rev2_Digital-remediated.pdf"],
+    ["City of Beverly Hills: water hardness", "https://www.beverlyhills.org/1011/Water-Services"],
+    ["Athens Services: West Hollywood pickup rules", "https://athensservices.com/residential-services/west-hollywood/"],
+    ["U.S. Census Bureau, American Community Survey 2024: number of bedrooms in West Hollywood", CENSUS("B25041")],
+    ["U.S. Census Bureau, American Community Survey 2024: when renters moved in", CENSUS("B25038")],
+  ],
+  related: [["/move-in-out/west-hollywood", "Move-out cleaning in West Hollywood"], ["/condo-cleaning/west-hollywood", "Condo cleaning in West Hollywood"], ["/blog/ultimate-move-in-cleaning-checklist-los-angeles", "Move-in cleaning checklist"], ["/locations/west-hollywood", "All services in West Hollywood"]],
+};

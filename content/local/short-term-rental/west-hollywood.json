@@ -1,39 +1,82 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO cleaning between rental guests in West Hollywood",
-  "intro": [],
+  "description": "West Hollywood bans vacation rentals but licenses home sharing by owners who stay. We clean the guest room, bath and shared kitchen between those stays.",
+  "hero": "For hosts who live in the home and share it: guest room, bath, kitchen and fresh linens.",
+  "heading": "Home Sharing Here Means You Stay Too",
+  "intro": [
+    "West Hollywood prohibits vacation rentals. What it does allow is home sharing: you rent out a room in the home you own and live in, for 30 days or less, with a city business license, and you are there during the stay.",
+    "So the job is smaller than a full apartment reset and more personal. We turn over the guest room and bath, bring the shared kitchen back to neutral and leave your own rooms shut unless you ask."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "City rules a host should know",
+      "paras": [
+        "These points come from the home sharing rules the City Council adopted in November 2024. We checked them in December 2026. Read the city's current text before you list, and put your license number in every ad, which the rules also require."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Subject",
+          "The rule"
+        ],
+        "rows": [
+          [
+            "Your home",
+            "You live there at least 270 days a year; rental units do not qualify"
+          ],
+          [
+            "Approval",
+            "Written consent from the homeowners' association"
+          ],
+          [
+            "Your presence",
+            "At least four hours in each 24 while guests stay"
+          ],
+          [
+            "Bedding",
+            "Clean, laundered sheets and towels when a stay begins"
+          ],
+          [
+            "Headcount",
+            "Twice the number of bedrooms, plus two"
+          ],
+          [
+            "Safety",
+            "Fire extinguisher in the kitchen, contact sign inside exterior doors"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Two households in one kitchen",
+      "paras": [
+        "A shared kitchen gets used by people with different habits. Give guests one shelf in the refrigerator and one cabinet, both labeled. At turnover we empty those, wipe them, and wash the kettle and pans the guest touched. Your food stays where it is.",
+        "In the bathroom, keep your things in a basket that lifts out in one go. We clean the room bare, then put the basket back. Hair, soap marks and a damp mat are what a new guest notices first."
+      ]
+    },
+    {
+      "h2": "Linens without a second washer",
+      "paras": [
+        "Because each stay has to begin with laundered bedding, keep a second full set for the guest bed on a shelf. We make the bed with it and start the used one in your machine, or take it away if the laundry room is down the hall and busy."
+      ]
+    },
+    {
+      "h2": "Leave the city parking pass out of the listing",
+      "paras": [
+        "The same rules bar hosts from giving guests a West Hollywood visitor parking permit. If you have a garage space to offer, describe it. If not, say so plainly and name a public garage. It spares you a phone call at midnight."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can I list my whole West Hollywood condo while I travel?",
+      "a": "No, not for stays of 30 days or less. The city treats that as a vacation rental, which it prohibits. Home sharing requires you to live in the unit and be present while guests are there. For longer rentals, ask the city about its lease rules first."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can a renter share an apartment on Airbnb in West Hollywood?",
+      "a": "No. The home sharing rules exclude rental units and income-restricted housing. Condo owners need written approval from their homeowners' association as well as the city license. The city's code staff can answer questions about a certain address before you pay for anything."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Should the shared bathroom be cleaned during a longer stay?",
+      "a": "Yes, for anything beyond a week. One visit in the middle covers the bath, a towel change and the guest room floor. Tell your guest the day and time in advance so they can put things away, and let us know if they sleep late."
     }
   ]
 }

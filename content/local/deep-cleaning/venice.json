@@ -1,39 +1,78 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO deep cleaning in Venice",
-  "intro": [],
+  "description": "Deep cleaning in Venice for Craftsman cottages and small houses near the beach: old woodwork, casement windows, floor grilles and sand under the rugs.",
+  "hero": "Slow, close work for small rooms with a lot of wood and many years of sea air.",
+  "heading": "Deep Cleaning a Cottage Near the Beach",
+  "intro": [
+    "Deep cleaning in Venice is close work in small rooms. About one home in four in ZIP code 90291 was built in 1939 or earlier, and many of the first ones were Craftsman cottages from the 1910s to the mid 1920s.",
+    "The floor space is low and the number of edges is high: door casings, plate rails, window seats, shelves on each side of a fireplace. That is where the day goes, and it is why a cottage can take as long as a much bigger condo."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Wood first, water last",
+      "paras": [
+        "We start dry. A brush head on the vacuum takes the dust off casings and beams, then a cloth wrung almost dry goes over them. Soap comes out only for painted trim and tile. If your woodwork still has its first finish, or you have had it stripped and oiled, tell us which rooms, and we leave out anything stronger than a damp cloth."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Windows that swing",
+      "paras": [
+        "The 1913 cottages known as U.S. Island, on Altair Place, were built with wood casement windows. That kind swings on hinges, so grit settles on the hinge side and along the bottom of the frame. We open each one that moves, brush out the corner and wipe the latch. Put a piece of tape on any that are painted shut or have a cracked pane."
+      ]
+    },
+    {
+      "h2": "Spots this house has and a new one does not",
+      "paras": [
+        "Look at these before you call. A photo of each helps us give you a fair time."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": [
+          "Spot",
+          "What collects",
+          "How we clean it"
+        ],
+        "rows": [
+          [
+            "Floor heater grille",
+            "Sand and hair",
+            "Vacuum the grille, burner left alone"
+          ],
+          [
+            "Open kitchen shelves",
+            "Greasy dust",
+            "Everything off, shelf washed and dried"
+          ],
+          [
+            "Claw-foot tub",
+            "Lint behind and below",
+            "Long brush, then a floor cloth"
+          ],
+          [
+            "Rugs on bare boards",
+            "Fine sand",
+            "Both sides vacuumed, then the floor"
+          ]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Full houses, one room at a time",
+      "paras": [
+        "In a two-bedroom cottage there is nowhere to stack things. Choose one chair or a corner of the porch as the holding place. We empty a shelf onto it, clean, put each piece back, and only then go to the next. If collections or books fill the walls, say how many shelves you want done that day."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can beach tar be cleaned off a floor?",
+      "a": "Usually, from tile, sealed wood or concrete. We put a little solvent on a cloth and try it in a hidden place first. Leave the spot alone until we have seen it, since scraping pushes tar into the grain. A rug or bare wood may need a specialist."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Does a small house still need a whole day?",
+      "a": "It can. Old trim, open shelves and narrow rooms slow the work, and only so many people fit in a cottage at once. If a full day is hard for you, split it: kitchen and bath on one date, wood and windows on another."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean around a gas floor heater?",
+      "a": "We vacuum the grille and the floor around it when the heater is off and cold. The burner, the pilot and the gas line are for a heating technician. Turn it off the evening before, so the metal has time to cool."
     }
   ]
 }

@@ -1,39 +1,57 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO move-in and move-out cleaning in West Hollywood",
-  "intro": [],
+  "description": "Move-in and move-out cleaning in West Hollywood: reserve the curb with city signs, book bulky pickup, then let us clean the empty apartment top to bottom.",
+  "hero": "Empty-apartment cleaning that starts with one question: where can the truck stand?",
+  "heading": "Find the Truck a Curb, Then Book the Clean",
+  "intro": [
+    "Cleaning an empty apartment in West Hollywood is straightforward once the truck has somewhere to stand. So sort out the curb first. Then set us for the hours after the last box, or for the day before the first one arrives.",
+    "Tell us which appliances stay. A refrigerator that belongs to the building gets washed inside and out. One that is leaving with you only needs the floor behind it cleaned once it is gone."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Temporary signs take more than a week",
+      "paras": [
+        "The city's parking office issues temporary no parking signs for moving trucks, with an online application. One city page asks for at least five business days. Another suggests eight, so that your payment has time to clear. Go by the longer one, and give us the date as soon as it is approved."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "Your kind of building sets the carrying distance",
+      "paras": [
+        "The city's housing history describes a few types that turn up again and again. Two-story stucco boxes with open carports are common south of Santa Monica Boulevard on the east side. Farther west there are more apartments wrapped around a courtyard and a pool."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Building", "On the day", "Often forgotten"],
+        "rows": [
+          ["Stucco box, carport below", "Truck at the curb, boxes by the stairs", "Storage locker by the parking space"],
+          ["Courtyard with a pool", "Everything goes around the walkway", "Window ledge that faces the walkway"],
+          ["Elevator building", "Elevator time from the manager", "Balcony floor and garage cage"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "The couch that is not coming with you",
+      "paras": [
+        "Athens Services handles trash in the city, and City Hall sends residents to Athens for large pieces. City notices describe that pickup as free for apartment buildings. They also warn that dumping furniture in the street or alley can bring a citation. Call before moving week, since anything still in the unit is something we have to clean around."
+      ]
+    },
+    {
+      "h2": "What we open once it is empty",
+      "paras": [
+        "Kitchen drawers, the oven, the medicine cabinet, the closet with the water heater. We pull out the stove if it rolls and the floor allows. Closet rails and the tops of doors get a wipe because nobody has seen them since the last tenant. The floor is mopped on the way out, so please have your last bag in the car."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "How early should I reserve space for a moving truck in West Hollywood?",
+      "a": "Plan on eight business days. The city sets five as the minimum on one page and recommends eight on another. Without the signs your truck may circle for a space, and a late truck pushes back the cleaning. The parking office can confirm the current timing."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean on the day I pick up the keys?",
+      "a": "Yes, if the unit is empty and the date is not a Sunday. Meet us there with the keys, or have the manager let us in. An early start gets the kitchen and bath done before your movers come through the door with the first load."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean the storage locker and parking space?",
+      "a": "We can sweep out a locker and wipe its shelves if it is on the list. A carport floor is different: oil marks need other equipment, and the building may look after it. Send a photo and we can say what is realistic before the day."
     }
   ]
 }

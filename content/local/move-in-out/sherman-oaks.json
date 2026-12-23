@@ -1,39 +1,55 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO move-in and move-out cleaning in Sherman Oaks",
-  "intro": [],
+  "description": "Move-out and move-in cleaning in Sherman Oaks apartments and houses: what people forget room by room, roommates on different dates, and same-day swaps.",
+  "hero": "One set of tenants out, another set in, and a single empty day to clean between them.",
+  "heading": "Moving Between Sherman Oaks Apartments",
+  "intro": [
+    "In Sherman Oaks a move-out clean is mostly an apartment job. Across ZIP codes 91403 and 91423, about 16,600 of 27,900 households rent, and some 6,000 of those renters had arrived in 2020 or later, by Census figures. That is a lot of keys changing hands in the same buildings.",
+    "An empty two-bedroom is quick to walk through and slow to finish. The floors are the easy part. The hours go into the oven, the tub and the insides of things."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
-    },
-    {
-      "h2": "",
-      "paras": [],
+      "h2": "The spot everyone misses",
+      "paras": [
+        "Before you call a room done, check one place in it. A manager with a clipboard looks there."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Room", "Look here last"],
+        "rows": [
+          ["Kitchen", "The drawer under the oven and the range hood filter"],
+          ["Bathroom", "Behind the toilet and the inside of the exhaust cover"],
+          ["Bedroom", "The closet track and the shelf above eye level"],
+          ["Living room", "The top of the wall heater and the blinds"],
+          ["Balcony or patio", "The drain and the outside light"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "When roommates leave on different dates",
+      "paras": [
+        "Two people rarely empty a place on the same day. Agree who has the last key and book us for the morning after that person is out. If one room is empty a week early, close its door and keep boxes out of it. We can do that room along with the rest in one trip.",
+        "Write down who left what. A shelf unit in the hall that belongs to neither of you ends up as one more thing for the last person to carry."
+      ]
+    },
+    {
+      "h2": "Your new place, before the boxes",
+      "paras": [
+        "Ask the new manager what was cleaned after the last tenant and which day you get the key. Even in a unit that was cleaned, start with the refrigerator shelves, the kitchen drawers, the toilet and the closet floors. If you can get in the evening before the truck, we can work late that night or early the next morning, Monday through Saturday.",
+        "Bring a roll of shelf liner and a shower curtain on that first visit. They go in while everything is bare."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean on the last day of the month?",
+      "a": "Yes, if it is not a Sunday, but ask early because many leases end that day. The day before is easier to get and gives you time to fix anything the walk-through turns up. Tell us the hour your keys are due and we plan backward from it."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean carpets in a move-out?",
+      "a": "We vacuum them, including the edges and the closet corners. Shampooing or steam cleaning is a separate trade, so check your lease for whether a receipt is required. If it is, have the carpet done after our visit, and stay off it until it is dry."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "I am the landlord. Can you clean between two tenants?",
+      "a": "Yes. Send photos after the old tenant hands back the key, before painters or repairs start. We clean once those are finished. If you own a few units in one building, give us the dates together, since one crew can move from door to door on the same day."
     }
   ]
 }

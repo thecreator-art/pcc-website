@@ -1,39 +1,59 @@
 {
-  "description": "",
-  "hero": "",
-  "heading": "TODO office cleaning in Hollywood",
-  "intro": [],
+  "description": "Office cleaning in Hollywood for edit rooms, casting offices, prop and costume shops and agencies, with overnight or early visits from Monday to Saturday.",
+  "hero": "Overnight and early cleaning for rooms full of gear, racks of costumes and a six o'clock call.",
+  "heading": "Edit Rooms, Prop Shops and Plain Offices",
+  "intro": [
+    "A Hollywood office can be a dark edit room, a casting suite with thirty chairs, or a prop shop with a front counter. The cleaning is ordinary. Knowing what not to touch is the part that takes a conversation.",
+    "We work at any hour from Monday through Saturday, so the visit can follow your call time and not the other way around. Tell us when the last person leaves and when the first one is back."
+  ],
   "sections": [
     {
-      "h2": "",
-      "paras": [],
-      "list": []
+      "h2": "Streets built for the movie trade",
+      "paras": [
+        "In 1919 the city set aside industrial zones here for motion picture use, the largest of them in the heart of Hollywood. A city survey later found the support trades still grouped together: prop houses, costume houses, film labs, camera and lighting suppliers. The Hollywood Media District counts more than 350 businesses today.",
+        "Many of these are workshops with an office at the front. We can take the office, the restroom and the client area, and leave the shop floor to the people who know it."
+      ]
     },
     {
-      "h2": "",
-      "paras": [],
+      "h2": "What each room gets",
+      "paras": [
+        "Start with this and cross out what does not apply."
+      ],
       "table": {
-        "head": [],
-        "rows": []
+        "head": ["Room", "Each visit", "When a project ends"],
+        "rows": [
+          ["Edit or sound room", "Bins, floor, desk edges", "Chair arms, wall panels dusted dry"],
+          ["Casting or waiting area", "Chairs, door glass, floor", "Wall marks, under the seating"],
+          ["Kitchen", "Sink, counter, coffee station", "Refrigerator emptied and washed"],
+          ["Costume or prop office", "Counter, mirror, restroom", "Tops of racks, lint along the walls"]
+        ]
       }
     },
     {
-      "h2": "",
-      "paras": []
+      "h2": "Screens, racks and fans",
+      "paras": [
+        "We keep liquids away from equipment. Floors around server racks are vacuumed slowly, cables stay where they lie, and screens are left alone unless your engineer shows us how they like them done. If a room has to stay cold or dark, put a card on the door. A drive left copying overnight should have one too, so nobody unplugs the wrong thing to run a vacuum."
+      ]
+    },
+    {
+      "h2": "Getting through the gate at 2 a.m.",
+      "paras": [
+        "Night work needs a name on the guard's list, a lit place to park and a phone that somebody answers. If your lot locks its gate at a set hour, tell us that before anything else. Buildings near the boulevard get late crowds on weekends, so we would sooner use the rear entrance."
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "",
-      "a": ""
+      "q": "Can you clean an edit suite while a render is running?",
+      "a": "Yes, if someone marks the machines first. We clean the floor, bins and door, and stay clear of desks and cables. Use a card that says which outlets are free for the vacuum. If the session is confidential, close the screens or have a person stay."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Do you clean for short leases and pop-up production offices?",
+      "a": "Yes. Tell us the first and last day and how many people are on the show. A common plan is one visit before the desks arrive, regular evenings during the run, and one longer clean on the day the furniture goes back."
     },
     {
-      "q": "",
-      "a": ""
+      "q": "Can you start cleaning before a 6 a.m. call?",
+      "a": "Yes, any day but Sunday. An early crew needs the alarm steps and a door that opens without waking a guard. We aim for restrooms, kitchen and entry first, so those are done even if your team shows up ahead of time."
     }
   ]
 }
