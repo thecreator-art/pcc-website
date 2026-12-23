@@ -1,5 +1,6 @@
 spec
 docs
+content
 *.md
 .DS_Store
 .vercelignore

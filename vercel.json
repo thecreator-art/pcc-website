@@ -2,6 +2,23 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/services/vacation-rental",
+      "destination": "/services/short-term-rental",
+      "permanent": true
+    },
+    {
+      "source": "/vacation-rental",
+      "destination": "/services/short-term-rental",
+      "permanent": true
+    },
+    {
+      "source": "/vacation-rental/:town",
+      "destination": "/short-term-rental/:town",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

@@ -155,7 +155,6 @@
 - https://postcleaners.com/services/post-construction
 - https://postcleaners.com/services/regular-cleaning
 - https://postcleaners.com/services/short-term-rental
-- https://postcleaners.com/services/vacation-rental
 - https://postcleaners.com/short-term-rental/beverly-hills
 - https://postcleaners.com/short-term-rental/brentwood
 - https://postcleaners.com/short-term-rental/calabasas
@@ -171,20 +170,6 @@
 - https://postcleaners.com/short-term-rental/west-hollywood
 - https://postcleaners.com/short-term-rental/woodland-hills
 - https://postcleaners.com/terms-of-service
-- https://postcleaners.com/vacation-rental/beverly-hills
-- https://postcleaners.com/vacation-rental/brentwood
-- https://postcleaners.com/vacation-rental/calabasas
-- https://postcleaners.com/vacation-rental/encino
-- https://postcleaners.com/vacation-rental/hollywood
-- https://postcleaners.com/vacation-rental/los-angeles
-- https://postcleaners.com/vacation-rental/malibu
-- https://postcleaners.com/vacation-rental/santa-monica
-- https://postcleaners.com/vacation-rental/sherman-oaks
-- https://postcleaners.com/vacation-rental/studio-city
-- https://postcleaners.com/vacation-rental/tarzana
-- https://postcleaners.com/vacation-rental/venice
-- https://postcleaners.com/vacation-rental/west-hollywood
-- https://postcleaners.com/vacation-rental/woodland-hills
 
 ## Public profiles
 

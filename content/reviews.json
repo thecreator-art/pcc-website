@@ -1,0 +1,204 @@
+{
+  "note": "Copied word for word from the site on December 23, 2026. None carries a date, a full name or a link, so none can be matched to Google. Leave \"show\" on false until the owner confirms them, then set it to true and run: node spec/town-pages/build.mjs",
+  "show": false,
+  "count": 5,
+  "reviews": [
+    {
+      "name": "David S.",
+      "role": "Local Contractor",
+      "text": "Post Construction Cleaners saved our project timeline. They showed up the next day with a full crew and got the house totally move-in ready. Worth every penny.",
+      "from": "/",
+      "town": null,
+      "services": [
+        "post-construction"
+      ],
+      "use": true
+    },
+    {
+      "name": "Melissa G.",
+      "role": "Airbnb Superhost",
+      "text": "We use Hanniel's team for all our Airbnb turnovers in Santa Monica. Impeccable attention to detail, and they always send damage reports. Highly recommend!",
+      "from": "/",
+      "town": "santa-monica",
+      "services": [
+        "short-term-rental"
+      ],
+      "use": true
+    },
+    {
+      "name": "Robert T.",
+      "role": "Homeowner",
+      "text": "The deep clean and window service was fantastic. My new condo looks completely flawless, the team was super nice and extremely fast.",
+      "from": "/",
+      "town": null,
+      "services": [
+        "deep-cleaning",
+        "condo-cleaning"
+      ],
+      "use": true
+    },
+    {
+      "name": "Sarah L.",
+      "role": "Property Manager",
+      "text": "Hanniel and his crew regularly handle turnovers for our entire apartment complex. Always prompt and the units smell completely fresh.",
+      "from": "/",
+      "town": null,
+      "services": [
+        "move-in-out",
+        "condo-cleaning"
+      ],
+      "use": false,
+      "why_not": "Same name is a property manager on the home page and a homeowner in Santa Monica on /services/deep-cleaning"
+    },
+    {
+      "name": "Mark T.",
+      "role": "Developer",
+      "text": "We had a major remodel with dust everywhere. They came in and handled the post-construction cleanup flawlessly. Will hire again.",
+      "from": "/",
+      "town": null,
+      "services": [
+        "post-construction"
+      ],
+      "use": true
+    },
+    {
+      "name": "Jessica R.",
+      "role": "Homeowner",
+      "text": "I've tried many cleaning services, but Post Construction Cleaners is by far the most thorough. The deep clean was incredible.",
+      "from": "/",
+      "town": null,
+      "services": [
+        "deep-cleaning"
+      ],
+      "use": true
+    },
+    {
+      "name": "Kevin W.",
+      "role": "Realtor",
+      "text": "I need properties to look perfect for open houses. These guys are my secret weapon. Always 100% reliable.",
+      "from": "/",
+      "town": null,
+      "services": [
+        "move-in-out"
+      ],
+      "use": false,
+      "why_not": "Same name is a Realtor on the home page and a condo owner in Century City on /services/condo-cleaning"
+    },
+    {
+      "name": "Amanda C.",
+      "role": "Airbnb Host",
+      "text": "Perfect scores from my guests ever since I switched to PCC for my short-term rentals. Amazing attention to detail.",
+      "from": "/",
+      "town": null,
+      "services": [
+        "short-term-rental"
+      ],
+      "use": true
+    },
+    {
+      "name": "Diego M.",
+      "role": "General Contractor",
+      "text": "We build luxury homes, and the final detail clean is crucial. Hanniel's team knows exactly what they are doing.",
+      "from": "/",
+      "town": null,
+      "services": [
+        "post-construction"
+      ],
+      "use": true
+    },
+    {
+      "name": "Rachel B.",
+      "role": "Homeowner",
+      "text": "Hired them for a move-out clean to get my deposit back. The landlord said the place looked better than when I moved in!",
+      "from": "/",
+      "town": null,
+      "services": [
+        "move-in-out"
+      ],
+      "use": false,
+      "why_not": "Signed Homeowner, but the text is about a landlord and a deposit"
+    },
+    {
+      "name": "Tony H.",
+      "role": "Commercial Broker",
+      "text": "Office build-outs leave a tremendous mess. Post Construction Cleaners handled a 10,000 sq ft space for us in record time.",
+      "from": "/",
+      "town": null,
+      "services": [
+        "post-construction",
+        "office-cleaning"
+      ],
+      "use": true
+    },
+    {
+      "name": "David K.",
+      "role": "Airbnb Superhost, Venice",
+      "text": "I manage 6 Airbnb listings across Santa Monica and Venice. PCC handles all my turnovers and I have not had a single cleanliness complaint since I switched to them. They sync with my calendar automatically and just handle everything. My review scores went up within the first month.",
+      "from": "/services/vacation-rental",
+      "town": "venice",
+      "services": [
+        "short-term-rental"
+      ],
+      "use": true
+    },
+    {
+      "name": "Jennifer M.",
+      "role": "Renter, West Hollywood",
+      "text": "I was nervous about getting my deposit back after 3 years in my apartment. PCC cleaned it so thoroughly that my landlord returned my full deposit within 48 hours and said it was the cleanest move-out she had ever seen. Worth every dollar.",
+      "from": "/services/move-in-out",
+      "town": "west-hollywood",
+      "services": [
+        "move-in-out"
+      ],
+      "use": true
+    },
+    {
+      "name": "Jason P.",
+      "role": "Office Manager, Hollywood",
+      "text": "We switched to PCC for our 15-person office after our previous cleaning company kept sending inconsistent crews. PCC has been spotless every single week for 8 months now. The restrooms are always stocked, the breakroom is always clean, and we never have to think about it. My employees have actually commented on it.",
+      "from": "/services/office-cleaning",
+      "town": "hollywood",
+      "services": [
+        "office-cleaning"
+      ],
+      "use": true
+    },
+    {
+      "name": "Kevin W.",
+      "role": "Condo Owner, Century City",
+      "text": "Living in a high-rise means everything shows — every smudge on the glass, every speck of dust on the countertops. PCC gets it. They clean my 22nd-floor condo bi-weekly and the views are always crystal clear when they leave. They handle all the building access and I barely notice they were there.",
+      "from": "/services/condo-cleaning",
+      "town": null,
+      "services": [
+        "condo-cleaning",
+        "regular-cleaning"
+      ],
+      "use": false,
+      "why_not": "Same name is a Realtor on the home page and a condo owner in Century City on /services/condo-cleaning"
+    },
+    {
+      "name": "Rachel T.",
+      "role": "Homeowner, Encino",
+      "text": "PCC has been cleaning my home bi-weekly for over a year now. Same crew every time, and they know my house better than I do at this point. I come home every other Friday to a spotless house and it has genuinely improved my quality of life. Cannot recommend them enough.",
+      "from": "/services/regular-cleaning",
+      "town": "encino",
+      "services": [
+        "regular-cleaning"
+      ],
+      "use": true
+    },
+    {
+      "name": "Sarah L.",
+      "role": "Homeowner, Santa Monica",
+      "text": "I had not had my condo deep cleaned in over a year. The PCC crew spent 5 hours and it looked and smelled like a brand new place. They got stains out of my grout I thought were permanent. Absolutely worth every penny.",
+      "from": "/services/deep-cleaning",
+      "town": "santa-monica",
+      "services": [
+        "deep-cleaning",
+        "condo-cleaning"
+      ],
+      "use": false,
+      "why_not": "Same name is a property manager on the home page and a homeowner in Santa Monica on /services/deep-cleaning"
+    }
+  ]
+}
