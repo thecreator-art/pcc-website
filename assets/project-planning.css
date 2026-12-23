@@ -57,6 +57,7 @@
 .pcc-local thead th { background:#0a1d37; border-color:#0a1d37; color:#fff; font-weight:800 }
 .pcc-local tbody th { background:#f4f6f9; color:#0a1d37; font-weight:700; width:34% }
 .pcc-local ul { list-style:disc }
+.combo-grid + .pcc-local { margin-top:30px }
 .svc-body .pcc-local h2 { margin-top:34px }
 .svc-body .pcc-local h2:first-child { margin-top:0 }
 .svc-body .pcc-local .rule { margin-bottom:18px }

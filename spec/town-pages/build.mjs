@@ -126,7 +126,7 @@ function townPage(html, service, town, d) {
     `<p class="pcc-callout"><a href="/services/${service}">${esc(s.page)}</a></p>` +
     reviewBlock(reviewsFor(service, town), "What customers say") + faqBlock(d.faqs, d.faqTitle ?? `${s.link} questions from ${name}`) + `</div>` +
     links(`Also in ${name}`, [...others.map((k) => [`/${k}/${town}`, `${SERVICES[k].link} in ${name}`]), [`/locations/${town}`, `All services in ${name}`]]) +
-    links("Nearby", near.map((t) => [`/${service}/${t}`, `${s.link} in ${TOWNS[t].name}`]));
+    links("In nearby towns", near.map((t) => [`/${service}/${t}`, `${s.link} in ${TOWNS[t].name}`]));
   html = swapBody(html, inner);
   return faqSchema(hero(description(html, d.description), d.hero), `/${service}/${town}`, d.faqs);
 }
@@ -136,7 +136,7 @@ function hubPage(html, town, d) {
   const key = d.photo ?? "crew-of-five";
   const inner = `<div class="pcc-guide pcc-local"><h2>${esc(d.heading)}</h2><div class="rule"></div>${d.paras.map(p).join("")}${photo(key)}</div>` +
     `<h2>${esc(`Pick a service in ${name}`)}</h2><div class="combo-grid">${cards}</div>` +
-    `<div class="pcc-local">${links("Next to here", near.map((t) => [`/locations/${t}`, `Cleaning in ${TOWNS[t].name}`]))}</div>`;
+    `<div class="pcc-local">${links("Nearby towns", near.map((t) => [`/locations/${t}`, `Cleaning in ${TOWNS[t].name}`]))}</div>`;
   html = swapBody(html, inner);
   return hero(description(title(html, d.title), d.description), d.hero);
 }

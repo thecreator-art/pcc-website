@@ -18,7 +18,7 @@
     const cost = cents => Math.max(Number(minimum), Math.round(feet * cents / 100));
     const low = cost(minCents);
     const high = cost(maxCents);
-    range.textContent = low === high ? usd.format(low) : usd.format(low) + ' – ' + usd.format(high);
+    range.textContent = low === high ? usd.format(low) : usd.format(low) + ' to ' + usd.format(high);
     note.textContent = high === Number(minimum)
       ? 'The $450 package minimum applies at this size.'
       : 'For ' + feet.toLocaleString('en-US') + ' sq ft across all three visits. Rounded to the nearest dollar.';
