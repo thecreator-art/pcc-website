@@ -67,3 +67,14 @@
 .town-reviews { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr)); gap:14px; margin:18px 0 30px }
 .town-reviews .review-card { width:auto; padding:20px }
 @media(max-width:480px) { .pcc-local table { font-size:13px } .pcc-local th,.pcc-local td { padding:9px 8px } }
+
+/* Field resources and hallway comparison */
+.pcc-hallway { min-width:0; align-self:center; margin:0 }
+.pcc-hallway img { width:100%; height:auto; display:block; border-radius:5px }
+.pcc-guide a.pcc-file { display:inline-block; background:#0a1d37; color:white; font-size:15px; font-weight:750; line-height:1.45; padding:13px 19px; text-decoration:none; border-radius:4px; margin:4px 0 18px; box-sizing:border-box; max-width:100% }
+.pcc-guide a.pcc-file:is(:hover,:focus-visible) { background:#ab102b }
+.pcc-bid { border-left:4px solid #c8102e; background:#f3f6f9; margin:24px 0; padding:20px }
+.pcc-guide .pcc-bid h3 { margin-top:0 }
+.pcc-guide .pcc-bid p:last-child { margin-bottom:0 }
+body a.pcc-inline { color:#a80d28; font-weight:700; text-decoration:underline; text-underline-offset:3px }
+.footer-brand img[src="/assets/pcc-logo.webp"],.fv2-logo { width:auto; height:auto }

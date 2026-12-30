@@ -59,7 +59,7 @@ function schema(html, p, url) {
     const d = JSON.parse(old), org = { "@id": `${SITE}/#organization` };
     d["@graph"] = d["@graph"].filter((n) => n["@type"] === "Organization");
     d["@graph"].push(
-      { "@type": "BlogPosting", "@id": `${url}#post`, headline: p.h1.join(" "), description: p.description, url, mainEntityOfPage: url, datePublished: DATE.iso, dateModified: DATE.iso, inLanguage: "en-US", image: `${SITE}${p.hero}`, author: org, publisher: org },
+      { "@type": "BlogPosting", "@id": `${url}#post`, headline: p.h1.join(" "), description: p.description, url, mainEntityOfPage: url, datePublished: DATE.iso, dateModified: p.updated ?? DATE.iso, inLanguage: "en-US", image: `${SITE}${p.hero}`, author: org, publisher: org },
       { "@type": "BreadcrumbList", "@id": `${url}#breadcrumbs`, itemListElement: [["Home", `${SITE}/`], ["Blog", `${SITE}/blog`], [p.crumb, url]].map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) },
       { "@type": "FAQPage", "@id": `${url}#faq`, mainEntity: p.faqs.map(([q, ans]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: plain(ans) } })) });
     return a + JSON.stringify(d).replace(/</g, "\\u003c") + c;
@@ -85,7 +85,6 @@ function page(p) {
   h = swap(h, '<h3>Deep Cleaning Quote</h3><p class="hfsub">Get your home back to baseline.</p>', `<h3>${esc(p.form[0])}</h3><p class="hfsub">${esc(p.form[1])}</p>`);
   // Not confirmed by the owner (docs/claims-to-confirm.md), so left off new posts.
   h = swap(h, /(Free Estimates)[^<]*Licensed &amp; Insured/, (_, x) => x);
-  h = swap(h, "Licensed and insured cleaning specialists serving", "Cleaning crew serving");
   h = swap(h, "Response Within 2 Hours", "Free estimate");
   h = swap(h, "No obligation. Free estimate. Fast response.", "No obligation. Free estimate.");
   return schema(h, p, url);

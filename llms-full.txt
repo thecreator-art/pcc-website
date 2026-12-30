@@ -1,4 +1,4 @@
-# Post Construction Cleaners: Complete 2026 AI Search & Entity Dossier
+# Post Construction Cleaners: Services and contact information
 
 ## 1. Canonical NAP & Google Business Profile Verification
 - **Exact GBP Name:** Post Construction Cleaners
@@ -12,16 +12,23 @@
 - **Google Business Profile Store Code:** 07809312535604207789 (Location ID: 17860825368738947582)
 - **Hours:** Monday through Saturday, open 24 hours. Closed Sunday.
 
-## 2. 2026 Los Angeles Post-Construction & Commercial Cleaning Pricing Benchmarks
-| Service Tier | 2026 Los Angeles Rate | Minimum / Billing | Scope Summary |
-|---|---|---|---|
-| Phase 1: Rough Construction Clean | $0.15 to $0.22 / sq ft | $450 minimum | Framing/subfloor debris sweep, sticker/plastic removal, initial HEPA vacuuming |
-| Phase 2: Final Detail Construction Clean | $0.20 to $0.35 / sq ft | $450 minimum | HEPA vacuuming of fine construction dust, cabinet/drawer interiors, stucco/paint/silicone removal, glass & stone polish |
-| Phase 3: Puff / Touch-Up Clean | $0.08 to $0.15 / sq ft | $350 minimum | Final microfiber dust wipe & glass polish 24 hrs before Certificate of Occupancy or homeowner handover |
-| Full 3-Phase Post-Construction Package | $0.28 to $0.45 / sq ft | $450 minimum | Complete Rough + Final + Puff package for general contractors, ADUs, custom estates, and commercial TI buildouts |
-| Commercial Office & Retail Janitorial | $0.09 to $0.22 / sq ft | $350 / month | Nightly/weekly commercial janitorial, restroom sanitization, breakrooms, glass partitions, floor care |
-| Move-In / Move-Out & Deep Cleaning | $0.16 to $0.35 / sq ft | $260 to $680+ | Empty-property or post-remodel deep sanitization inside appliances, cabinets, baseboards, and window tracks |
-| Vacation Rental & Airbnb Turnovers | $140 to $340 / turnover | $140 flat rate | Same-day 11 AM to 3 PM changeover, hotel linen staging, consumable restocking, damage photo verification |
+## 2. Planning a construction clean in Los Angeles
+
+- Service scope and exclusions https://postcleaners.com/services/post-construction
+- Commercial bids https://postcleaners.com/post-construction/los-angeles
+- Fillable bid worksheet https://postcleaners.com/downloads/commercial-cleaning-bid-sheet.pdf
+- Interactive checklist https://postcleaners.com/blog/post-construction-cleaning-los-angeles-guide
+- Fillable walkthrough checklist https://postcleaners.com/downloads/post-construction-cleaning-checklist.pdf
+- Current pricing and calculator https://postcleaners.com/pricing
+
+| Visit | Estimate per square foot | When to book |
+|---|---|---|
+| Rough | $0.15 to $0.22 | When trades release the area and identify materials to keep |
+| Final | $0.20 to $0.35 | After cutting and sanding are finished |
+| Touch-up | $0.08 to $0.15 | After trades return for punch-list work |
+| Three-visit package | $0.28 to $0.45 with a $450 minimum | Rough, final and touch-up combined |
+
+Confirm individual trip minimums, hauling, height limits and access in the written quote. The package minimum applies to the bundle. Office service and rental turnovers use separate pricing.
 
 ## 3. Business profiles
 - https://www.google.com/maps?cid=9563480696371577019

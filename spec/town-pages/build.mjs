@@ -120,9 +120,17 @@ function townPage(html, service, town, d) {
   const parts = d.sections.map((x, i) =>
     `<h3>${esc(x.h2)}</h3>${x.paras.map(p).join("")}${x.list?.length ? `<ul>${x.list.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>` : ""}${x.table ? table(x.table) : ""}` +
     (i === 0 ? photo(one) : i === 2 && two ? photo(two) : ""));
+  const bid = service === "post-construction" && town === "los-angeles" ? `
+    <section class="pcc-bid" aria-labelledby="bid-scope">
+      <h3 id="bid-scope">What to send for a commercial cleaning bid</h3>
+      <p>Mark the suites and common areas on a floor plan. Include the square footage, highest ceiling, recent photos, loading instructions, last trade on site and key handover date.</p>
+      <p>For example, a tenant may be responsible for a suite while the building manager handles the hallway. Mark where that responsibility changes so both crews price the right space.</p>
+      <a class="pcc-file" href="/downloads/commercial-cleaning-bid-sheet.pdf" download>Download the bid worksheet (PDF)</a>
+      <p>Compare <a href="/pricing">phase pricing</a> before booking. Bring a separate <a href="/blog/post-construction-cleaning-los-angeles-guide">walkthrough checklist</a> for each unit and one for shared spaces.</p>
+    </section>` : "";
   const others = Object.keys(SERVICES).filter((k) => k !== service);
   const inner =
-    `<div class="pcc-guide pcc-local"><h2>${esc(d.heading)}</h2><div class="rule"></div>${d.intro.map(p).join("")}${parts.join("")}` +
+    `<div class="pcc-guide pcc-local"><h2>${esc(d.heading)}</h2><div class="rule"></div>${d.intro.map(p).join("")}${bid}${parts.join("")}` +
     `<p class="pcc-callout"><a href="/services/${service}">${esc(s.page)}</a></p>` +
     reviewBlock(reviewsFor(service, town), "What customers say") + faqBlock(d.faqs, `${s.ask ?? s.link} questions from ${name}`) + `</div>` +
     links(`Also in ${name}`, [...others.map((k) => [`/${k}/${town}`, `${SERVICES[k].link} in ${name}`]), [`/locations/${town}`, `All services in ${name}`]]) +
@@ -134,7 +142,8 @@ function hubPage(html, town, d) {
   const { name, near } = TOWNS[town];
   const cards = Object.keys(SERVICES).map((k) => `<a class="combo-card" href="/${k}/${town}"><h4>${esc(`${SERVICES[k].link} in ${name}`)}</h4>${d.cards?.[k] ? p(d.cards[k]) : ""}</a>`).join("");
   const key = d.photo ?? "crew-of-five";
-  const inner = `<div class="pcc-guide pcc-local"><h2>${esc(d.heading)}</h2><div class="rule"></div>${d.paras.map(p).join("")}${photo(key)}</div>` +
+  const construction = town === "los-angeles" ? '<p>Opening an office or handing over several units? Use the <a href="/post-construction/los-angeles">commercial cleanup bid worksheet</a> to divide work between the suites and common areas. For a home remodel, <a href="/services/post-construction">compare the cleaning phases</a>.</p>' : "";
+  const inner = `<div class="pcc-guide pcc-local"><h2>${esc(d.heading)}</h2><div class="rule"></div>${d.paras.map(p).join("")}${construction}${photo(key)}</div>` +
     `<h2>${esc(`Pick a service in ${name}`)}</h2><div class="combo-grid">${cards}</div>` +
     `<div class="pcc-local">${links("Nearby towns", near.map((t) => [`/locations/${t}`, `Cleaning in ${TOWNS[t].name}`]))}</div>`;
   html = swapBody(html, inner);
